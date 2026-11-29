@@ -5,19 +5,19 @@
 <meta name="color-scheme" content="dark light">
 <script>/* Colour scheme before first paint: a stored choice wins, otherwise the system's. Same snippet on every page, so the archive looks the same from one page to the next. */(function(){try{var s=localStorage.getItem('hermes-scheme');if(s==='light'||s==='dark')document.documentElement.dataset.scheme=s;var t=localStorage.getItem('ha-theme');if(t==='broadsheet')document.documentElement.dataset.theme=t;}catch(e){}})();</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>hermes mcp · Hermes Agent Archive</title>
-<meta name="description" content="Manage MCP server configurations and run Hermes as an MCP server.">
+<title>How do I add or test an MCP server in Hermes? · Hermes Agent Archive</title>
+<meta name="description" content="hermes mcp lists, adds, and tests MCP servers in this profile. To run Hermes itself as an MCP server, install the official mcp-serve plugin.">
 <link rel="canonical" href="https://hermes-agent-archive.vercel.app/entry/cli-hermes-mcp">
 <meta property="og:type" content="article">
-<meta property="og:title" content="hermes mcp">
-<meta property="og:description" content="Manage MCP server configurations and run Hermes as an MCP server.">
+<meta property="og:title" content="How do I add or test an MCP server in Hermes?">
+<meta property="og:description" content="hermes mcp lists, adds, and tests MCP servers in this profile. To run Hermes itself as an MCP server, install the official mcp-serve plugin.">
 <meta property="og:url" content="https://hermes-agent-archive.vercel.app/entry/cli-hermes-mcp">
 <meta property="og:image" content="https://hermes-agent-archive.vercel.app/assets/social/commands.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="hermes mcp">
-<meta name="twitter:description" content="Manage MCP server configurations and run Hermes as an MCP server.">
+<meta name="twitter:title" content="How do I add or test an MCP server in Hermes?">
+<meta name="twitter:description" content="hermes mcp lists, adds, and tests MCP servers in this profile. To run Hermes itself as an MCP server, install the official mcp-serve plugin.">
 <meta name="twitter:image" content="https://hermes-agent-archive.vercel.app/assets/social/commands.png">
 <link rel="icon" type="image/svg+xml" href="/assets/mark.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -25,21 +25,30 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/css/style.css">
 <link rel="stylesheet" href="/assets/css/doc.css">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"hermes mcp","description":"Manage MCP server configurations and run Hermes as an MCP server.","url":"https://hermes-agent-archive.vercel.app/entry/cli-hermes-mcp","inLanguage":"en","isPartOf":{"@type":"WebSite","name":"Hermes Agent Archive","url":"https://hermes-agent-archive.vercel.app/"},"image":"https://hermes-agent-archive.vercel.app/assets/social/commands.png","datePublished":"2026-09-24","citation":"https://hermes-agent.nousresearch.com/docs/reference/cli-commands#hermes-mcp","keywords":"cli, reference"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"How do I add or test an MCP server in Hermes?","description":"hermes mcp lists, adds, and tests MCP servers in this profile. To run Hermes itself as an MCP server, install the official mcp-serve plugin.","url":"https://hermes-agent-archive.vercel.app/entry/cli-hermes-mcp","inLanguage":"en","isPartOf":{"@type":"WebSite","name":"Hermes Agent Archive","url":"https://hermes-agent-archive.vercel.app/"},"image":"https://hermes-agent-archive.vercel.app/assets/social/commands.png","datePublished":"2026-09-24","citation":"https://hermes-agent.nousresearch.com/docs/reference/cli-commands#hermes-mcp","keywords":"cli, reference"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Does hermes mcp serve still start Hermes as an MCP server?","acceptedAnswer":{"@type":"Answer","text":"No. Running Hermes itself as an MCP server moved to the mcp-serve plugin (hermes plugins install mcp-serve, then hermes mcp-serve); hermes mcp serve prints that new spelling."}},{"@type":"Question","name":"How do I check that an MCP server I added is reachable?","acceptedAnswer":{"@type":"Answer","text":"Run hermes mcp test <name> to test the connection, and hermes mcp list to see configured servers."}}]}</script>
 </head>
 <body>
 <div class="doc">
 <header><a href="/">Hermes Agent Archive</a> / <a href="/shelf/commands">Commands</a></header>
 
 <article>
-<h1>hermes mcp</h1>
-
+<h1>How do I add or test an MCP server in Hermes?</h1>
+<p class="lede answer"><code>hermes mcp</code> manages MCP server configs in this profile: list, add, test, and log in. It does not start Hermes as an MCP server any more — that moved to the <code>mcp-serve</code> plugin, and <code>hermes mcp serve</code> only prints the new spelling.</p>
+<pre><code>hermes mcp list
+hermes mcp test &lt;name&gt;</code></pre>
 <p class="meta">From Official Docs · September 24, 2026</p>
-<p>Manage MCP server configurations and run Hermes as an MCP server.</p>
-<p>Manage MCP (Model Context Protocol) server configurations and run Hermes as an MCP server.</p>
-<p>See MCP Config Reference, Use MCP with Hermes, and MCP Server Mode.</p>
-<p>From the official Hermes Agent CLI reference.</p>
-<pre><code>hermes mcp</code></pre>
+<p>Subcommands of <code>hermes mcp</code>:</p>
+<ul><li>no subcommand or <code>picker</code> — interactive catalog picker for Nous-approved MCPs</li><li><code>catalog</code> — list Nous-approved MCPs (plain text)</li><li><code>install &lt;name&gt;</code> — install a catalog entry, for example <code>hermes mcp install deepwiki</code></li><li><code>add &lt;name&gt; [--url URL] [--command CMD] [--auth oauth|header] [--args ...]</code> — add a custom server with automatic tool discovery; put <code>--args</code> last</li><li><code>remove &lt;name&gt;</code> (alias <code>rm</code>), <code>list</code> (alias <code>ls</code>), <code>test &lt;name&gt;</code></li><li><code>configure &lt;name&gt;</code> (alias <code>config</code>) — toggle tool selection for a server</li><li><code>login &lt;name&gt;</code> — force re-authentication for an OAuth-based server</li></ul>
+<p>To run Hermes itself as an MCP server, install the official plugin with <code>hermes plugins install mcp-serve</code>, then point your client at <code>hermes mcp-serve</code>. See <a href="https://hermes-agent.nousresearch.com/docs/user-guide/features/mcp#running-hermes-as-an-mcp-server">Running Hermes as an MCP server</a> and the <a href="/entry/review-commands-start-hermes-as-an-mcp-server">full start-as-server entry</a>.</p>
+<p>Source: <a href="https://hermes-agent.nousresearch.com/docs/reference/cli-commands#hermes-mcp">official CLI reference, hermes mcp</a>.</p>
+<h2>When this doesn't work</h2>
+<ul><li>Run <code>hermes mcp test &lt;name&gt;</code> to check the connection to one server.</li><li>For an OAuth-based server, <code>hermes mcp login &lt;name&gt;</code> forces re-authentication.</li><li>stdio server stderr is captured in the <code>mcp</code> log: <code>hermes logs mcp</code> (see <a href="/entry/cli-hermes-logs">hermes logs</a>).</li></ul>
+<h2>Questions</h2>
+<h3>Does <code>hermes mcp serve</code> still start Hermes as an MCP server?</h3>
+<p>No. Running Hermes itself as an MCP server moved to the mcp-serve plugin (<code>hermes plugins install mcp-serve</code>, then <code>hermes mcp-serve</code>); <code>hermes mcp serve</code> prints that new spelling.</p>
+<h3>How do I check that an MCP server I added is reachable?</h3>
+<p>Run <code>hermes mcp test &lt;name&gt;</code> to test the connection, and <code>hermes mcp list</code> to see configured servers.</p>
 
 <ul class="tags"><li>#cli</li><li>#reference</li></ul>
 
