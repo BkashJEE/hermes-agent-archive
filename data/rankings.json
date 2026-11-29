@@ -1,7 +1,7 @@
 {
   "version": 1,
   "model": "jev-latest",
-  "classifiedAt": "2026-11-29T15:41:29.921Z",
+  "classifiedAt": "2026-11-29T16:28:42.412Z",
   "policy": "usefulness band, then public popularity, then usefulness score; alphabetical ties; never date",
   "results": {
     "story-solo-building-a-job-site-app-where-the-agent-files-its-own-t": {
@@ -9117,6 +9117,12 @@
       "usefulness": 0.5,
       "popularity": "unknown",
       "confidence": 0.57
+    },
+    "plugin-official-feishu": {
+      "input": "2d2d42f62e8841c8a9b47065a86124164e7bc42772703f6d9c099b7aa2393001",
+      "usefulness": 1.69,
+      "popularity": "unknown",
+      "confidence": 0.36
     }
   }
 }

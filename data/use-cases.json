@@ -1619,7 +1619,10 @@
       ],
       "source": "github",
       "url": "https://github.com/NousResearch/hermes-agent/issues/10356",
-      "author": "@haoqimeng1992"
+      "author": "@haoqimeng1992",
+      "uses": [
+        "plugin-official-feishu"
+      ]
     },
     {
       "id": "story-show-hn-an-independent-install-guide",
@@ -3740,6 +3743,9 @@
       "cardPoints": [
         "Runs project, development, operations and content agents on an Ubuntu laptop.",
         "Uses systemd and a watchdog to keep the agents running."
+      ],
+      "uses": [
+        "plugin-official-feishu"
       ]
     },
     {

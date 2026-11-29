@@ -7,6 +7,14 @@
 <description>Sourced Hermes Agent workflows, prompts, skills and projects, as they are added. Dates are arrival dates.</description>
 <language>en</language>
 <item>
+<title>Feishu</title>
+<link>https://hermes-agent-archive.vercel.app/entry/plugin-official-feishu</link>
+<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/plugin-official-feishu</guid>
+<pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
+<category>Skills</category>
+<description>Feishu / Lark messaging platform (DMs, groups and topics over the official lark-oapi SDK in WebSocket or webhook mode, QR scan-to-create onboarding, native images, files, audio and video, interactive approval and clarify cards, DM pairing and group @mention policies, drive document-comment replies…</description>
+</item>
+<item>
 <title>Google Meet</title>
 <link>https://hermes-agent-archive.vercel.app/entry/plugin-official-google-meet</link>
 <guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/plugin-official-google-meet</guid>
@@ -477,14 +485,6 @@
 <pubDate>Wed, 21 Oct 2026 12:00:00 GMT</pubDate>
 <category>Use Cases</category>
 <description>my kid has some learning disabilities and he has a tutor. Hermes has all of that info in it&#39;s knowledge base and it helps me keep things in sync between the school, the tutor, a…</description>
-</item>
-<item>
-<title>In 15 days he wired Hermes into his own tasks, clients and invoices system via MCP</title>
-<link>https://hermes-agent-archive.vercel.app/entry/story-in-15-days-he-wired-hermes-into-his-own-tasks-clients-and-in</link>
-<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/story-in-15-days-he-wired-hermes-into-his-own-tasks-clients-and-in</guid>
-<pubDate>Wed, 21 Oct 2026 12:00:00 GMT</pubDate>
-<category>Use Cases</category>
-<description>15 days ago, I installed @NousResearch&#39;s Hermes Agent. … What started as a chat interface has gradually become an operating layer across my work, research, personal organisation…</description>
 </item>
 </channel>
 </rss>
