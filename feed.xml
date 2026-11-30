@@ -7,6 +7,14 @@
 <description>Sourced Hermes Agent workflows, prompts, skills and projects, as they are added. Dates are arrival dates.</description>
 <language>en</language>
 <item>
+<title>Desktop packages on macOS, Windows, and Linux</title>
+<link>https://hermes-agent-archive.vercel.app/entry/doc-getting-started-installation-desktop-packages-on-macos-windows-and-linux</link>
+<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/doc-getting-started-installation-desktop-packages-on-macos-windows-and-linux</guid>
+<pubDate>Mon, 30 Nov 2026 12:00:00 GMT</pubDate>
+<category>Commands</category>
+<description>Download the macOS or Windows package from the Hermes website .</description>
+</item>
+<item>
 <title>Feishu</title>
 <link>https://hermes-agent-archive.vercel.app/entry/plugin-official-feishu</link>
 <guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/plugin-official-feishu</guid>
@@ -477,14 +485,6 @@
 <pubDate>Wed, 21 Oct 2026 12:00:00 GMT</pubDate>
 <category>Use Cases</category>
 <description>I found out Kroger has an API, so I had Hermes via gpt sol 6.1 plan out access to my pickup cart. … It cleaned them up, matched the ingredients to what mealie has them listed un…</description>
-</item>
-<item>
-<title>Parent keeps school, tutor and home plans in sync for a child with Hermes</title>
-<link>https://hermes-agent-archive.vercel.app/entry/story-parent-keeps-school-tutor-and-home-plans-in-sync-for-a-child</link>
-<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/story-parent-keeps-school-tutor-and-home-plans-in-sync-for-a-child</guid>
-<pubDate>Wed, 21 Oct 2026 12:00:00 GMT</pubDate>
-<category>Use Cases</category>
-<description>my kid has some learning disabilities and he has a tutor. Hermes has all of that info in it&#39;s knowledge base and it helps me keep things in sync between the school, the tutor, a…</description>
 </item>
 </channel>
 </rss>

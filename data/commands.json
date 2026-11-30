@@ -4051,6 +4051,20 @@
       "source": "docs",
       "url": "https://hermes-agent.nousresearch.com/docs/user-guide/cli#inline-images",
       "date": "2026-11-05"
+    },
+    {
+      "id": "doc-getting-started-installation-desktop-packages-on-macos-windows-and-linux",
+      "title": "Desktop packages on macOS, Windows, and Linux",
+      "summary": "Download the macOS or Windows package from the Hermes website .",
+      "detail": "Download the macOS or Windows package from the Hermes website . Linux AppImages are built on canary and opt-in --with linux stable releases, but no download page lists them yet. Until one does, install Hermes on Linux with install.sh , or build an AppImage yourself with scripts/build-bundle.sh (see the desktop build guide ). A local build is a one-off commit build: its CLI command is hermes-<short-sha> , and it does not update itself. Windows (Windows 11 22H2 / 10.0.22621.0 or later, x64 or ARM64): install from the Microsoft Store, or download the .appinstaller file and open it with Windows App Installer to install the signed MSIX bundle and register its update source. Microsoft Store packages have separate Store ownership. macOS (macOS 13 Ventura or later, Apple Silicon arm64 ): open the DMG, then copy Hermes Agent.app to Applications. The ZIP artifact carries the signed app used by the in-app updater. Linux (AppImage, x86_64 or arm64 ): make the .AppImage executable ( chmod +x HermesBundled-*.AppImage ) and run it. Requires Ubuntu 22.04 / Debian 12 ( glibc 2.35 ) or later on x86_64 (optional CUDA/ROCm local inference engines require glibc 2.38 ), or Ubuntu 24.04 / Debian 13 ( gli\u2026\n\nFrom the official Hermes Agent documentation.",
+      "tags": [
+        "install",
+        "getting-started",
+        "docs"
+      ],
+      "source": "docs",
+      "url": "https://hermes-agent.nousresearch.com/docs/getting-started/installation#desktop-packages-on-macos-windows-and-linux",
+      "date": "2026-11-30"
     }
   ]
 }
