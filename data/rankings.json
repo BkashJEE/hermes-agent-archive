@@ -1,7 +1,7 @@
 {
   "version": 1,
   "model": "jev-latest",
-  "classifiedAt": "2026-11-30T19:27:52.756Z",
+  "classifiedAt": "2026-11-30T20:29:27.102Z",
   "policy": "usefulness band, then public popularity, then usefulness score; alphabetical ties; never date",
   "results": {
     "story-solo-building-a-job-site-app-where-the-agent-files-its-own-t": {
@@ -9123,6 +9123,12 @@
       "usefulness": 1.69,
       "popularity": "unknown",
       "confidence": 0.36
+    },
+    "doc-getting-started-installation-desktop-packages-on-macos-windows-and-linux": {
+      "input": "bdbd3c9fbef854547e56d8c3b1d846888e8ed6143cba702362307ab9959e3c4a",
+      "usefulness": 2.64,
+      "popularity": "unknown",
+      "confidence": 0.52
     }
   }
 }
