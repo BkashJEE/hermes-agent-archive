@@ -7,6 +7,14 @@
 <description>Sourced Hermes Agent workflows, prompts, skills and projects, as they are added. Dates are arrival dates.</description>
 <language>en</language>
 <item>
+<title>Hermes Agent v0.23.6</title>
+<link>https://hermes-agent-archive.vercel.app/entry/release-v0-23-6</link>
+<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/release-v0-23-6</guid>
+<pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
+<category>Releases</category>
+<description>Patch release. This tag rolls up the ~586 PRs merged since v0.23.5 into a stable release for the GitHub release (CLI and installers), the Microsoft Store app, Docker and Hermes Cloud. Full curated notes for this…</description>
+</item>
+<item>
 <title>Desktop packages on macOS, Windows, and Linux</title>
 <link>https://hermes-agent-archive.vercel.app/entry/doc-getting-started-installation-desktop-packages-on-macos-windows-and-linux</link>
 <guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/doc-getting-started-installation-desktop-packages-on-macos-windows-and-linux</guid>
@@ -477,14 +485,6 @@
 <pubDate>Wed, 21 Oct 2026 12:00:00 GMT</pubDate>
 <category>Use Cases</category>
 <description>I have a Hermes band manager bot. … It generates and updates Deezer playlists (to practise to) and a PDF of the setlist for upcoming gigs from a text prompt. … Astronomy plannin…</description>
-</item>
-<item>
-<title>Hermes tidied a family recipe box in Mealie and fills the weekly Kroger pickup cart</title>
-<link>https://hermes-agent-archive.vercel.app/entry/story-hermes-tidied-a-family-recipe-box-in-mealie-and-fills-the-we</link>
-<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/story-hermes-tidied-a-family-recipe-box-in-mealie-and-fills-the-we</guid>
-<pubDate>Wed, 21 Oct 2026 12:00:00 GMT</pubDate>
-<category>Use Cases</category>
-<description>I found out Kroger has an API, so I had Hermes via gpt sol 6.1 plan out access to my pickup cart. … It cleaned them up, matched the ingredients to what mealie has them listed un…</description>
 </item>
 </channel>
 </rss>

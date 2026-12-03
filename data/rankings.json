@@ -1,7 +1,7 @@
 {
   "version": 1,
   "model": "jev-latest",
-  "classifiedAt": "2026-12-03T07:44:52.164Z",
+  "classifiedAt": "2026-12-03T09:22:52.764Z",
   "policy": "usefulness band, then public popularity, then usefulness score; alphabetical ties; never date",
   "results": {
     "story-solo-building-a-job-site-app-where-the-agent-files-its-own-t": {
@@ -8141,10 +8141,10 @@
       "confidence": 0.57
     },
     "release-v2026-9-7": {
-      "input": "f225e63ee3b94810c209a179c8eb2eef9a5db9abc00e3def8c003d13fdbd664c",
-      "usefulness": 0.08,
+      "input": "d073099672fef735fa57a983efa99701e49b987cdb0e2afa0a75494f255a0b50",
+      "usefulness": 1.17,
       "popularity": "unknown",
-      "confidence": 0.94
+      "confidence": 0.43
     },
     "release-v2026-8-31": {
       "input": "ec70c0838e173ce707230027b64ee635e04a3b994c72c4086e79711403bd6189",
@@ -9127,6 +9127,12 @@
     "doc-getting-started-installation-desktop-packages-on-macos-windows-and-linux": {
       "input": "bdbd3c9fbef854547e56d8c3b1d846888e8ed6143cba702362307ab9959e3c4a",
       "usefulness": 2.64,
+      "popularity": "unknown",
+      "confidence": 0.52
+    },
+    "release-v0-23-6": {
+      "input": "7573e0b7a8b6f797e216580ca7219a4494ed7dc10b665e673e08e5370725f97b",
+      "usefulness": 0.73,
       "popularity": "unknown",
       "confidence": 0.52
     }
