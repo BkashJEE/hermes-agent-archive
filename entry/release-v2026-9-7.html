@@ -40,9 +40,10 @@
 <p>Measured at commit `6178e9f4eed8d99f4fc550add939d58c7bed6206`, the window since v0.21.0 contains 5,139 non-merge commits across 4,364 changed files (+601,014 / −768,419). GitHub reports 632 merged PRs in the release window at preparation time. These figures exclude the release-version commit.</p>
 <p>The rollup includes the codebase modularization, file-operation and startup performance work, provider and model updates, desktop session controls and browser annotations, MCP authorization improvements, cron scheduling and delivery fixes, and delegation reliability improvements. This patch does not attempt to enumerate or announce every feature in the window.</p>
 <p>Full curated release notes for this window will ship with v0.22.0, covering everything since v0.21.0, including the intervening patch releases, feature details, and complete contributor credits.</p>
+<p>Security</p>
+<p>• Fixes [GHSA-8hwc-9vw4-p6q9](https://github.com/NousResearch/hermes-agent/security/advisories/GHSA-8hwc-9vw4-p6q9) (High): on a messaging gateway, any chat user allowed to talk to the agent could run shell commands as the Hermes process by adding a goal quality gate, outside the configured terminal backend. `/goal gate add` now requires a sender listed in `allow_admin_from` (DMs) or `group_allow_admin_from` (groups) and is refused otherwise, including when no admin list is configured. Listing, removing and clearing gates are unchanged (#101499).</p>
 <p>Updating</p>
-<p>• Existing install: `hermes update`<br>• Fresh install: `curl -fsSL https://raw.githubusercontent.com/NousResearch/hermes-agent/main/scripts/install.sh | bash`<br>• Managed deployments should update through their deployment tooling using the new tag.</p>
-<p>Full Changelog: [v2026.8.31...v2026.9.7](https://github.com/NousResearch/hermes-agent/compare/v2026.8.31...v2026.9.7)</p>
+<p>…</p>
 <p>Full release notes: https://github.com/NousResearch/hermes-agent/releases/tag/v2026.9.7</p>
 
 
