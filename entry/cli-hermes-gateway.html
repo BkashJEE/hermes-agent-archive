@@ -5,19 +5,19 @@
 <meta name="color-scheme" content="dark light">
 <script>/* Colour scheme before first paint: a stored choice wins, otherwise the system's. Same snippet on every page, so the archive looks the same from one page to the next. */(function(){try{var s=localStorage.getItem('hermes-scheme');if(s==='light'||s==='dark')document.documentElement.dataset.scheme=s;var t=localStorage.getItem('ha-theme');if(t==='broadsheet')document.documentElement.dataset.theme=t;}catch(e){}})();</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>hermes gateway · Hermes Agent Archive</title>
-<meta name="description" content="Run or manage the messaging gateway service.">
+<title>How do I check or restart the Hermes gateway? · Hermes Agent Archive</title>
+<meta name="description" content="The gateway runs messaging platforms and the cron ticker. Check it with hermes gateway status; restart an installed service with hermes gateway restart.">
 <link rel="canonical" href="https://hermes-agent-archive.vercel.app/entry/cli-hermes-gateway">
 <meta property="og:type" content="article">
-<meta property="og:title" content="hermes gateway">
-<meta property="og:description" content="Run or manage the messaging gateway service.">
+<meta property="og:title" content="How do I check or restart the Hermes gateway?">
+<meta property="og:description" content="The gateway runs messaging platforms and the cron ticker. Check it with hermes gateway status; restart an installed service with hermes gateway restart.">
 <meta property="og:url" content="https://hermes-agent-archive.vercel.app/entry/cli-hermes-gateway">
 <meta property="og:image" content="https://hermes-agent-archive.vercel.app/assets/social/commands.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="hermes gateway">
-<meta name="twitter:description" content="Run or manage the messaging gateway service.">
+<meta name="twitter:title" content="How do I check or restart the Hermes gateway?">
+<meta name="twitter:description" content="The gateway runs messaging platforms and the cron ticker. Check it with hermes gateway status; restart an installed service with hermes gateway restart.">
 <meta name="twitter:image" content="https://hermes-agent-archive.vercel.app/assets/social/commands.png">
 <link rel="icon" type="image/svg+xml" href="/assets/mark.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -25,19 +25,24 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/css/style.css">
 <link rel="stylesheet" href="/assets/css/doc.css">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"hermes gateway","description":"Run or manage the messaging gateway service.","url":"https://hermes-agent-archive.vercel.app/entry/cli-hermes-gateway","inLanguage":"en","isPartOf":{"@type":"WebSite","name":"Hermes Agent Archive","url":"https://hermes-agent-archive.vercel.app/"},"image":"https://hermes-agent-archive.vercel.app/assets/social/commands.png","datePublished":"2026-09-24","citation":"https://hermes-agent.nousresearch.com/docs/reference/cli-commands","keywords":"cli, reference"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"How do I check or restart the Hermes gateway?","description":"The gateway runs messaging platforms and the cron ticker. Check it with hermes gateway status; restart an installed service with hermes gateway restart.","url":"https://hermes-agent-archive.vercel.app/entry/cli-hermes-gateway","inLanguage":"en","isPartOf":{"@type":"WebSite","name":"Hermes Agent Archive","url":"https://hermes-agent-archive.vercel.app/"},"image":"https://hermes-agent-archive.vercel.app/assets/social/commands.png","datePublished":"2026-09-24","citation":"https://hermes-agent.nousresearch.com/docs/reference/cli-commands","keywords":"cli, reference"}</script>
 </head>
 <body>
 <div class="doc">
 <header><a href="/">Hermes Agent Archive</a> / <a href="/shelf/commands">Commands</a></header>
 
 <article>
-<h1>hermes gateway</h1>
-
+<h1>How do I check or restart the Hermes gateway?</h1>
+<p class="lede answer">The gateway is the background service that runs messaging platforms and the in-process cron ticker. Check it with <code>hermes gateway status</code>. Restart an installed service with <code>hermes gateway restart</code>. On WSL, official docs recommend <code>hermes gateway run</code> (for example inside tmux) instead of <code>hermes gateway start</code>.</p>
+<pre><code>hermes gateway status
+hermes gateway restart</code></pre>
 <p class="meta">From Official Docs · September 24, 2026</p>
-<p>Run or manage the messaging gateway service.</p>
-<p>From the official Hermes Agent CLI reference.</p>
-<pre><code>hermes gateway</code></pre>
+<p>Main subcommands of <code>hermes gateway</code>:</p>
+<ul><li><code>status</code> — show service status</li><li><code>start</code>, <code>stop</code>, <code>restart</code> — control the installed systemd/launchd background service</li><li><code>run</code> — run in the foreground (recommended for WSL, Docker and Termux)</li><li><code>ensure</code> — discover or request a local session runtime without installing a service; emits JSON</li><li><code>install</code>, <code>uninstall</code> — manage the systemd (Linux) or launchd (macOS) service</li><li><code>setup</code> — interactive messaging-platform setup</li><li><code>list</code> — show whether each profile&#39;s gateway is running</li></ul>
+<p>When the gateway is running chat turns, cron jobs or background delegations, <code>stop</code> and <code>restart</code> list them and ask y/N before interrupting; <code>--yes</code> skips the question. <code>--all</code> acts on every profile&#39;s gateway.</p>
+<p>Source: <a href="https://hermes-agent.nousresearch.com/docs/reference/cli-commands#hermes-gateway">official CLI reference, hermes gateway</a>. Logs for this service: <code>hermes logs gateway</code> (<a href="/entry/cli-hermes-logs">hermes logs</a>).</p>
+<h2>When this doesn't work</h2>
+<ul><li><code>hermes gateway start</code> can fail on WSL because WSL&#39;s systemd support is unreliable; use <code>hermes gateway run</code>, for example <code>tmux new -s hermes &#39;hermes gateway run&#39;</code>.</li><li>With no terminal to ask on (scripts, cron), <code>stop</code> and <code>restart</code> refuse to interrupt live work unless <code>--yes</code> is passed.</li><li>Read the gateway log with <code>hermes logs gateway</code>.</li></ul>
 
 <ul class="tags"><li>#cli</li><li>#reference</li></ul>
 

@@ -1,0 +1,72 @@
+{
+  "_about": "Answer-first overlay, keyed by entry id. Merged at build time by scripts/build-pages.mjs; validated by scripts/check-data.mjs. Importers never touch this file. Fields (all optional; 'answer' switches on the answer-first layout): question (H1 + <title>, no site name), answer (1-2 sentences, `code` and [text](url) allowed), description (meta/og/twitter, 140-155 chars), snippet (copyable block, rendered right after the answer), canonicalId (another entry id; canonical/og:url/JSON-LD url), detail (replaces the stored detail), whenItFails (string or string[], sourced checks only), faq ([{q,a}], authored text only, adds FAQPage JSON-LD). Keys starting with _ are ignored.",
+  "cli-hermes-mcp": {
+    "question": "How do I add or test an MCP server in Hermes?",
+    "answer": "`hermes mcp` manages MCP server configs in this profile: list, add, test, and log in. It does not start Hermes as an MCP server any more — that moved to the `mcp-serve` plugin, and `hermes mcp serve` only prints the new spelling.",
+    "snippet": "hermes mcp list\nhermes mcp test <name>",
+    "description": "hermes mcp lists, adds, and tests MCP servers in this profile. To run Hermes itself as an MCP server, install the official mcp-serve plugin.",
+    "detail": "Subcommands of `hermes mcp`:\n- no subcommand or `picker` — interactive catalog picker for Nous-approved MCPs\n- `catalog` — list Nous-approved MCPs (plain text)\n- `install <name>` — install a catalog entry, for example `hermes mcp install deepwiki`\n- `add <name> [--url URL] [--command CMD] [--auth oauth|header] [--args ...]` — add a custom server with automatic tool discovery; put `--args` last\n- `remove <name>` (alias `rm`), `list` (alias `ls`), `test <name>`\n- `configure <name>` (alias `config`) — toggle tool selection for a server\n- `login <name>` — force re-authentication for an OAuth-based server\n\nTo run Hermes itself as an MCP server, install the official plugin with `hermes plugins install mcp-serve`, then point your client at `hermes mcp-serve`. See [Running Hermes as an MCP server](https://hermes-agent.nousresearch.com/docs/user-guide/features/mcp#running-hermes-as-an-mcp-server) and the [full start-as-server entry](/entry/review-commands-start-hermes-as-an-mcp-server).\n\nSource: [official CLI reference, hermes mcp](https://hermes-agent.nousresearch.com/docs/reference/cli-commands#hermes-mcp).",
+    "whenItFails": [
+      "Run `hermes mcp test <name>` to check the connection to one server.",
+      "For an OAuth-based server, `hermes mcp login <name>` forces re-authentication.",
+      "stdio server stderr is captured in the `mcp` log: `hermes logs mcp` (see [hermes logs](/entry/cli-hermes-logs))."
+    ],
+    "faq": [
+      {
+        "q": "Does `hermes mcp serve` still start Hermes as an MCP server?",
+        "a": "No. Running Hermes itself as an MCP server moved to the mcp-serve plugin (`hermes plugins install mcp-serve`, then `hermes mcp-serve`); `hermes mcp serve` prints that new spelling."
+      },
+      {
+        "q": "How do I check that an MCP server I added is reachable?",
+        "a": "Run `hermes mcp test <name>` to test the connection, and `hermes mcp list` to see configured servers."
+      }
+    ]
+  },
+  "review-commands-start-hermes-as-an-mcp-server": {
+    "question": "How do I start Hermes as an MCP server?",
+    "answer": "Install the official `mcp-serve` plugin, then point your MCP client at `hermes mcp-serve`. The old `hermes mcp serve` command only prints that new spelling and the install line.",
+    "snippet": "hermes plugins install mcp-serve",
+    "description": "Install the official mcp-serve plugin, then point your MCP client at hermes mcp-serve. The old hermes mcp serve command only prints the new spelling.",
+    "detail": "Then configure your MCP client (Claude Code, Claude Desktop, Cursor, Codex or any other) to launch the command `hermes` with the argument `mcp-serve`. If a client is already configured with `\"args\": [\"mcp\", \"serve\"]`, change it to `[\"mcp-serve\"]`; tool names and parameters are unchanged.\n\nTools, the `--tools` mode and its safety limits are documented in the plugin's README, linked from the official guide.\n\nSource: [Running Hermes as an MCP server](https://hermes-agent.nousresearch.com/docs/user-guide/features/mcp#running-hermes-as-an-mcp-server). To manage MCP servers Hermes connects to, see [hermes mcp](/entry/cli-hermes-mcp)."
+  },
+  "cli-hermes-logs": {
+    "question": "Where are Hermes logs and how do I read them?",
+    "answer": "Hermes writes logs to `~/.hermes/logs/` (or `<profile>/logs/` for a non-default profile). Use `hermes logs` to view, filter, or follow them — `agent` / `errors` for model and tool failures, `gateway` for messaging, `mcp` for stdio server stderr, `update` for failed updates.",
+    "snippet": "hermes logs\nhermes logs gateway -n 100\nhermes logs errors --since 30m -f",
+    "description": "Logs live in ~/.hermes/logs/. Use hermes logs to view or follow them: agent, errors, gateway, mcp, or update, depending on the problem you hit.",
+    "detail": "Usage: `hermes logs [log_name] [options]`. Log names:\n- `agent` (default) — agent.log: API calls, tool dispatch, session lifecycle\n- `errors` — errors.log: warnings and errors only\n- `gateway` — gateway.log: platform connections, message dispatch, webhook events\n- `gui` — gui.log: dashboard, TUI-gateway, PTY-bridge and websocket events\n- `desktop` — desktop.log: the Electron desktop app\n- `mcp` — mcp-stderr.log: stderr of every stdio MCP server\n- `update` — update.log: full output of `hermes update` runs\n- `handoff` — desktop-update-handoff.log: desktop-driven update hand-off stages\n\nOptions:\n- `-n`, `--lines <N>` — lines to show (default 50)\n- `-f`, `--follow` — follow in real time, like `tail -f`\n- `--level <LEVEL>` — minimum level: DEBUG, INFO, WARNING, ERROR, CRITICAL\n- `--session <ID>` — only lines containing a session ID substring\n- `--since <TIME>` — relative time such as `30m`, `1h`, `2d`\n- `--component <NAME>` — gateway, agent, tools, cli or cron\n\nFilters combine: a line must pass all of them. `hermes logs list` shows available files with sizes, including rotated ones.\n\nSource: [official CLI reference, hermes logs](https://hermes-agent.nousresearch.com/docs/reference/cli-commands#hermes-logs)."
+  },
+  "cli-hermes-gateway": {
+    "question": "How do I check or restart the Hermes gateway?",
+    "answer": "The gateway is the background service that runs messaging platforms and the in-process cron ticker. Check it with `hermes gateway status`. Restart an installed service with `hermes gateway restart`. On WSL, official docs recommend `hermes gateway run` (for example inside tmux) instead of `hermes gateway start`.",
+    "snippet": "hermes gateway status\nhermes gateway restart",
+    "description": "The gateway runs messaging platforms and the cron ticker. Check it with hermes gateway status; restart an installed service with hermes gateway restart.",
+    "detail": "Main subcommands of `hermes gateway`:\n- `status` — show service status\n- `start`, `stop`, `restart` — control the installed systemd/launchd background service\n- `run` — run in the foreground (recommended for WSL, Docker and Termux)\n- `ensure` — discover or request a local session runtime without installing a service; emits JSON\n- `install`, `uninstall` — manage the systemd (Linux) or launchd (macOS) service\n- `setup` — interactive messaging-platform setup\n- `list` — show whether each profile's gateway is running\n\nWhen the gateway is running chat turns, cron jobs or background delegations, `stop` and `restart` list them and ask y/N before interrupting; `--yes` skips the question. `--all` acts on every profile's gateway.\n\nSource: [official CLI reference, hermes gateway](https://hermes-agent.nousresearch.com/docs/reference/cli-commands#hermes-gateway). Logs for this service: `hermes logs gateway` ([hermes logs](/entry/cli-hermes-logs)).",
+    "whenItFails": [
+      "`hermes gateway start` can fail on WSL because WSL's systemd support is unreliable; use `hermes gateway run`, for example `tmux new -s hermes 'hermes gateway run'`.",
+      "With no terminal to ask on (scripts, cron), `stop` and `restart` refuse to interrupt live work unless `--yes` is passed.",
+      "Read the gateway log with `hermes logs gateway`."
+    ]
+  },
+  "cli-hermes-doctor": {
+    "question": "How do I diagnose a broken Hermes install?",
+    "answer": "Run `hermes doctor` from your terminal to check config, dependencies, and API connectivity. It exits 0 when the report lists no unresolved problems, and 1 when at least one remains — including problems `--fix` could not repair.",
+    "snippet": "hermes doctor\nhermes doctor --fix",
+    "description": "Run hermes doctor to check config, dependencies, and API connectivity. It exits 0 when nothing is unresolved, and 1 when at least one problem remains.",
+    "detail": "`--fix` attempts automatic repairs where possible. Because of the exit status, a health gate or CI step can trust `hermes doctor` as a check.\n\nThe API Connectivity section includes an IPv6 route check: it opens one short (2 s) IPv6 TCP connection to a known dual-stack host. A route that is advertised but only times out is reported as a warning naming the remedy, `network.force_ipv4: true`. Having no IPv6 route at all is healthy and reported as OK; the check is skipped when `force_ipv4` is already set.\n\nConfig Structure also flags any list or mapping setting stored as one quoted string (for example `plugins.enabled: '[\"a\",\"b\"]'`): every reader ignores such a string. The finding names the key and the `hermes config set <key> '<literal>'` command that stores a real list. `--fix` does not rewrite the file.\n\nSource: [official CLI reference, hermes doctor](https://hermes-agent.nousresearch.com/docs/reference/cli-commands#hermes-doctor)."
+  },
+  "cli-restart": {
+    "question": "How do I restart the Hermes gateway?",
+    "answer": "There is no top-level `restart` command. To restart the installed Hermes gateway service, run `hermes gateway restart`. On a terminal it will ask before interrupting live chats or cron jobs; pass `--yes` to skip the prompt.",
+    "snippet": "hermes gateway restart",
+    "description": "There is no top-level restart command. Restart the installed Hermes gateway with hermes gateway restart. Pass --yes to skip the confirmation prompt.",
+    "detail": "`restart` is a subcommand of `hermes gateway`. With no terminal to ask on (scripts, cron) it refuses unless `--yes` is passed; `--all` restarts every profile's gateway.\n\nFull guide: [How do I check or restart the Hermes gateway?](/entry/cli-hermes-gateway)\n\nSource: the `restart` row in [official CLI reference, hermes gateway](https://hermes-agent.nousresearch.com/docs/reference/cli-commands#hermes-gateway)."
+  },
+  "cli-gateway": {
+    "question": "gateway (see hermes gateway)",
+    "answer": "This is a short alias page. The full guide to checking, starting, or restarting the Hermes gateway is [hermes gateway](/entry/cli-hermes-gateway).",
+    "description": "This is a short alias page for the Hermes gateway command. The full guide to checking, starting, or restarting the gateway is at hermes gateway.",
+    "canonicalId": "cli-hermes-gateway",
+    "detail": "Read the full guide: [How do I check or restart the Hermes gateway?](/entry/cli-hermes-gateway)\n\nSource: [official CLI reference, hermes gateway](https://hermes-agent.nousresearch.com/docs/reference/cli-commands#hermes-gateway)."
+  }
+}
