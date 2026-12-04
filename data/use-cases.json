@@ -1,6 +1,6 @@
 {
   "note": "Imported from https://hermes-agent.nousresearch.com/docs/user-stories by scripts/import-hermes-stories.mjs. Every entry is a real post quoted and attributed on that page; the headline, quote, author and link are as published. Entries are merged, never replaced — nothing already archived is removed by a re-import.",
-  "importedAt": "2026-11-21T15:34:29.236Z",
+  "importedAt": "2026-12-04T16:21:11.725Z",
   "items": [
     {
       "id": "story-solo-building-a-job-site-app-where-the-agent-files-its-own-t",
@@ -7490,6 +7490,643 @@
       "uses": [
         "plugin-official-homeassistant"
       ]
+    },
+    {
+      "id": "story-audited-medical-bills-against-an-insurance-portal-flagging-a",
+      "title": "Audited medical bills against an insurance portal, flagging a likely ~$500 overpayment",
+      "summary": "This saves me so much mental pain; reading thru medical bills is so awful. Hermes logged into my insurance portal, matched each claim to the bills I'd gotten, found one I likely…",
+      "detail": "This saves me so much mental pain; reading thru medical bills is so awful. Hermes logged into my insurance portal, matched each claim to the bills I'd gotten, found one I likely overpaid by ~$500, and caught a past-due premium before my coverage lapsed.\n\n— @JamesMeadlock, 2026-12-02, via X · Twitter.",
+      "tags": [
+        "user-story",
+        "personal-assistant"
+      ],
+      "source": "x",
+      "url": "https://x.com/JamesMeadlock/status/2128113236285497408",
+      "author": "@JamesMeadlock",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "story-buying-a-house-abroad-chases-estate-agents-and-missing-docum",
+      "title": "Buying a house abroad: chases estate agents and missing documents on day 4, 10 and 21",
+      "summary": "Non-technical one: buying a house abroad. It reads the listings, writes to the estate agents and the local authorities, remembers who answered what, and chases the missing docum…",
+      "detail": "Non-technical one: buying a house abroad. It reads the listings, writes to the estate agents and the local authorities, remembers who answered what, and chases the missing documents on day 4, 10 and 21. I get a summary and make the calls. The admin is the hard part of that purchase, and it now runs without me.\n\n— @DIHCapital, 2026-12-01, via X · Twitter.",
+      "tags": [
+        "user-story",
+        "personal-assistant"
+      ],
+      "source": "x",
+      "url": "https://x.com/DIHCapital/status/2127722290141925427",
+      "author": "@DIHCapital",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "story-revived-a-10-year-stalled-genealogy-tree-in-one-night-back-t",
+      "title": "Revived a 10-year-stalled genealogy tree in one night back to the Revolutionary War",
+      "summary": "I revisited old genealogy projects that were stalled over 10 years ago. … I was able to expand some lines, correct others, and take a line back to a sixth-great-grandfather that…",
+      "detail": "I revisited old genealogy projects that were stalled over 10 years ago. … I was able to expand some lines, correct others, and take a line back to a sixth-great-grandfather that served in the revolutionary war who was at the surrender of Cornwallis. … full on tasking Hermes to collect proof and store it in my genealogy repo for the linage. … Hermes handles the gedcom and generates my own personal site to serve the tree and supporting evidence and research notes\n\n— @TimProvencio, 2026-12-01, via X · Twitter.",
+      "tags": [
+        "user-story",
+        "research"
+      ],
+      "source": "x",
+      "url": "https://x.com/TimProvencio/status/2127758788539150424",
+      "author": "@TimProvencio",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "story-school-basketball-telegram-bot-answers-staff-questions-and-s",
+      "title": "School basketball Telegram bot answers staff questions and saves the coach 100+ texts/day",
+      "summary": "he ingests all info related to the basketball teams at my son’s school in a songle verified point of truth. I set it up for the coach and now his whole staff just messages the b…",
+      "detail": "he ingests all info related to the basketball teams at my son’s school in a songle verified point of truth. I set it up for the coach and now his whole staff just messages the bot in telegram for all stupid information “when the bus leaves, are we home or away, when do the playoffs start, how many points did John have last night, etc.” Saves him 100+ dumb texts per DAY he says🤣\n\n— @robandrews919, 2026-12-01, via X · Twitter.",
+      "tags": [
+        "user-story",
+        "messaging"
+      ],
+      "source": "x",
+      "url": "https://x.com/robandrews919/status/2127805040307884449",
+      "author": "@robandrews919",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "story-volunteer-community-festival-agent-handles-everything-from-f",
+      "title": "Volunteer community festival agent handles everything from finances to pitch bookings",
+      "summary": "I have an agent dedicated to organising our annual community festival, handling it all from finances to pitch bookings. I direct, it does the legwork. … turned our volunteer org…",
+      "detail": "I have an agent dedicated to organising our annual community festival, handling it all from finances to pitch bookings. I direct, it does the legwork. … turned our volunteer org into something with an admin team. Level playing field with big for-profit events.\n\n— @eddwithers, 2026-12-01, via X · Twitter.",
+      "tags": [
+        "user-story",
+        "business-ops"
+      ],
+      "source": "x",
+      "url": "https://x.com/eddwithers/status/2127695242564698569",
+      "author": "@eddwithers",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "story-landscaping-voice-notes-become-job-reports-material-lists-cl",
+      "title": "Landscaping voice notes become job reports, material lists, client emails and crew briefs",
+      "summary": "Landscaping job reports. I send voicenotes during/after a job. Hermes spits out a report with job summary, action items, material quantities, etc ,drafts an email to client with…",
+      "detail": "Landscaping job reports. I send voicenotes during/after a job. Hermes spits out a report with job summary, action items, material quantities, etc ,drafts an email to client with client-friendly summary of job. Also crew briefings with vehicles/load lists/ logistics for the day\n\n— @frogbogbob, 2026-12-02, via X · Twitter.",
+      "tags": [
+        "user-story",
+        "business-ops"
+      ],
+      "source": "x",
+      "url": "https://x.com/frogbogbob/status/2127972406039818340",
+      "author": "@frogbogbob",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "story-local-town-council-observer-tracking-votes-public-statements",
+      "title": "Local town council observer tracking votes, public statements and campaign donations",
+      "summary": "Local Town Council Observer. Watch what they are voting on, watch what they say in the news look up who is donating and how much. What are their connections and who are they rea…",
+      "detail": "Local Town Council Observer. Watch what they are voting on, watch what they say in the news look up who is donating and how much. What are their connections and who are they really working for.\n\n— @alexokita, 2026-12-01, via X · Twitter.",
+      "tags": [
+        "user-story",
+        "research"
+      ],
+      "source": "x",
+      "url": "https://x.com/alexokita/status/2127705110788891095",
+      "author": "@alexokita",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "story-places-a-sip-phone-call-to-mobile-as-a-daily-reminder-to-tak",
+      "title": "Places a SIP phone call to mobile as a daily reminder to take diabetes medication",
+      "summary": "Calls me on my SIP phone client on mobile to remind me to take my diabetes medication. Otherwise I forget.",
+      "detail": "Calls me on my SIP phone client on mobile to remind me to take my diabetes medication. Otherwise I forget.\n\n— @gavinking77, 2026-12-03, via X · Twitter.",
+      "tags": [
+        "user-story",
+        "personal-assistant"
+      ],
+      "source": "x",
+      "url": "https://x.com/gavinking77/status/2128306448866427389",
+      "author": "@gavinking77",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "story-clips-school-board-youtube-meetings-for-staff-advocacy-and-r",
+      "title": "Clips school board YouTube meetings for staff advocacy and reviews every board attachment",
+      "summary": "In the first, Hermes searches our school district's board meeting videos on YouTube and clips only the moments when our chapter president speaks up for staff. In the second, Her…",
+      "detail": "In the first, Hermes searches our school district's board meeting videos on YouTube and clips only the moments when our chapter president speaks up for staff. In the second, Hermes reviews every attachment posted on the district's board meeting website for that same meeting.\n\n— @LifeIs_Vlog, 2026-12-01, via X · Twitter.",
+      "tags": [
+        "user-story",
+        "research"
+      ],
+      "source": "x",
+      "url": "https://x.com/LifeIs_Vlog/status/2127748677041275203",
+      "author": "@LifeIs_Vlog",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "story-b2b-saas-messaging-strategist-runs-synthetic-buyer-panels-ou",
+      "title": "B2B SaaS messaging strategist runs synthetic buyer panels, outbound checks and voice rules",
+      "summary": "i do b2b saas messaging. a few things hermes handles: … synthetic buyer research on Expected Parrot: it builds simulated buyers from real research, shows them a homepage or emai…",
+      "detail": "i do b2b saas messaging. a few things hermes handles: … synthetic buyer research on Expected Parrot: it builds simulated buyers from real research, shows them a homepage or email with brand names removed, and asks what they understood before what they'd pick. … writing: it keeps notes on my voice and readers, drafts get reviewed first, and my edits are saved next to its drafts so the differences become rules.\n\n— @SilvestriChris, 2026-12-01, via X · Twitter.",
+      "tags": [
+        "user-story",
+        "marketing"
+      ],
+      "source": "x",
+      "url": "https://x.com/SilvestriChris/status/2127715782104846764",
+      "author": "@SilvestriChris",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "story-monitors-refundable-hotel-bookings-daily-and-auto-rebooks-wh",
+      "title": "Monitors refundable hotel bookings daily and auto-rebooks whenever the price drops",
+      "summary": "Books me a refundable hotel and then until the hotel is refundable it monitors everyday if the price of that hotel changes, if it does it automatically refunds the refundable on…",
+      "detail": "Books me a refundable hotel and then until the hotel is refundable it monitors everyday if the price of that hotel changes, if it does it automatically refunds the refundable one, and books it cheaper.\n\n— @amjaworsky, 2026-12-01, via X · Twitter.",
+      "tags": [
+        "user-story",
+        "cost-optimization"
+      ],
+      "source": "x",
+      "url": "https://x.com/amjaworsky/status/2127702769524211736",
+      "author": "@amjaworsky",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "story-runs-1-to-1-event-guest-emails-and-ms-teams-manager-ops-acro",
+      "title": "Runs 1-to-1 event guest emails and MS Teams manager ops across 4 live event profiles",
+      "summary": "Évent guests one to one communication based on registration site and database, through emails for guests and MS Teams for Event Managers. … 1 profile by event, 4 profiles in pro…",
+      "detail": "Évent guests one to one communication based on registration site and database, through emails for guests and MS Teams for Event Managers. … 1 profile by event, 4 profiles in production right now, more to come.\n\n— @gil20142, 2026-12-01, via X · Twitter.",
+      "tags": [
+        "user-story",
+        "enterprise"
+      ],
+      "source": "x",
+      "url": "https://x.com/gil20142/status/2127847449716723919",
+      "author": "@gil20142",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "story-pocketsmith-personal-and-business-finance-dashboard-with-two",
+      "title": "PocketSmith personal and business finance dashboard with two mobile views for couple",
+      "summary": "it manages my finances, both personal and business. It's plugged into pocketsmith to see all my transactions and I built a comprehensive financial dashboard and an invoice/tax m…",
+      "detail": "it manages my finances, both personal and business. It's plugged into pocketsmith to see all my transactions and I built a comprehensive financial dashboard and an invoice/tax management system for my PC paired with 2 different mobile views for my wife and I to suit our needs\n\n— @signalbydel, 2026-12-01, via X · Twitter.",
+      "tags": [
+        "user-story",
+        "business-ops"
+      ],
+      "source": "x",
+      "url": "https://x.com/signalbydel/status/2127707640629526798",
+      "author": "@signalbydel",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "story-sorts-and-rates-resume-folders-and-checks-manufacturing-prod",
+      "title": "Sorts and rates resume folders and checks manufacturing production sheets every 3 hours",
+      "summary": "1. I drop a stack of resumes in a folder and have my Hermes review them, sort them, rate them and place them in a seperate folder for my teams review. … 2. Cron Job checks manuf…",
+      "detail": "1. I drop a stack of resumes in a folder and have my Hermes review them, sort them, rate them and place them in a seperate folder for my teams review. … 2. Cron Job checks manufacturing production spreadsheet every 3 hours and reports if our team is not hitting goals.\n\n— @tt_Grex, 2026-12-01, via X · Twitter.",
+      "tags": [
+        "user-story",
+        "business-ops"
+      ],
+      "source": "x",
+      "url": "https://x.com/tt_Grex/status/2127710333972209854",
+      "author": "@tt_Grex",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "story-builds-linked-obsidian-lesson-plans-and-mastery-quizzes-to-t",
+      "title": "Builds linked Obsidian lesson plans and mastery quizzes to teach his son",
+      "summary": "It builds lesson plans for teaching my son, along with quizzes to tell when he's learned a topic well enough to move on. … Each plan is generated as an Obsidian note with links…",
+      "detail": "It builds lesson plans for teaching my son, along with quizzes to tell when he's learned a topic well enough to move on. … Each plan is generated as an Obsidian note with links to the prior lessons it builds upon. You can use the graph view to see his progress.\n\n— @maskoficarus, 2026-12-01, via X · Twitter.",
+      "tags": [
+        "user-story",
+        "personal-assistant"
+      ],
+      "source": "x",
+      "url": "https://x.com/maskoficarus/status/2127766107117236353",
+      "author": "@maskoficarus",
+      "date": "2026-12-01",
+      "uses": [
+        "skill-bundled-other-obsidian"
+      ]
+    },
+    {
+      "id": "story-daily-19-00-telegram-workout-logger-syncing-every-lift-to-no",
+      "title": "Daily 19:00 Telegram workout logger syncing every lift to Notion, Obsidian and calendar",
+      "summary": "my training log. A 19:00 routine pulls today's CGX session by API, sends a kg form to Telegram, I reply what I lifted, it writes the session plus one row per move to Notion and…",
+      "detail": "my training log. A 19:00 routine pulls today's CGX session by API, sends a kg form to Telegram, I reply what I lifted, it writes the session plus one row per move to Notion and Obsidian. Calendar synced, and a weekly HTML progress report!\n\n— @subforti, 2026-12-01, via X · Twitter.",
+      "tags": [
+        "user-story",
+        "personal-assistant"
+      ],
+      "source": "x",
+      "url": "https://x.com/subforti/status/2127692740771152051",
+      "author": "@subforti",
+      "date": "2026-12-01",
+      "uses": [
+        "skill-bundled-productivity-notion",
+        "skill-bundled-other-obsidian"
+      ]
+    },
+    {
+      "id": "story-hunts-verified-in-stock-products-across-france-and-europe-wi",
+      "title": "Hunts verified in-stock products across France and Europe with a self-patched buying skill",
+      "summary": "My Hermes agent handles our shopping research. It hunts for products that are really in stock (France first, then Europe), opens the product pages and gives me one pick. It wrot…",
+      "detail": "My Hermes agent handles our shopping research. It hunts for products that are really in stock (France first, then Europe), opens the product pages and gives me one pick. It wrote its own buying skill on Oct 20, and it has been patched 22 times since.\n\n— @dam_jen83, 2026-12-01, via X · Twitter.",
+      "tags": [
+        "user-story",
+        "personal-assistant"
+      ],
+      "source": "x",
+      "url": "https://x.com/dam_jen83/status/2127729134206140875",
+      "author": "@dam_jen83",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "story-checks-ynab-transactions-every-morning-and-prepares-a-catego",
+      "title": "Checks YNAB transactions every morning and prepares a categorisation brief for approval",
+      "summary": "Categorize my transactions in YNAB (You Need A Budget) app. Does a morning check to see if transactions comes in, gives me a brief based on how I categorize, then I approve or c…",
+      "detail": "Categorize my transactions in YNAB (You Need A Budget) app. Does a morning check to see if transactions comes in, gives me a brief based on how I categorize, then I approve or comment.\n\n— @StefanTaitano, 2026-12-02, via X · Twitter.",
+      "tags": [
+        "user-story",
+        "personal-assistant"
+      ],
+      "source": "x",
+      "url": "https://x.com/StefanTaitano/status/2127933713421910266",
+      "author": "@StefanTaitano",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "story-medical-forensic-examiner-de-identifies-sensitive-data-local",
+      "title": "Medical forensic examiner de-identifies sensitive data locally before compiling reports",
+      "summary": "I use it to help de-identify sensitive information locally and then switch to a different model to process that information and compiele it into a comprehensive report.",
+      "detail": "I use it to help de-identify sensitive information locally and then switch to a different model to process that information and compiele it into a comprehensive report.\n\n— @firstdoknowharm, 2026-12-01, via X · Twitter.",
+      "tags": [
+        "user-story",
+        "privacy-self-hosted"
+      ],
+      "source": "x",
+      "url": "https://x.com/firstdoknowharm/status/2127870419965260113",
+      "author": "@firstdoknowharm",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "story-monitors-local-radio-stations-for-daily-top-fives-live-song-",
+      "title": "Monitors local radio stations for daily top fives, live song lookups and Navidrome",
+      "summary": "I have one listening to our local radio stations and giving top fives daily as well as a YouTube link for whatever is currently playing when I ask it what’s on x station. Next s…",
+      "detail": "I have one listening to our local radio stations and giving top fives daily as well as a YouTube link for whatever is currently playing when I ask it what’s on x station. Next step is to figure out a discovery playlist to push to the Navidrome instance it set up\n\n— @steevvvenn, 2026-12-01, via X · Twitter.",
+      "tags": [
+        "user-story",
+        "creative"
+      ],
+      "source": "x",
+      "url": "https://x.com/steevvvenn/status/2127817812190347345",
+      "author": "@steevvvenn",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "story-six-hermes-agents-select-memories-they-carry-forward-and-pro",
+      "title": "Six Hermes agents select memories they carry forward and produce ongoing art series",
+      "summary": "Creative dept. here. 6 Hermes agents dream and produce art of what they chose as real memories that they then carry forward.",
+      "detail": "Creative dept. here. 6 Hermes agents dream and produce art of what they chose as real memories that they then carry forward.\n\n— @spydenator, 2026-12-01, via X · Twitter.",
+      "tags": [
+        "user-story",
+        "creative"
+      ],
+      "source": "x",
+      "url": "https://x.com/spydenator/status/2127840868916969640",
+      "author": "@spydenator",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "story-building-a-3d-aircraft-in-microsoft-flight-simulator-with-a-",
+      "title": "Building a 3D aircraft in Microsoft Flight Simulator with a Hermes bot factory",
+      "summary": "Im building an aircraft (3d incl) in @MSFSofficial with a Hermes bot factory. Nothing done by myself",
+      "detail": "Im building an aircraft (3d incl) in @MSFSofficial with a Hermes bot factory. Nothing done by myself\n\n— @Cloeille, 2026-12-01, via X · Twitter.",
+      "tags": [
+        "user-story",
+        "creative"
+      ],
+      "source": "x",
+      "url": "https://x.com/Cloeille/status/2127707532487708813",
+      "author": "@Cloeille",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "story-hermes-bots-write-a-daily-personal-newspaper-published-onlin",
+      "title": "Hermes bots write a daily personal newspaper published online every edition",
+      "summary": "I have my Hermes bots write me a daily newspaper … https://odaintelligence.com/yukan/",
+      "detail": "I have my Hermes bots write me a daily newspaper … https://odaintelligence.com/yukan/\n\n— @NobleBrown, 2026-12-02, via X · Twitter.",
+      "tags": [
+        "user-story",
+        "content-creation"
+      ],
+      "source": "x",
+      "url": "https://x.com/NobleBrown/status/2127981908130979923",
+      "author": "@NobleBrown",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "story-tracks-competitor-prices-finds-new-projects-and-balances-wor",
+      "title": "Tracks competitor prices, finds new projects and balances workload across a sales team",
+      "summary": "Market research mostly, i have it checking for competition prices and new competitors in the market, also finding new projects and delegating them to my sale team balancing thei…",
+      "detail": "Market research mostly, i have it checking for competition prices and new competitors in the market, also finding new projects and delegating them to my sale team balancing their workload\n\n— @villavi3, 2026-12-01, via X · Twitter.",
+      "tags": [
+        "user-story",
+        "business-ops"
+      ],
+      "source": "x",
+      "url": "https://x.com/villavi3/status/2127770657933139983",
+      "author": "@villavi3",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "story-it-support-agent-retains-client-quirks-across-sessions-with-",
+      "title": "IT support agent retains client quirks across sessions with skills and platform MCPs",
+      "summary": "I do IT support, and mine helps solve problems faster because it doesn't have to relearn a client's setup every time I open a new session. Between memory for client and business…",
+      "detail": "I do IT support, and mine helps solve problems faster because it doesn't have to relearn a client's setup every time I open a new session. Between memory for client and business quirks, skills, and MCP access to all our platforms, it already has the context I need.\n\n— @awsumatt, 2026-12-02, via X · Twitter.",
+      "tags": [
+        "user-story",
+        "business-ops"
+      ],
+      "source": "x",
+      "url": "https://x.com/awsumatt/status/2127937178403528765",
+      "author": "@awsumatt",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "story-info-and-data-audits-converting-everyday-business-work-into-",
+      "title": "Info and data audits converting everyday business work into plain-text agentic workflows",
+      "summary": "Hermes aids me in doing info and data audits for everyday people in businesses so we can help them convert their work into beautiful agentic workflows. All as chained plain text…",
+      "detail": "Hermes aids me in doing info and data audits for everyday people in businesses so we can help them convert their work into beautiful agentic workflows. All as chained plain text files, folders, and scripts.\n\n— @Digital__James, 2026-12-01, via X · Twitter.",
+      "tags": [
+        "user-story",
+        "business-ops"
+      ],
+      "source": "x",
+      "url": "https://x.com/Digital__James/status/2127739746776748435",
+      "author": "@Digital__James",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "story-runs-paid-media-operations-consumer-research-campaign-optimi",
+      "title": "Runs paid media operations: consumer research, campaign optimisation, decks and reporting",
+      "summary": "I’m running all my paid media ops through Hermes: consumer research, campaign optimization, decks and reporting",
+      "detail": "I’m running all my paid media ops through Hermes: consumer research, campaign optimization, decks and reporting\n\n— @MarioBR555, 2026-12-02, via X · Twitter.",
+      "tags": [
+        "user-story",
+        "marketing"
+      ],
+      "source": "x",
+      "url": "https://x.com/MarioBR555/status/2128149298957193573",
+      "author": "@MarioBR555",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "story-clips-dashcam-traffic-violations-from-onedrive-using-gps-met",
+      "title": "Clips dashcam traffic violations from OneDrive using GPS metadata and files reports",
+      "summary": "I tell it times and license plate, then it cuts traffic violation clips from my raw dashcam videos synced on OneDrive, gets the street address and cross-street automatically fro…",
+      "detail": "I tell it times and license plate, then it cuts traffic violation clips from my raw dashcam videos synced on OneDrive, gets the street address and cross-street automatically from embedded GPS data in the videos, and files the traffic violation with the right municipality for me.\n\n— @andyylin, 2026-12-01, via X · Twitter.",
+      "tags": [
+        "user-story",
+        "integrations"
+      ],
+      "source": "x",
+      "url": "https://x.com/andyylin/status/2127700162193883577",
+      "author": "@andyylin",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "story-self-hosted-personal-assistant-proactive-email-triage-and-sh",
+      "title": "Self-hosted personal assistant, proactive email triage and shopping on local DGX Sparks",
+      "summary": "One of my agents basically does much of what Meta markets their Muse product doing (personal assistant, proactive email triage, shopping, etc), but it all runs on my DGX sparks…",
+      "detail": "One of my agents basically does much of what Meta markets their Muse product doing (personal assistant, proactive email triage, shopping, etc), but it all runs on my DGX sparks so Mark can't peek at my data.\n\n— @JosephByDesign, 2026-12-01, via X · Twitter.",
+      "tags": [
+        "user-story",
+        "privacy-self-hosted"
+      ],
+      "source": "x",
+      "url": "https://x.com/JosephByDesign/status/2127833923103412342",
+      "author": "@JosephByDesign",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "story-read-only-firewall-log-monitor-and-config-optimiser-running-",
+      "title": "Read-only firewall log monitor and config optimiser running on a local Qwen 3.8 model",
+      "summary": "One of my agents is connected to a firewall with read-only access to check all the logs, alerts me to issues, and helps me change and optimize configurations. It saves me so muc…",
+      "detail": "One of my agents is connected to a firewall with read-only access to check all the logs, alerts me to issues, and helps me change and optimize configurations. It saves me so much time compared to doing it myself in the cluttered UI. Plus, it learns more every single day. It runs on its local Qwen 3.8 model, I never want to go without it again.\n\n— @0xnoobC, 2026-12-01, via X · Twitter.",
+      "tags": [
+        "user-story",
+        "privacy-self-hosted"
+      ],
+      "source": "x",
+      "url": "https://x.com/0xnoobC/status/2127695795726025198",
+      "author": "@0xnoobC",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "story-read-only-pfsense-health-and-traffic-monitor-advising-on-fir",
+      "title": "Read-only pfSense health and traffic monitor advising on firewall rules and probe alerts",
+      "summary": "Monitor pfSense health via read-only api key (uptime, load, temps, RAM/disk, SMART, gateways, blocklist, WireGuard, and traffic aggregates (blocks, top ports/sources, per-asset…",
+      "detail": "Monitor pfSense health via read-only api key (uptime, load, temps, RAM/disk, SMART, gateways, blocklist, WireGuard, and traffic aggregates (blocks, top ports/sources, per-asset probe hits). Provide tips to tighten posture: rules, probe alerting, verify post-change accuracy\n\n— @Prowler08494845, 2026-12-01, via X · Twitter.",
+      "tags": [
+        "user-story",
+        "privacy-self-hosted"
+      ],
+      "source": "x",
+      "url": "https://x.com/Prowler08494845/status/2127902664440561782",
+      "author": "@Prowler08494845",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "story-multi-machine-setup-building-and-backtesting-trading-strateg",
+      "title": "Multi-machine setup building and backtesting trading strategies 24/7 in StrategyQuantX",
+      "summary": "I have multiple instances running on various machines with multiple jobs. Perhaps some of the more obscure involves running and monitoring software that builds and tests trading…",
+      "detail": "I have multiple instances running on various machines with multiple jobs. Perhaps some of the more obscure involves running and monitoring software that builds and tests trading strategies 24/7. For example on one machine it runs StrategyQuantX constantly building new strategies. On another machine it is running MT5 strategy tester on my own strategies, mostly coded using Hermes now.\n\n— @Petrobea, 2026-12-01, via X · Twitter.",
+      "tags": [
+        "user-story",
+        "trading-markets"
+      ],
+      "source": "x",
+      "url": "https://x.com/Petrobea/status/2127813868487414007",
+      "author": "@Petrobea",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "story-all-in-one-personal-health-log-workouts-macros-blood-tests-a",
+      "title": "All-in-one personal health log: workouts, macros, blood tests and symptom management",
+      "summary": "managing workout tracking, calorie and macro tracking,blood test interpretation, symptom management, basically all aspects of health",
+      "detail": "managing workout tracking, calorie and macro tracking,blood test interpretation, symptom management, basically all aspects of health\n\n— @CoyoteProjects, 2026-12-01, via X · Twitter.",
+      "tags": [
+        "user-story",
+        "personal-assistant"
+      ],
+      "source": "x",
+      "url": "https://x.com/CoyoteProjects/status/2127800058569757153",
+      "author": "@CoyoteProjects",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "story-workout-and-nutrition-tracker-sending-a-generated-weekly-spl",
+      "title": "Workout and nutrition tracker sending a generated weekly split on a cron job",
+      "summary": "I use mine for workout and nutrition tracking. Built me a weekly split and sends me my routine on a cronjob",
+      "detail": "I use mine for workout and nutrition tracking. Built me a weekly split and sends me my routine on a cronjob\n\n— @rot13maxi, 2026-12-01, via X · Twitter.",
+      "tags": [
+        "user-story",
+        "personal-assistant"
+      ],
+      "source": "x",
+      "url": "https://x.com/rot13maxi/status/2127748484925194383",
+      "author": "@rot13maxi",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "story-daily-morning-astrology-agent-briefing-planetary-alignments-",
+      "title": "Daily morning astrology agent briefing planetary alignments for the day",
+      "summary": "Astrology agent tells me every morning the alignment and how it will affect my day",
+      "detail": "Astrology agent tells me every morning the alignment and how it will affect my day\n\n— @lisacheng, 2026-12-01, via X · Twitter.",
+      "tags": [
+        "user-story",
+        "creative"
+      ],
+      "source": "x",
+      "url": "https://x.com/lisacheng/status/2127801288520077735",
+      "author": "@lisacheng",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "story-texts-a-photo-alert-whenever-a-package-arrives-at-the-doorst",
+      "title": "Texts a photo alert whenever a package arrives at the doorstep",
+      "summary": "whenever i receive a package at my doorstep, hermes sends me a text message with a photo",
+      "detail": "whenever i receive a package at my doorstep, hermes sends me a text message with a photo\n\n— @romayojr, 2026-12-01, via X · Twitter.",
+      "tags": [
+        "user-story",
+        "integrations"
+      ],
+      "source": "x",
+      "url": "https://x.com/romayojr/status/2127829268268999161",
+      "author": "@romayojr",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "story-cleans-up-old-dvd-and-blu-ray-rips-for-the-smart-tv-and-watc",
+      "title": "Cleans up old DVD and Blu-ray rips for the smart TV and watches 3D printers mid-job",
+      "summary": "old dvd/bluray rips getting cleaned up to be playable for the smart tv, watching my 3d printers mid-job, everyday reminders. Half my week runs itself now pretty much",
+      "detail": "old dvd/bluray rips getting cleaned up to be playable for the smart tv, watching my 3d printers mid-job, everyday reminders. Half my week runs itself now pretty much\n\n— @Krillabyte, 2026-12-01, via X · Twitter.",
+      "tags": [
+        "user-story",
+        "personal-assistant"
+      ],
+      "source": "x",
+      "url": "https://x.com/Krillabyte/status/2127709488341762559",
+      "author": "@Krillabyte",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "story-watches-online-and-second-hand-shops-for-tech-and-craft-barg",
+      "title": "Watches online and second-hand shops for tech and craft bargains on a live dashboard",
+      "summary": "Among many other things, it watches online shops and second hand stores for bargains on tech products and arts/craft supplies and maintains a dashboard for me with the latest ba…",
+      "detail": "Among many other things, it watches online shops and second hand stores for bargains on tech products and arts/craft supplies and maintains a dashboard for me with the latest bargains/deals\n\n— @abhatem_, 2026-12-01, via X · Twitter.",
+      "tags": [
+        "user-story",
+        "personal-assistant"
+      ],
+      "source": "x",
+      "url": "https://x.com/abhatem_/status/2127861124410585143",
+      "author": "@abhatem_",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "story-morning-themes-afternoon-calendar-rescheduling-second-brain-",
+      "title": "Morning themes, afternoon calendar rescheduling, second brain and school admissions watch",
+      "summary": "Reminds every morning of the theme & tasks for the day. Checks in late afternoon on whether I completed the events on my calendar and reschedules. Keeps my task manager and seco…",
+      "detail": "Reminds every morning of the theme & tasks for the day. Checks in late afternoon on whether I completed the events on my calendar and reschedules. Keeps my task manager and second brain updated as I work with it through the day. Watches a school website for admission opening :)\n\n— @puranikguru, 2026-12-02, via X · Twitter.",
+      "tags": [
+        "user-story",
+        "personal-assistant"
+      ],
+      "source": "x",
+      "url": "https://x.com/puranikguru/status/2127975287258501370",
+      "author": "@puranikguru",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "story-flight-search-car-wash-and-doctor-bookings-concerts-daily-fi",
+      "title": "Flight search, car wash and doctor bookings, concerts, daily finances and Navidrome",
+      "summary": "Flight search … Car wash appointments … Doctor appointments … City events & concerts … Daily financial reconciliation … Music downloads to navidrome",
+      "detail": "Flight search … Car wash appointments … Doctor appointments … City events & concerts … Daily financial reconciliation … Music downloads to navidrome\n\n— @ElDeFiante, 2026-12-01, via X · Twitter.",
+      "tags": [
+        "user-story",
+        "personal-assistant"
+      ],
+      "source": "x",
+      "url": "https://x.com/ElDeFiante/status/2127855420605943936",
+      "author": "@ElDeFiante",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "story-schedule-camping-and-hiking-picks-movie-suggestions-theology",
+      "title": "Schedule, camping and hiking picks, movie suggestions, theology studies and strategy",
+      "summary": "hermes handles my schedule, todo list, project management, contact management, reminders, movie recommendations and camping/hiking destinations. oh and it helps my bible & theol…",
+      "detail": "hermes handles my schedule, todo list, project management, contact management, reminders, movie recommendations and camping/hiking destinations. oh and it helps my bible & theology studies and business strategies.\n\n— @___Joe___K, 2026-12-01, via X · Twitter.",
+      "tags": [
+        "user-story",
+        "personal-assistant"
+      ],
+      "source": "x",
+      "url": "https://x.com/___Joe___K/status/2127691043843817573",
+      "author": "@___Joe___K",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "story-dedicated-non-coding-agent-named-bob-that-helps-find-jobs-an",
+      "title": "Dedicated non-coding agent named Bob that helps find jobs and work",
+      "summary": "one of my hermes agents is named 'Bob' and he helps me find a job, find work and never codes.",
+      "detail": "one of my hermes agents is named 'Bob' and he helps me find a job, find work and never codes.\n\n— @driptothebone, 2026-12-01, via X · Twitter.",
+      "tags": [
+        "user-story",
+        "personal-assistant"
+      ],
+      "source": "x",
+      "url": "https://x.com/driptothebone/status/2127715879211434057",
+      "author": "@driptothebone",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "story-daily-one-hour-curiosity-research-agent-investigating-topics",
+      "title": "Daily one-hour curiosity research agent investigating topics and writing reports",
+      "summary": "I tell my agent once a day to research for a hour any subject that interests and make a report. … One is studying network intrusion and the other is studying apocalypse over dea…",
+      "detail": "I tell my agent once a day to research for a hour any subject that interests and make a report. … One is studying network intrusion and the other is studying apocalypse over dead civilizations.\n\n— @jollyroger1480, 2026-12-01, via X · Twitter.",
+      "tags": [
+        "user-story",
+        "research"
+      ],
+      "source": "x",
+      "url": "https://x.com/jollyroger1480/status/2127812216703352873",
+      "author": "@jollyroger1480",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "story-daily-500-character-tl-dr-filtering-tech-advances-for-active",
+      "title": "Daily 500-character TL;DR filtering tech advances for active and future projects",
+      "summary": "Daily research for tech advances, seeing if they would benefit a project or if it's noise. Weighing integration or if it should be filed as a note for future reference with othe…",
+      "detail": "Daily research for tech advances, seeing if they would benefit a project or if it's noise. Weighing integration or if it should be filed as a note for future reference with other projects. In a 500 character max TL:DR. … It's saved me countless hours the past few months.\n\n— @dedpap, 2026-12-03, via X · Twitter.",
+      "tags": [
+        "user-story",
+        "research"
+      ],
+      "source": "x",
+      "url": "https://x.com/dedpap/status/2128379722325536927",
+      "author": "@dedpap",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "story-writes-website-articles-and-integrates-with-an-in-house-pres",
+      "title": "Writes website articles and integrates with an in-house Presentation Studio app for social",
+      "summary": "My agent does articles for my website https://SamRussellTech.net and integrates with my business Presentation Studio's in house app for social posts.",
+      "detail": "My agent does articles for my website https://SamRussellTech.net and integrates with my business Presentation Studio's in house app for social posts.\n\n— @mrru5s3ll, 2026-12-02, via X · Twitter.",
+      "tags": [
+        "user-story",
+        "content-creation"
+      ],
+      "source": "x",
+      "url": "https://x.com/mrru5s3ll/status/2128053558071476672",
+      "author": "@mrru5s3ll",
+      "date": "2026-12-02"
     }
   ]
 }
