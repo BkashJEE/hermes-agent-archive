@@ -1,7 +1,7 @@
 {
   "version": 1,
   "model": "jev-latest",
-  "classifiedAt": "2026-12-04T15:00:07.018Z",
+  "classifiedAt": "2026-12-05T16:33:16.093Z",
   "policy": "usefulness band, then public popularity, then usefulness score; alphabetical ties; never date",
   "results": {
     "story-solo-building-a-job-site-app-where-the-agent-files-its-own-t": {
@@ -9135,6 +9135,276 @@
       "usefulness": 0.73,
       "popularity": "unknown",
       "confidence": 0.52
+    },
+    "story-audited-medical-bills-against-an-insurance-portal-flagging-a": {
+      "input": "78fa62e2bc94e7b88f6d3b4c1d924d97be99926cc55224b46da2912901c59e7a",
+      "usefulness": 1.78,
+      "popularity": "unknown",
+      "confidence": 0.67
+    },
+    "story-buying-a-house-abroad-chases-estate-agents-and-missing-docum": {
+      "input": "bc75f7f195ca35e02de739f3bcb3b1699666ba84f77800b416e0310736667106",
+      "usefulness": 1.68,
+      "popularity": "unknown",
+      "confidence": 0.57
+    },
+    "story-revived-a-10-year-stalled-genealogy-tree-in-one-night-back-t": {
+      "input": "35466d2e1d20febfe64acdd3d2774daab213254b87aec72c36038ce57a3f52da",
+      "usefulness": 1.39,
+      "popularity": "unknown",
+      "confidence": 0.6
+    },
+    "story-school-basketball-telegram-bot-answers-staff-questions-and-s": {
+      "input": "c51058d05f9f26b04fdb5ac1f361ec4fff055e0c86bdb7d6f879f44d30b3726f",
+      "usefulness": 1.57,
+      "popularity": "unknown",
+      "confidence": 0.58
+    },
+    "story-volunteer-community-festival-agent-handles-everything-from-f": {
+      "input": "97a3c7d089a782134061f091e07c1343bf4a8e4da2f731f66082fce3d455329a",
+      "usefulness": 0.79,
+      "popularity": "unknown",
+      "confidence": 0.68
+    },
+    "story-landscaping-voice-notes-become-job-reports-material-lists-cl": {
+      "input": "30cabd721822d6b8551d399c24b1109f473caca1dce05838d193b76872bd221b",
+      "usefulness": 1.93,
+      "popularity": "unknown",
+      "confidence": 0.63
+    },
+    "story-local-town-council-observer-tracking-votes-public-statements": {
+      "input": "c6af865cbefcf1e29e3d0b4c6b37ddedc474e55bf5be5864e5d72c873d36c5f6",
+      "usefulness": 0.69,
+      "popularity": "unknown",
+      "confidence": 0.72
+    },
+    "story-places-a-sip-phone-call-to-mobile-as-a-daily-reminder-to-tak": {
+      "input": "202778b0f43febdb0384861bbc4ea7e37f71747774735035c5546d1e56973388",
+      "usefulness": 1.21,
+      "popularity": "unknown",
+      "confidence": 0.79
+    },
+    "story-clips-school-board-youtube-meetings-for-staff-advocacy-and-r": {
+      "input": "7b10cbe56132ad1707c14c87c4d1d8b28aabe8cd46d5c7a8ddec2a744476b48c",
+      "usefulness": 1.55,
+      "popularity": "unknown",
+      "confidence": 0.52
+    },
+    "story-b2b-saas-messaging-strategist-runs-synthetic-buyer-panels-ou": {
+      "input": "d2d18077d8255020477c763b533ffbaf780176b894c0b8da585be67105f5c4df",
+      "usefulness": 1.91,
+      "popularity": "unknown",
+      "confidence": 0.57
+    },
+    "story-monitors-refundable-hotel-bookings-daily-and-auto-rebooks-wh": {
+      "input": "26042ed84c635d382e4b5e0f57bc8c856fa97a1a9ab3178e8cdbcd8cf66b958a",
+      "usefulness": 1.48,
+      "popularity": "unknown",
+      "confidence": 0.57
+    },
+    "story-runs-1-to-1-event-guest-emails-and-ms-teams-manager-ops-acro": {
+      "input": "5886b71d53dc60c3d53e37318f24dff28eff126e199975ba02db402e3f51580b",
+      "usefulness": 1.11,
+      "popularity": "unknown",
+      "confidence": 0.78
+    },
+    "story-pocketsmith-personal-and-business-finance-dashboard-with-two": {
+      "input": "e68c1e3b46c53636146d5657aab513c1c5e6456092c2d76c9e5dac9693c9f7e8",
+      "usefulness": 1.33,
+      "popularity": "unknown",
+      "confidence": 0.68
+    },
+    "story-sorts-and-rates-resume-folders-and-checks-manufacturing-prod": {
+      "input": "a240b3a24934bdfccc858072743343f2b66cd6122ce98f448f9c5b270e1a4342",
+      "usefulness": 1.55,
+      "popularity": "unknown",
+      "confidence": 0.51
+    },
+    "story-builds-linked-obsidian-lesson-plans-and-mastery-quizzes-to-t": {
+      "input": "bf72577f189f2a5df57256ff78f9e5c934094f140e488b079eb811742e7a30e0",
+      "usefulness": 1.73,
+      "popularity": "unknown",
+      "confidence": 0.63
+    },
+    "story-daily-19-00-telegram-workout-logger-syncing-every-lift-to-no": {
+      "input": "0219ed366f710388cabe9914a4803640f0ec13e7b3fe37a0bbd14f95f41f8915",
+      "usefulness": 1.97,
+      "popularity": "unknown",
+      "confidence": 0.66
+    },
+    "story-hunts-verified-in-stock-products-across-france-and-europe-wi": {
+      "input": "8b4035b27cab040df56a816198602ba1613cf65d0b84c05714f79dd191d267c4",
+      "usefulness": 1.21,
+      "popularity": "unknown",
+      "confidence": 0.7
+    },
+    "story-checks-ynab-transactions-every-morning-and-prepares-a-catego": {
+      "input": "e72cc77957392dbe143bb2a612fdd78686986f58d21a38a5d5942f571be68a3c",
+      "usefulness": 1.4,
+      "popularity": "unknown",
+      "confidence": 0.64
+    },
+    "story-medical-forensic-examiner-de-identifies-sensitive-data-local": {
+      "input": "c1065958d123473285f9fa9e823939302cdd158c5b8c894947012f2fb91c555e",
+      "usefulness": 1.08,
+      "popularity": "unknown",
+      "confidence": 0.85
+    },
+    "story-monitors-local-radio-stations-for-daily-top-fives-live-song-": {
+      "input": "ab1a62b4130e3bbf3b358c90ef11881524d8385432f2ff264e6e45e078454055",
+      "usefulness": 1.21,
+      "popularity": "unknown",
+      "confidence": 0.75
+    },
+    "story-six-hermes-agents-select-memories-they-carry-forward-and-pro": {
+      "input": "b4453b1a43e7c5a2cc32d73a51b414b9081219047842117648bca36f57ba12d5",
+      "usefulness": 0.35,
+      "popularity": "unknown",
+      "confidence": 0.72
+    },
+    "story-building-a-3d-aircraft-in-microsoft-flight-simulator-with-a-": {
+      "input": "42573f0bc831ad8346de7c58071a64047314fef721eb7ce379c5aa9bc92bd165",
+      "usefulness": 0.14,
+      "popularity": "unknown",
+      "confidence": 0.89
+    },
+    "story-hermes-bots-write-a-daily-personal-newspaper-published-onlin": {
+      "input": "74cd64775991f736c2021d0ae89293e4af235af04efc212b264ff39cb2237251",
+      "usefulness": 0.46,
+      "popularity": "unknown",
+      "confidence": 0.62
+    },
+    "story-tracks-competitor-prices-finds-new-projects-and-balances-wor": {
+      "input": "ccd448c29c0500bc0a317c8c720a588fe0b63de03a44ee1e599a7b4294a28160",
+      "usefulness": 1.05,
+      "popularity": "unknown",
+      "confidence": 0.8
+    },
+    "story-it-support-agent-retains-client-quirks-across-sessions-with-": {
+      "input": "b6914cad407a8cb61159dfd2e189acc33d8e96bc7dd9150929a254e93ae2e854",
+      "usefulness": 0.94,
+      "popularity": "unknown",
+      "confidence": 0.73
+    },
+    "story-info-and-data-audits-converting-everyday-business-work-into-": {
+      "input": "0455498962c1727e77cf2f39dd3d9343377bf8d8cd0c7ece4e1a8359cd194d1b",
+      "usefulness": 0.36,
+      "popularity": "unknown",
+      "confidence": 0.7
+    },
+    "story-runs-paid-media-operations-consumer-research-campaign-optimi": {
+      "input": "7310e924c29290b54da93e166096973437003bb7186e4abf33061a9052fa6f0c",
+      "usefulness": 0.16,
+      "popularity": "unknown",
+      "confidence": 0.88
+    },
+    "story-clips-dashcam-traffic-violations-from-onedrive-using-gps-met": {
+      "input": "e25b9e6917e617792a53851f8420b57dbd8095a32d49af5b6a0a59019e7ec798",
+      "usefulness": 1.67,
+      "popularity": "unknown",
+      "confidence": 0.54
+    },
+    "story-self-hosted-personal-assistant-proactive-email-triage-and-sh": {
+      "input": "a03f849f797238da9af9ea86ffca72215e453a63f55591ef7b22088d27ab17b3",
+      "usefulness": 0.64,
+      "popularity": "unknown",
+      "confidence": 0.66
+    },
+    "story-read-only-firewall-log-monitor-and-config-optimiser-running-": {
+      "input": "76a815dc52e20d7c60c0638ca7336534f892c4884f13ed016fda05f38b76b538",
+      "usefulness": 1.05,
+      "popularity": "unknown",
+      "confidence": 0.73
+    },
+    "story-read-only-pfsense-health-and-traffic-monitor-advising-on-fir": {
+      "input": "9f28a0da0a7c6493af5848f09f7beb00eda813a8d487cd7b4217f4b7e2681d2d",
+      "usefulness": 1.55,
+      "popularity": "unknown",
+      "confidence": 0.49
+    },
+    "story-multi-machine-setup-building-and-backtesting-trading-strateg": {
+      "input": "4da0d3e7a0bfe2e7fc10112b416d34db85c218fb9bb92321b14d42e1b81dad08",
+      "usefulness": 1.08,
+      "popularity": "unknown",
+      "confidence": 0.75
+    },
+    "story-all-in-one-personal-health-log-workouts-macros-blood-tests-a": {
+      "input": "c238964ed277e8de607336d08fcba706c786a5fb83339c1444edcafd4f4e79fb",
+      "usefulness": 0.38,
+      "popularity": "unknown",
+      "confidence": 0.68
+    },
+    "story-workout-and-nutrition-tracker-sending-a-generated-weekly-spl": {
+      "input": "b75a604c13d43535c43b660e4d5199dda7237816c8478169f1d5853ba477bebb",
+      "usefulness": 0.98,
+      "popularity": "unknown",
+      "confidence": 0.88
+    },
+    "story-daily-morning-astrology-agent-briefing-planetary-alignments-": {
+      "input": "0ab81de38e9932ba9dca620e4c3f6ceb4b535f8a44be44822761e1f232561ab4",
+      "usefulness": 0.44,
+      "popularity": "unknown",
+      "confidence": 0.64
+    },
+    "story-texts-a-photo-alert-whenever-a-package-arrives-at-the-doorst": {
+      "input": "06348d4b23a96c4b92314c6f9048fd1ca6b531d0d7e2dc142f4d491a63fe59a7",
+      "usefulness": 1.09,
+      "popularity": "unknown",
+      "confidence": 0.8
+    },
+    "story-cleans-up-old-dvd-and-blu-ray-rips-for-the-smart-tv-and-watc": {
+      "input": "5651f201d45a9c94f85f962a8365b46cb74290dd5745c08213327db73c8728bf",
+      "usefulness": 0.72,
+      "popularity": "unknown",
+      "confidence": 0.69
+    },
+    "story-watches-online-and-second-hand-shops-for-tech-and-craft-barg": {
+      "input": "4434759f4de6e7c0801ccdf4005f1fa56c2d4b2deed3952a56fa6d352866a9d9",
+      "usefulness": 1.01,
+      "popularity": "unknown",
+      "confidence": 0.77
+    },
+    "story-morning-themes-afternoon-calendar-rescheduling-second-brain-": {
+      "input": "29e99fb2d3ff2da5a4a5b607a340f1d9807489ad77b22a076641a4da82a5ddaf",
+      "usefulness": 1.48,
+      "popularity": "unknown",
+      "confidence": 0.57
+    },
+    "story-flight-search-car-wash-and-doctor-bookings-concerts-daily-fi": {
+      "input": "3d3b7e302381b7f6ac2157c92c929f0feda9e7a525ccc91cd8fa3e51e9f0d8f4",
+      "usefulness": 0.45,
+      "popularity": "unknown",
+      "confidence": 0.62
+    },
+    "story-schedule-camping-and-hiking-picks-movie-suggestions-theology": {
+      "input": "2518c237cd6fa28a4270ef464513473c81bf0ea5335ae1ac252a4c929febcc90",
+      "usefulness": 0.12,
+      "popularity": "unknown",
+      "confidence": 0.91
+    },
+    "story-dedicated-non-coding-agent-named-bob-that-helps-find-jobs-an": {
+      "input": "3657b0e54f9c3a33a603624680e1685fd54a279fcff29c043f5183e49e480440",
+      "usefulness": 0.41,
+      "popularity": "unknown",
+      "confidence": 0.67
+    },
+    "story-daily-one-hour-curiosity-research-agent-investigating-topics": {
+      "input": "e3474909bf25309b334c61cc58d6c614a90fe439643eed4e3440a7a0ec311d09",
+      "usefulness": 1.06,
+      "popularity": "unknown",
+      "confidence": 0.87
+    },
+    "story-daily-500-character-tl-dr-filtering-tech-advances-for-active": {
+      "input": "6ab0a86de891fca9cf29cf2f3ef9b8a3557308986b4c2feaeb614e837b1dd20f",
+      "usefulness": 1.59,
+      "popularity": "unknown",
+      "confidence": 0.53
+    },
+    "story-writes-website-articles-and-integrates-with-an-in-house-pres": {
+      "input": "eb778d756160a103bdd067e4b5a62d90c1ccb5dee9e7f2e64458eb6540e3a71b",
+      "usefulness": 0.67,
+      "popularity": "unknown",
+      "confidence": 0.68
     }
   }
 }
