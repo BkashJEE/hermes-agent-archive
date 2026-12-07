@@ -7,6 +7,14 @@
 <description>Sourced Hermes Agent workflows, prompts, skills and projects, as they are added. Dates are arrival dates.</description>
 <language>en</language>
 <item>
+<title>Mobile App Connector</title>
+<link>https://hermes-agent-archive.vercel.app/entry/plugin-official-hermes-mobile-app-connector</link>
+<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/plugin-official-hermes-mobile-app-connector</guid>
+<pubDate>Mon, 07 Dec 2026 12:00:00 GMT</pubDate>
+<category>Skills</category>
+<description>Connector for the Hermes Agent mobile apps: push notifications through a push relay (APNs and FCM) for finished turns, approvals, questions, cron and webhook deliveries and gateway restarts, with end-to-end encrypted previews and Live Activity snapshots, plus a send-only `push` gateway platform…</description>
+</item>
+<item>
 <title>Audited medical bills against an insurance portal, flagging a likely ~$500 overpayment</title>
 <link>https://hermes-agent-archive.vercel.app/entry/story-audited-medical-bills-against-an-insurance-portal-flagging-a</link>
 <guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/story-audited-medical-bills-against-an-insurance-portal-flagging-a</guid>
@@ -477,14 +485,6 @@
 <pubDate>Tue, 17 Nov 2026 12:00:00 GMT</pubDate>
 <category>Releases</category>
 <description>Patch release. This tag rolls up the ~1,989 PRs merged since v0.23.1 into a stable release for the GitHub release (CLI and installers), the Microsoft Store app, Docker and Hermes Cloud. Full curated notes for this…</description>
-</item>
-<item>
-<title>Show HN: Comemo – composite memory provider for Hermes Agent</title>
-<link>https://hermes-agent-archive.vercel.app/entry/hn-50518538</link>
-<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/hn-50518538</guid>
-<pubDate>Mon, 16 Nov 2026 12:00:00 GMT</pubDate>
-<category>Use Cases</category>
-<description>There are many memory providers that can be used externally with Hermes Agent. However, like many other AI agents, Hermes only provides one slot for an external memory…</description>
 </item>
 </channel>
 </rss>

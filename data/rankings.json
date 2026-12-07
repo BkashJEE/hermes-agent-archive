@@ -1,7 +1,7 @@
 {
   "version": 1,
   "model": "jev-latest",
-  "classifiedAt": "2026-12-07T19:53:09.665Z",
+  "classifiedAt": "2026-12-07T20:59:04.661Z",
   "policy": "usefulness band, then public popularity, then usefulness score; alphabetical ties; never date",
   "results": {
     "story-solo-building-a-job-site-app-where-the-agent-files-its-own-t": {
@@ -9405,6 +9405,12 @@
       "usefulness": 0.67,
       "popularity": "unknown",
       "confidence": 0.68
+    },
+    "plugin-official-hermes-mobile-app-connector": {
+      "input": "0d6896000169f5be33ef4939731e0fc86d1e0f781f8d070c9ece2a4ffc9e327f",
+      "usefulness": 2.14,
+      "popularity": "unknown",
+      "confidence": 0.12
     }
   }
 }
