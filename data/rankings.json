@@ -1,7 +1,7 @@
 {
   "version": 1,
   "model": "jev-latest",
-  "classifiedAt": "2026-12-08T18:43:19.601Z",
+  "classifiedAt": "2026-12-08T19:44:01.462Z",
   "policy": "usefulness band, then public popularity, then usefulness score; alphabetical ties; never date",
   "results": {
     "story-solo-building-a-job-site-app-where-the-agent-files-its-own-t": {
@@ -9411,6 +9411,24 @@
       "usefulness": 2.14,
       "popularity": "unknown",
       "confidence": 0.12
+    },
+    "doc-getting-started-learning-path-i-want-a-team-of-specialist-agents": {
+      "input": "0af9e0282ae85daec0b6a5fb402fadd53a41f95c2e0b8f4e7c8bf40d8ea7cc13",
+      "usefulness": 0.57,
+      "popularity": "unknown",
+      "confidence": 0.62
+    },
+    "plugin-official-google": {
+      "input": "d941e6cb7d152e63b09ce22ae2cdfbb553cd5ab0a518d4dd0d84ffe81515f08a",
+      "usefulness": 1.77,
+      "popularity": "unknown",
+      "confidence": 0.15
+    },
+    "release-v1-0-0": {
+      "input": "59c4d164bef7352261f672fff6c821001ddd0051d5819d4e44d91f0d9302d5f3",
+      "usefulness": 0.12,
+      "popularity": "unknown",
+      "confidence": 0.91
     }
   }
 }

@@ -966,7 +966,10 @@
       "source": "discord",
       "url": "https://github.com/teknium1/nous-discord-archive/blob/main/archives/developers.txt",
       "author": "@salma.1492",
-      "date": "2026-04-18"
+      "date": "2026-04-18",
+      "uses": [
+        "plugin-official-google"
+      ]
     },
     {
       "id": "story-iterating-on-a-local-first-cognition-layer-for-hermes",
@@ -1006,7 +1009,10 @@
       "source": "x",
       "url": "https://x.com/emmagine79/status/2053360898501468362",
       "author": "@emmagine79",
-      "date": "2026-05-10"
+      "date": "2026-05-10",
+      "uses": [
+        "plugin-official-google"
+      ]
     },
     {
       "id": "story-built-a-turkish-locale-skill-pack-market-data-news-daily-bri",
@@ -1200,7 +1206,10 @@
       ],
       "source": "github",
       "url": "https://github.com/NousResearch/hermes-agent/issues/9189",
-      "author": "@oangelo"
+      "author": "@oangelo",
+      "uses": [
+        "plugin-official-google"
+      ]
     },
     {
       "id": "story-hermes-for-win-one-click-windows-installer",
@@ -1453,7 +1462,10 @@
       ],
       "source": "github",
       "url": "https://github.com/NousResearch/hermes-agent/issues/13484",
-      "author": "@prasadus92"
+      "author": "@prasadus92",
+      "uses": [
+        "plugin-official-google"
+      ]
     },
     {
       "id": "story-claude-for-chat-hermes-24-7-on-a-mini-pc-for-real-world-stuf",
@@ -2541,7 +2553,8 @@
       "url": "https://github.com/NousResearch/hermes-agent/issues/15600",
       "author": "@zednik-max",
       "uses": [
-        "skill-bundled-productivity-google-workspace"
+        "skill-bundled-productivity-google-workspace",
+        "plugin-official-google"
       ]
     },
     {
@@ -2706,7 +2719,10 @@
       "source": "discord",
       "url": "https://github.com/teknium1/nous-discord-archive/blob/main/archives/hermes-agent.txt",
       "author": "@o_o__o_o000",
-      "date": "2026-05-07"
+      "date": "2026-05-07",
+      "uses": [
+        "plugin-official-google"
+      ]
     },
     {
       "id": "story-day-297-of-my-streak-100k-of-client-work-automated",
@@ -3712,7 +3728,8 @@
       "date": "2026-04-30",
       "uses": [
         "plugin-official-spotify",
-        "plugin-official-google-meet"
+        "plugin-official-google-meet",
+        "plugin-official-google"
       ]
     },
     {
@@ -4004,7 +4021,8 @@
       "author": "@agentmail",
       "date": "2026-04-07",
       "uses": [
-        "skill-optional-other-agentmail"
+        "skill-optional-other-agentmail",
+        "plugin-official-google"
       ]
     },
     {
@@ -5609,7 +5627,10 @@
       "source": "reddit",
       "url": "https://www.reddit.com/r/hermesagent/comments/1uz77ew/",
       "author": "u/NeurosisByAnalysis",
-      "date": "2026-07-17"
+      "date": "2026-07-17",
+      "uses": [
+        "plugin-official-google"
+      ]
     },
     {
       "id": "story-swiss-web-agency-drafts-client-invoices-from-harvest-and-cli",
@@ -5709,7 +5730,8 @@
       "author": "@jaredclucas",
       "date": "2026-06-24",
       "uses": [
-        "skill-bundled-productivity-google-workspace"
+        "skill-bundled-productivity-google-workspace",
+        "plugin-official-google"
       ]
     },
     {
@@ -5982,7 +6004,10 @@
       "source": "youtube",
       "url": "https://www.youtube.com/watch?v=PzxfqCWV0Ks",
       "author": "AI Ranking (YouTube)",
-      "date": "2026-06-22"
+      "date": "2026-06-22",
+      "uses": [
+        "plugin-official-google"
+      ]
     },
     {
       "id": "story-20-developer-software-agency-hands-pr-notices-client-status-",
@@ -6687,7 +6712,8 @@
       "author": "mark_l_watson",
       "date": "2026-04-22",
       "uses": [
-        "skill-bundled-autonomous-ai-agents-claude-code"
+        "skill-bundled-autonomous-ai-agents-claude-code",
+        "plugin-official-google"
       ]
     },
     {
@@ -6810,7 +6836,10 @@
       "source": "hn",
       "url": "https://news.ycombinator.com/item?id=48457429",
       "author": "apexalpha",
-      "date": "2026-06-09"
+      "date": "2026-06-09",
+      "uses": [
+        "plugin-official-google"
+      ]
     },
     {
       "id": "hn-49368474",
@@ -7454,7 +7483,8 @@
       "author": "singhkays",
       "date": "2026-11-13",
       "uses": [
-        "skill-bundled-autonomous-ai-agents-opencode"
+        "skill-bundled-autonomous-ai-agents-opencode",
+        "plugin-official-google"
       ]
     },
     {
@@ -7488,7 +7518,8 @@
       "author": "KetoManx64",
       "date": "2026-11-20",
       "uses": [
-        "plugin-official-homeassistant"
+        "plugin-official-homeassistant",
+        "plugin-official-google"
       ]
     },
     {
@@ -8127,6 +8158,20 @@
       "url": "https://x.com/mrru5s3ll/status/2128053558071476672",
       "author": "@mrru5s3ll",
       "date": "2026-12-02"
+    },
+    {
+      "id": "doc-getting-started-learning-path-i-want-a-team-of-specialist-agents",
+      "title": "\"I want a team of specialist agents\"",
+      "summary": "Create named agents with their own model, memory, skills, routines, and chats, then bring them together in group chats or through @mentions .",
+      "detail": "Create named agents with their own model, memory, skills, routines, and chats, then bring them together in group chats or through @mentions . Desktop Agents Agents view Cron Scheduling Multi-connection Desktop\n\nFrom the official Hermes Agent documentation.",
+      "tags": [
+        "learning-path",
+        "getting-started",
+        "docs"
+      ],
+      "source": "docs",
+      "url": "https://hermes-agent.nousresearch.com/docs/getting-started/learning-path#i-want-a-team-of-specialist-bots",
+      "date": "2026-12-08"
     }
   ]
 }

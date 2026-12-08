@@ -7,6 +7,30 @@
 <description>Sourced Hermes Agent workflows, prompts, skills and projects, as they are added. Dates are arrival dates.</description>
 <language>en</language>
 <item>
+<title>&quot;I want a team of specialist agents&quot;</title>
+<link>https://hermes-agent-archive.vercel.app/entry/doc-getting-started-learning-path-i-want-a-team-of-specialist-agents</link>
+<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/doc-getting-started-learning-path-i-want-a-team-of-specialist-agents</guid>
+<pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
+<category>Use Cases</category>
+<description>Create named agents with their own model, memory, skills, routines, and chats, then bring them together in group chats or through @mentions .</description>
+</item>
+<item>
+<title>Google</title>
+<link>https://hermes-agent-archive.vercel.app/entry/plugin-official-google</link>
+<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/plugin-official-google</guid>
+<pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
+<category>Skills</category>
+<description>Official Google model-provider plugin for Hermes: run Gemini models from Google using your Google AI Ultra plan (`google-ai-ultra`, sign in with `Sign in with Google (AI Ultra)` in CLI/Desktop via PKCE + ES256 DPoP) or a Gemini API key (`gemini`, via `GOOGLE_API_KEY` / `GEMINI_API_KEY` or Vertex…</description>
+</item>
+<item>
+<title>Hermes Agent v1.0.0 — The Olympus Release</title>
+<link>https://hermes-agent-archive.vercel.app/entry/release-v1-0-0</link>
+<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/release-v1-0-0</guid>
+<pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
+<category>Releases</category>
+<description>[!NOTE] Published with waived test: `Full CI pipeline / Python tests / e2e` (test-harness reds, product path verified: core Gemini e2e expected the provider that moved to the google plugin (removed in #166103);…</description>
+</item>
+<item>
 <title>Mobile App Connector</title>
 <link>https://hermes-agent-archive.vercel.app/entry/plugin-official-hermes-mobile-app-connector</link>
 <guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/plugin-official-hermes-mobile-app-connector</guid>
@@ -461,30 +485,6 @@
 <pubDate>Sat, 21 Nov 2026 12:00:00 GMT</pubDate>
 <category>Use Cases</category>
 <description>I&#39;m using this as well for an echo dot I bought on eBay for $15 + Hermes integration in Home Assistant to give instructions to my Hermes agent. Works very well, the first time…</description>
-</item>
-<item>
-<title>Hermes Agent v0.23.3</title>
-<link>https://hermes-agent-archive.vercel.app/entry/release-v0-23-3</link>
-<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/release-v0-23-3</guid>
-<pubDate>Fri, 20 Nov 2026 12:00:00 GMT</pubDate>
-<category>Releases</category>
-<description>Patch release. This tag rolls up the ~370 PRs merged since v0.23.2 into a stable release for the GitHub release (CLI and installers), the Microsoft Store app, Docker and Hermes Cloud. Full curated notes for this…</description>
-</item>
-<item>
-<title>Desktop install links</title>
-<link>https://hermes-agent-archive.vercel.app/entry/doc-user-guide-features-skills-desktop-install-links</link>
-<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/doc-user-guide-features-skills-desktop-install-links</guid>
-<pubDate>Tue, 17 Nov 2026 12:00:00 GMT</pubDate>
-<category>Skills</category>
-<description>Skill cards on the Hermes Marketplace have an Install in Hermes button that opens one of these links.</description>
-</item>
-<item>
-<title>Hermes Agent v0.23.2</title>
-<link>https://hermes-agent-archive.vercel.app/entry/release-v0-23-2</link>
-<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/release-v0-23-2</guid>
-<pubDate>Tue, 17 Nov 2026 12:00:00 GMT</pubDate>
-<category>Releases</category>
-<description>Patch release. This tag rolls up the ~1,989 PRs merged since v0.23.1 into a stable release for the GitHub release (CLI and installers), the Microsoft Store app, Docker and Hermes Cloud. Full curated notes for this…</description>
 </item>
 </channel>
 </rss>
