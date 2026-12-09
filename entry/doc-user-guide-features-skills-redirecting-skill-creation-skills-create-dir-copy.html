@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="color-scheme" content="dark light">
+<script>/* Colour scheme before first paint: a stored choice wins, otherwise the system's. Same snippet on every page, so the archive looks the same from one page to the next. */(function(){try{var s=localStorage.getItem('hermes-scheme');if(s==='light'||s==='dark')document.documentElement.dataset.scheme=s;var t=localStorage.getItem('ha-theme');if(t==='broadsheet')document.documentElement.dataset.theme=t;}catch(e){}})();</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Redirecting Skill Creation (skills.create_dir)Copy Anchor Link · Hermes Agent Archive</title>
+<meta name="description" content="By default the agent writes new skills to the agent-local ~/.hermes/skills/ .">
+<link rel="canonical" href="https://hermes-agent-archive.vercel.app/entry/doc-user-guide-features-skills-redirecting-skill-creation-skills-create-dir-copy">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Redirecting Skill Creation (skills.create_dir)Copy Anchor Link">
+<meta property="og:description" content="By default the agent writes new skills to the agent-local ~/.hermes/skills/ .">
+<meta property="og:url" content="https://hermes-agent-archive.vercel.app/entry/doc-user-guide-features-skills-redirecting-skill-creation-skills-create-dir-copy">
+<meta property="og:image" content="https://hermes-agent-archive.vercel.app/assets/social/skills.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Redirecting Skill Creation (skills.create_dir)Copy Anchor Link">
+<meta name="twitter:description" content="By default the agent writes new skills to the agent-local ~/.hermes/skills/ .">
+<meta name="twitter:image" content="https://hermes-agent-archive.vercel.app/assets/social/skills.png">
+<link rel="icon" type="image/svg+xml" href="/assets/mark.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/style.css">
+<link rel="stylesheet" href="/assets/css/doc.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Redirecting Skill Creation (skills.create_dir)Copy Anchor Link","description":"By default the agent writes new skills to the agent-local ~/.hermes/skills/ .","url":"https://hermes-agent-archive.vercel.app/entry/doc-user-guide-features-skills-redirecting-skill-creation-skills-create-dir-copy","inLanguage":"en","isPartOf":{"@type":"WebSite","name":"Hermes Agent Archive","url":"https://hermes-agent-archive.vercel.app/"},"image":"https://hermes-agent-archive.vercel.app/assets/social/skills.png","datePublished":"2026-12-09","citation":"https://hermes-agent.nousresearch.com/docs/user-guide/features/skills#redirecting-skill-creation-skillscreate_dir","keywords":"skills, docs"}</script>
+</head>
+<body>
+<div class="doc">
+<header><a href="/">Hermes Agent Archive</a> / <a href="/shelf/skills">Skills</a></header>
+
+<article>
+<h1>Redirecting Skill Creation (skills.create_dir)Copy Anchor Link</h1>
+
+<p class="meta">From Official Docs · December 9, 2026</p>
+<p>By default the agent writes new skills to the agent-local ~/.hermes/skills/ . If you want agent-created skills to land somewhere else - a shared &quot;brain&quot; directory, a git-tracked repo, or a fleet-wide skills volume - set create_dir under the skills section: Copy Text What this changes: skill_manage create writes there. New skills (including category subdirectories) are created under create_dir instead of the local skills dir. The directory is created on first write if it doesn&#39;t exist. The agent&#39;s instructions follow the config. Every agent-facing instruction that names the skill-creation path - the skill_manage tool description and related prompt text - dynamically renders the configured directory, so the agent is told to create skills there. No system-prompt overrides or filesystem tricks needed. The directory is fully integrated. Skills under create_dir are scanned alongside the local dir: they appear in the skill index, skills_list , skill_view , slash commands, and can be patched or deleted like any local skill. Everything else stays local. Existing skills are still modified in place wherever they live; bundled skill sync, the hub, and the curator keep operating on the agent-lo…</p>
+<p>From the official Hermes Agent documentation.</p>
+
+
+<ul class="tags"><li>#skills</li><li>#docs</li></ul>
+
+<div class="actions">
+<a href="https://hermes-agent.nousresearch.com/docs/user-guide/features/skills#redirecting-skill-creation-skillscreate_dir" rel="noopener">Read the original</a>
+<a href="/#skills?item=doc-user-guide-features-skills-redirecting-skill-creation-skills-create-dir-copy">Open in the archive</a>
+</div>
+</article>
+<footer>
+<p>Part of the <a href="/">Hermes Agent Archive</a> — sourced Hermes Agent workflows,
+prompts and projects, each one linked to where it came from.</p>
+<p>Curated by <a href="https://x.com/BkashJosi" rel="me">@BkashJosi</a> · <a href="https://github.com/BkashJEE" rel="me">GitHub</a> · <a href="/support">Support the archive</a></p>
+</footer>
+</div>
+</body>
+</html>

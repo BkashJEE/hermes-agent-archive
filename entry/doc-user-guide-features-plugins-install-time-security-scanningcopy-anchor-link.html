@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="color-scheme" content="dark light">
+<script>/* Colour scheme before first paint: a stored choice wins, otherwise the system's. Same snippet on every page, so the archive looks the same from one page to the next. */(function(){try{var s=localStorage.getItem('hermes-scheme');if(s==='light'||s==='dark')document.documentElement.dataset.scheme=s;var t=localStorage.getItem('ha-theme');if(t==='broadsheet')document.documentElement.dataset.theme=t;}catch(e){}})();</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Install-time security scanningCopy Anchor Link · Hermes Agent Archive</title>
+<meta name="description" content="Every hermes plugins install and hermes plugins update runs a static security scan over the plugin tree before it is activated (inspired by Claude…">
+<link rel="canonical" href="https://hermes-agent-archive.vercel.app/entry/doc-user-guide-features-plugins-install-time-security-scanningcopy-anchor-link">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Install-time security scanningCopy Anchor Link">
+<meta property="og:description" content="Every hermes plugins install and hermes plugins update runs a static security scan over the plugin tree before it is activated (inspired by Claude…">
+<meta property="og:url" content="https://hermes-agent-archive.vercel.app/entry/doc-user-guide-features-plugins-install-time-security-scanningcopy-anchor-link">
+<meta property="og:image" content="https://hermes-agent-archive.vercel.app/assets/social/skills.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Install-time security scanningCopy Anchor Link">
+<meta name="twitter:description" content="Every hermes plugins install and hermes plugins update runs a static security scan over the plugin tree before it is activated (inspired by Claude…">
+<meta name="twitter:image" content="https://hermes-agent-archive.vercel.app/assets/social/skills.png">
+<link rel="icon" type="image/svg+xml" href="/assets/mark.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/style.css">
+<link rel="stylesheet" href="/assets/css/doc.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Install-time security scanningCopy Anchor Link","description":"Every hermes plugins install and hermes plugins update runs a static security scan over the plugin tree before it is activated (inspired by Claude…","url":"https://hermes-agent-archive.vercel.app/entry/doc-user-guide-features-plugins-install-time-security-scanningcopy-anchor-link","inLanguage":"en","isPartOf":{"@type":"WebSite","name":"Hermes Agent Archive","url":"https://hermes-agent-archive.vercel.app/"},"image":"https://hermes-agent-archive.vercel.app/assets/social/skills.png","datePublished":"2026-12-09","citation":"https://hermes-agent.nousresearch.com/docs/user-guide/features/plugins#install-time-security-scanning","keywords":"plugins, docs"}</script>
+</head>
+<body>
+<div class="doc">
+<header><a href="/">Hermes Agent Archive</a> / <a href="/shelf/skills">Skills</a></header>
+
+<article>
+<h1>Install-time security scanningCopy Anchor Link</h1>
+
+<p class="meta">From Official Docs · December 9, 2026</p>
+<p>Every hermes plugins install and hermes plugins update runs a static security scan over the plugin tree before it is activated (inspired by Claude Cowork&#39;s skill &amp; plugin security scanning). The scanner reuses the same threat-pattern engine as the Skills Hub guard - exfiltration of credential stores, reverse shells, destructive commands, persistence mechanisms, obfuscated execution, and prompt injection in documentation files - with plugin-aware exemptions: a provider plugin reading its own API key from the environment (the documented requires_env pattern) is not flagged. Three verdicts, matching Cowork&#39;s pass/warn/fail: Verdict Behavior safe Installs normally, no extra output caution Findings are shown; you confirm Install anyway? [y/N] (or pass --force ) dangerous Blocked. --force does not override hermes plugins update scans the new code with the same rules before it replaces the installed copy, so a plugin that picks up risky code in an update is flagged before it runs. A caution verdict on a Git update asks Update anyway? [y/N] , and hermes plugins update NAME --force accepts it without the question. Hermes Desktop shows the same findings in a dialog with an Update anyway butt…</p>
+<p>From the official Hermes Agent documentation.</p>
+
+
+<ul class="tags"><li>#plugins</li><li>#docs</li></ul>
+
+<div class="actions">
+<a href="https://hermes-agent.nousresearch.com/docs/user-guide/features/plugins#install-time-security-scanning" rel="noopener">Read the original</a>
+<a href="/#skills?item=doc-user-guide-features-plugins-install-time-security-scanningcopy-anchor-link">Open in the archive</a>
+</div>
+</article>
+<footer>
+<p>Part of the <a href="/">Hermes Agent Archive</a> — sourced Hermes Agent workflows,
+prompts and projects, each one linked to where it came from.</p>
+<p>Curated by <a href="https://x.com/BkashJosi" rel="me">@BkashJosi</a> · <a href="https://github.com/BkashJEE" rel="me">GitHub</a> · <a href="/support">Support the archive</a></p>
+</footer>
+</div>
+</body>
+</html>

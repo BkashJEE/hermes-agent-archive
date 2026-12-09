@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="color-scheme" content="dark light">
+<script>/* Colour scheme before first paint: a stored choice wins, otherwise the system's. Same snippet on every page, so the archive looks the same from one page to the next. */(function(){try{var s=localStorage.getItem('hermes-scheme');if(s==='light'||s==='dark')document.documentElement.dataset.scheme=s;var t=localStorage.getItem('ha-theme');if(t==='broadsheet')document.documentElement.dataset.theme=t;}catch(e){}})();</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Injecting MessagesCopy Anchor Link · Hermes Agent Archive</title>
+<meta name="description" content="Plugins can inject messages into a CLI conversation, a known gateway session, or a new gateway session in a given chat using ctx.inject_message() : Copy…">
+<link rel="canonical" href="https://hermes-agent-archive.vercel.app/entry/doc-user-guide-features-plugins-injecting-messagescopy-anchor-link">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Injecting MessagesCopy Anchor Link">
+<meta property="og:description" content="Plugins can inject messages into a CLI conversation, a known gateway session, or a new gateway session in a given chat using ctx.inject_message() : Copy…">
+<meta property="og:url" content="https://hermes-agent-archive.vercel.app/entry/doc-user-guide-features-plugins-injecting-messagescopy-anchor-link">
+<meta property="og:image" content="https://hermes-agent-archive.vercel.app/assets/social/skills.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Injecting MessagesCopy Anchor Link">
+<meta name="twitter:description" content="Plugins can inject messages into a CLI conversation, a known gateway session, or a new gateway session in a given chat using ctx.inject_message() : Copy…">
+<meta name="twitter:image" content="https://hermes-agent-archive.vercel.app/assets/social/skills.png">
+<link rel="icon" type="image/svg+xml" href="/assets/mark.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/style.css">
+<link rel="stylesheet" href="/assets/css/doc.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Injecting MessagesCopy Anchor Link","description":"Plugins can inject messages into a CLI conversation, a known gateway session, or a new gateway session in a given chat using ctx.inject_message() : Copy…","url":"https://hermes-agent-archive.vercel.app/entry/doc-user-guide-features-plugins-injecting-messagescopy-anchor-link","inLanguage":"en","isPartOf":{"@type":"WebSite","name":"Hermes Agent Archive","url":"https://hermes-agent-archive.vercel.app/"},"image":"https://hermes-agent-archive.vercel.app/assets/social/skills.png","datePublished":"2026-12-09","citation":"https://hermes-agent.nousresearch.com/docs/user-guide/features/plugins#injecting-messages","keywords":"plugins, docs"}</script>
+</head>
+<body>
+<div class="doc">
+<header><a href="/">Hermes Agent Archive</a> / <a href="/shelf/skills">Skills</a></header>
+
+<article>
+<h1>Injecting MessagesCopy Anchor Link</h1>
+
+<p class="meta">From Official Docs · December 9, 2026</p>
+<p>Plugins can inject messages into a CLI conversation, a known gateway session, or a new gateway session in a given chat using ctx.inject_message() : Copy Text Signature: ctx.inject_message(content: str, role: str = &quot;user&quot;, *, session_key: str | None = None, origin: Mapping[str, Any] | None = None) -&gt; bool Plugins run in the gateway on every local surface (classic CLI, TUI and Desktop), so an injected message never cancels work in progress: If the target session is idle , the message starts a new turn. If it is mid-turn , the message waits in that session&#39;s queue and runs as the next turn after the current one finishes; the running tool is not interrupted. For non- &quot;user&quot; roles, the content is prefixed with [role] (e.g. [system] ... ). Returns True when a host accepted the message (see the per-host rules below). Without a session key ( session_key and origin both omitted), when the plugin runs in the gateway (or its plugin host) - which is where plugins run for classic CLI, TUI and Desktop sessions - the gateway picks the chat: If the plugin is handling a local session&#39;s own call (its slash command, a hook fired for that session, or a tool or hook in its turn), the message goes to th…</p>
+<p>From the official Hermes Agent documentation.</p>
+
+
+<ul class="tags"><li>#plugins</li><li>#docs</li></ul>
+
+<div class="actions">
+<a href="https://hermes-agent.nousresearch.com/docs/user-guide/features/plugins#injecting-messages" rel="noopener">Read the original</a>
+<a href="/#skills?item=doc-user-guide-features-plugins-injecting-messagescopy-anchor-link">Open in the archive</a>
+</div>
+</article>
+<footer>
+<p>Part of the <a href="/">Hermes Agent Archive</a> — sourced Hermes Agent workflows,
+prompts and projects, each one linked to where it came from.</p>
+<p>Curated by <a href="https://x.com/BkashJosi" rel="me">@BkashJosi</a> · <a href="https://github.com/BkashJEE" rel="me">GitHub</a> · <a href="/support">Support the archive</a></p>
+</footer>
+</div>
+</body>
+</html>

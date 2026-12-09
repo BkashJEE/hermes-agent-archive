@@ -6230,6 +6230,981 @@
       "author": "Nous Research",
       "url": "https://hermes-agent.nousresearch.com/docs/plugins/google",
       "verifiedAt": "2026-12-08"
+    },
+    {
+      "id": "doc-user-guide-features-skills-desktop-install-linkscopy-anchor-link",
+      "title": "Desktop install linksCopy Anchor Link",
+      "summary": "Skill cards on the Hermes Marketplace have an Install in Hermes button that opens one of these links.",
+      "detail": "Skill cards on the Hermes Marketplace have an Install in Hermes button that opens one of these links. Hermes Desktop accepts install links with a URL-encoded, source-qualified skill target: official/... for optional skills, clawhub/... for ClawHub, and an explicit repository path for bundled skills rather than an ambiguous bare name. Use the same target with hermes skills install <identifier> : Copy Text Desktop shows Install \"skill-name\"? with separate Source and Install to rows. Cancel makes no changes. After confirmation the dialog shows Installing… , then Installed and a completion notification; errors stay in the dialog so you can retry. Installation goes through the normal Skills Hub pipeline (security scan, action log, installed-list refresh). If you switch agent or connection while the confirmation is open, reopen the link for the new destination; a link cannot bypass scanning or pick a different agent. Open conversations are told about the new skill on their next message. The skill/install route needs an updated Desktop build. If the app is missing or does not recognize the link, run hermes skills install <identifier> with the same source-qualified target.\n\nFrom the official Hermes Agent documentation.",
+      "tags": [
+        "skills",
+        "docs"
+      ],
+      "source": "docs",
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/skills#install-from-the-website",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "doc-user-guide-features-skills-starting-with-a-blank-slatecopy-anchor-link",
+      "title": "Starting with a blank slateCopy Anchor Link",
+      "summary": "By default every agent is seeded with the bundled skill catalog, and each hermes update adds any newly bundled skills.",
+      "detail": "By default every agent is seeded with the bundled skill catalog, and each hermes update adds any newly bundled skills. If you want an agent with no bundled skills - and that stays empty across updates - you have two paths: At install time (applies to the default ~/.hermes agent): the installer has no --no-skills flag. Its setup stage asks whether to seed the bundled catalog when you pick the Blank Slate setup; answering no writes the opt-out marker described below. Non-interactive installs seed the catalog, so run hermes skills opt-out afterwards if you want the agent empty. At agent creation time (named agents): Copy Text On an already-installed agent (default or named), toggle it at runtime: Copy Text All of these paths write a .no-bundled-skills marker into the agent directory. While the marker is present, the installer, hermes update , and any skill sync all skip bundled-skill seeding for that agent. Delete the marker (or run hermes skills opt-in ) to re-enable. Safe by default hermes skills opt-out only stops future seeding - it never deletes anything already on disk. The optional --remove flag deletes bundled skills only when they are unmodified (byte-identical to the version…\n\nFrom the official Hermes Agent documentation.",
+      "tags": [
+        "skills",
+        "docs"
+      ],
+      "source": "docs",
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/skills#starting-with-a-blank-slate",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "doc-user-guide-features-skills-stacking-multiple-skills-in-one-commandcopy-ancho",
+      "title": "Stacking multiple skills in one commandCopy Anchor Link",
+      "summary": "You can invoke several skills in a single message by chaining slash commands at the start - every leading /skill token (up to 5) is loaded, and the rest becomes your instruction: Copy Tex…",
+      "detail": "You can invoke several skills in a single message by chaining slash commands at the start - every leading /skill token (up to 5) is loaded, and the rest becomes your instruction: Copy Text Parsing stops at the first token that isn't an installed skill, so arguments that happen to start with / (like file paths) are never swallowed: Copy Text For combinations you use repeatedly, prefer a skill bundle - same effect under one short command. (Plan mode works the same way but is a built-in command now: /plan [request] tells Hermes to inspect context if needed, write a markdown implementation plan instead of executing the task, and save the result under .hermes/plans/ relative to the active workspace/backend working directory.) You can also interact with skills through natural conversation: Copy Text\n\nFrom the official Hermes Agent documentation.",
+      "tags": [
+        "skills",
+        "docs"
+      ],
+      "source": "docs",
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/skills#stacking-multiple-skills-in-one-command",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "doc-user-guide-features-skills-learning-a-skill-from-sources-learn-copy-anchor-l",
+      "title": "Learning a skill from sources (/learn)Copy Anchor Link",
+      "summary": "/learn is the fast way to turn something you already know - or a pile of reference material - into a reusable skill, without hand-writing the SKILL.md .",
+      "detail": "/learn is the fast way to turn something you already know - or a pile of reference material - into a reusable skill, without hand-writing the SKILL.md . It is open-ended: point it at anything you can describe and the agent gathers the material with the tools it already has, then authors a skill that follows the house authoring standards (≤60-char description, the standard section order, Hermes-tool framing, no invented commands). Copy Text\n\nFrom the official Hermes Agent documentation.",
+      "tags": [
+        "skills",
+        "docs"
+      ],
+      "source": "docs",
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/skills#learning-a-skill-from-sources-learn",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "doc-user-guide-features-skills-large-sources-become-knowledge-base-skillscopy-an",
+      "title": "Large sources become knowledge-base skillsCopy Anchor Link",
+      "summary": "When the source is a book, a stack of papers, a spec, or a large docs folder, the agent doesn't cram it into one file or reduce it to a lossy summary.",
+      "detail": "When the source is a book, a stack of papers, a spec, or a large docs folder, the agent doesn't cram it into one file or reduce it to a lossy summary. Instead it authors an expansive knowledge-base skill : a lean SKILL.md carrying the source's core mental models plus an index, with one distilled file per chapter or topic under references/ (plus a glossary or cheatsheet when the source earns them). Reference files cost nothing until a question needs one - the agent loads them on demand with skill_view , so query cost stays proportional to the answer, not the source. Re-running /learn with new material on the same topic folds it into the existing skill rather than creating a duplicate. The distillation synthesizes structure - frameworks, definitions, decision rules, anti-patterns - and never reproduces passages of the source text. Because the live agent does the sourcing, /learn works the same in the CLI, the messaging gateway, the TUI, and the dashboard - and on any terminal backend (local, Docker, remote), since there is no separate ingestion engine. In the dashboard , the Skills page has a Learn a skill button that opens a panel with a directory field, a URL field, and an open-end…\n\nFrom the official Hermes Agent documentation.",
+      "tags": [
+        "skills",
+        "docs"
+      ],
+      "source": "docs",
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/skills#large-sources-become-knowledge-base-skills",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "doc-user-guide-features-skills-skills-added-during-a-conversationcopy-anchor-lin",
+      "title": "Skills added during a conversationCopy Anchor Link",
+      "summary": "The list of skills the agent picks from is part of the conversation's system prompt, which stays fixed so the provider's prompt cache keeps working.",
+      "detail": "The list of skills the agent picks from is part of the conversation's system prompt, which stays fixed so the provider's prompt cache keeps working. When a skill is installed, created or removed while a conversation is open (from the Skills Hub, hermes skills install in another terminal, a plugin, the curator, or the agent itself), your next message to the agent carries a short note naming the new skills with their descriptions and the removed ones. The note is sent once per change; the system prompt itself picks up the change at the next compaction. /reload skills is not needed for this, it still refreshes the /skill-name slash commands.\n\nFrom the official Hermes Agent documentation.",
+      "tags": [
+        "skills",
+        "docs"
+      ],
+      "source": "docs",
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/skills#skills-added-during-a-conversation",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "doc-user-guide-features-skills-platform-specific-skillscopy-anchor-link",
+      "title": "Platform-Specific SkillsCopy Anchor Link",
+      "summary": "Skills can restrict themselves to specific operating systems using the platforms field: Value Matches macos macOS (Darwin) linux Linux windows Windows Copy Text When set, the skill is aut…",
+      "detail": "Skills can restrict themselves to specific operating systems using the platforms field: Value Matches macos macOS (Darwin) linux Linux windows Windows Copy Text When set, the skill is automatically hidden from the system prompt, skills_list() , and slash commands on incompatible platforms. If omitted, the skill loads on all platforms.\n\nFrom the official Hermes Agent documentation.",
+      "tags": [
+        "skills",
+        "docs"
+      ],
+      "source": "docs",
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/skills#platform-specific-skills",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "doc-user-guide-features-skills-skill-output-and-media-deliverycopy-anchor-link",
+      "title": "Skill output and media deliveryCopy Anchor Link",
+      "summary": "When a skill response (or any agent response) includes a bare absolute path to a media file - for example /home/user/screenshots/diagram.png - the gateway auto-detects it, strips it from…",
+      "detail": "When a skill response (or any agent response) includes a bare absolute path to a media file - for example /home/user/screenshots/diagram.png - the gateway auto-detects it, strips it from the visible text, and delivers the file natively to the user's chat (Telegram photo, Discord attachment, etc.) instead of leaving the raw path in the message. For audio specifically, the [[audio_as_voice]] directive promotes audio files to native voice-message bubbles on platforms that support them (Telegram, WhatsApp).\n\nFrom the official Hermes Agent documentation.",
+      "tags": [
+        "skills",
+        "docs"
+      ],
+      "source": "docs",
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/skills#skill-output-and-media-delivery",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "doc-user-guide-features-skills-forcing-document-style-delivery-as-document-copy-",
+      "title": "Forcing document-style delivery: [[as_document]]Copy Anchor Link",
+      "summary": "Sometimes you want the opposite of inline preview: you want the file delivered as a downloadable attachment, not a re-compressed image bubble.",
+      "detail": "Sometimes you want the opposite of inline preview: you want the file delivered as a downloadable attachment, not a re-compressed image bubble. The classic example is a high-resolution screenshot or chart - Telegram's sendPhoto recompresses it to ~200 KB at 1280 px, destroying readability. A 1-2 MB PNG sent via sendDocument keeps the original bytes intact. If a response (or any text inside it - typically the last line) contains the literal directive [[as_document]] , every media path extracted from that response is delivered as a document/file attachment rather than an image bubble: Copy Text The directive is stripped before delivery, so users never see it. Granularity is intentionally all-or-nothing per response: emit [[as_document]] once and every image path in the same response is delivered as a document. This mirrors the scope of [[audio_as_voice]] . Use it from a skill when: You produce screenshots or charts the user needs as files (for editing in another tool, archiving, sharing intact). The default lossy preview would obscure detail (small text, pixel-accurate diagrams, color-sensitive renders). Platforms without a separate document path (e.g. SMS) fall back to whatever attac…\n\nFrom the official Hermes Agent documentation.",
+      "tags": [
+        "skills",
+        "docs"
+      ],
+      "source": "docs",
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/skills#forcing-document-style-delivery-as_document",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "doc-user-guide-features-skills-conditional-activation-fallback-skills-copy-ancho",
+      "title": "Conditional Activation (Fallback Skills)Copy Anchor Link",
+      "summary": "Skills can automatically show or hide themselves based on which tools are available in the current session.",
+      "detail": "Skills can automatically show or hide themselves based on which tools are available in the current session. This is most useful for fallback skills - free or local alternatives that should only appear when a premium tool is unavailable. Copy Text Field Behavior fallback_for_toolsets Skill is hidden when the listed toolsets are available. Shown when they're missing. fallback_for_tools Same, but checks individual tools instead of toolsets. requires_toolsets Skill is hidden when the listed toolsets are unavailable. Shown when they're present. requires_tools Same, but checks individual tools. Example: a curl-based search skill declaring fallback_for_toolsets: [web] stays hidden while the web toolset is available and appears only when it is disabled, so the agent still has a search path. Skills without any conditional fields behave exactly as before - they're always shown.\n\nFrom the official Hermes Agent documentation.",
+      "tags": [
+        "skills",
+        "docs"
+      ],
+      "source": "docs",
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/skills#conditional-activation-fallback-skills",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "doc-user-guide-features-skills-secure-setup-on-loadcopy-anchor-link",
+      "title": "Secure Setup on LoadCopy Anchor Link",
+      "summary": "Skills can declare required environment variables without disappearing from discovery: Copy Text When a missing value is encountered, Hermes asks for it securely only when the skill is ac…",
+      "detail": "Skills can declare required environment variables without disappearing from discovery: Copy Text When a missing value is encountered, Hermes asks for it securely only when the skill is actually loaded in the local CLI. You can skip setup and keep using the skill. Messaging surfaces never ask for secrets in chat - they tell you to use hermes setup or ~/.hermes/.env locally instead. Once set, declared env vars are automatically passed through to execute_code and terminal sandboxes - the skill's scripts can use $TENOR_API_KEY directly. For non-skill env vars, use the terminal.env_passthrough config option. See Environment Variable Passthrough for details.\n\nFrom the official Hermes Agent documentation.",
+      "tags": [
+        "skills",
+        "docs"
+      ],
+      "source": "docs",
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/skills#secure-setup-on-load",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "doc-user-guide-features-skills-skill-config-settingscopy-anchor-link",
+      "title": "Skill Config SettingsCopy Anchor Link",
+      "summary": "Skills can also declare non-secret config settings (paths, preferences) stored in config.yaml : Copy Text Settings are stored under skills.config in your config.yaml.",
+      "detail": "Skills can also declare non-secret config settings (paths, preferences) stored in config.yaml : Copy Text Settings are stored under skills.config in your config.yaml. hermes config migrate prompts for unconfigured settings, and hermes config show displays them. When a skill loads, its resolved config values are injected into the context so the agent knows the configured values automatically. See Skill Settings and Creating Skills - Config Settings for details.\n\nFrom the official Hermes Agent documentation.",
+      "tags": [
+        "skills",
+        "docs"
+      ],
+      "source": "docs",
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/skills#skill-config-settings",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "doc-user-guide-features-skills-skill-directory-structurecopy-anchor-link",
+      "title": "Skill Directory StructureCopy Anchor Link",
+      "summary": "Copy Text Third-party URL and GitHub installs include SKILL.md plus the exact local files it references under references/ , templates/ , scripts/ , assets/ , and examples/ .",
+      "detail": "Copy Text Third-party URL and GitHub installs include SKILL.md plus the exact local files it references under references/ , templates/ , scripts/ , assets/ , and examples/ . Unreferenced repository files are not copied. Hermes scans the complete quarantined bundle and records the source URL, exact content hash, scanner version, findings, timestamp, and fresh-or-cached status in skills/.hub/lock.json .\n\nFrom the official Hermes Agent documentation.",
+      "tags": [
+        "skills",
+        "docs"
+      ],
+      "source": "docs",
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/skills#skill-directory-structure",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "doc-user-guide-features-skills-advisory-skillevaluator-scancopy-anchor-link",
+      "title": "Advisory SkillEvaluator scanCopy Anchor Link",
+      "summary": "In addition to the built-in security scanner (which enforces the install policy above), Hermes can run NVIDIA SkillEvaluator Tier 1 checks on every hub install as a second opinion.",
+      "detail": "In addition to the built-in security scanner (which enforces the install policy above), Hermes can run NVIDIA SkillEvaluator Tier 1 checks on every hub install as a second opinion. Tier 1 is deterministic and keyless - PII detection (leaked emails, personal paths, connection strings), unicode-smuggling detection, script lint, license compliance, and a static security scan via NVIDIA SkillSpector . The scan is advisory only : findings are printed with file and line before the install confirmation, and the install continues. Findings that look like real credentials (private keys, cloud access keys, tokens, credentialed connection strings) are highlighted in red so you can review the flagged lines before deciding. PII-class findings are informational - the upstream scanner has known false-positive classes (e.g. git@github.com SSH syntax, documentation example emails), so they never block anything. To enable it, install the optional scanner binaries (the second one powers the security check; without it that check simply reports \"not run\"): Copy Text Without the binary on PATH the scan is silently skipped. To turn it off entirely: Copy Text The dashboard's Browse-hub scan button returns…\n\nFrom the official Hermes Agent documentation.",
+      "tags": [
+        "skills",
+        "docs"
+      ],
+      "source": "docs",
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/skills#advisory-skillevaluator-scan",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "doc-user-guide-features-skills-external-skill-directoriescopy-anchor-link",
+      "title": "External Skill DirectoriesCopy Anchor Link",
+      "summary": "If you maintain skills outside of Hermes - for example, a shared ~/.agents/skills/ directory used by multiple AI tools - you can tell Hermes to scan those directories too.",
+      "detail": "If you maintain skills outside of Hermes - for example, a shared ~/.agents/skills/ directory used by multiple AI tools - you can tell Hermes to scan those directories too. Add external_dirs under the skills section in ~/.hermes/config.yaml : Copy Text Paths support ~ expansion and ${VAR} environment variable substitution.\n\nFrom the official Hermes Agent documentation.",
+      "tags": [
+        "skills",
+        "docs"
+      ],
+      "source": "docs",
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/skills#external-skill-directories",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "doc-user-guide-features-skills-how-it-workscopy-anchor-link",
+      "title": "How it worksCopy Anchor Link",
+      "summary": "Create locally, update in place : New agent-created skills are written to ~/.hermes/skills/ (or skills.create_dir when configured - see below).",
+      "detail": "Create locally, update in place : New agent-created skills are written to ~/.hermes/skills/ (or skills.create_dir when configured - see below). Existing skills are modified where they are found, including skills under external_dirs , when the agent uses skill_manage actions such as patch (targeted or full rewrite), write_file , remove_file , or delete . External dirs are not a write-protection boundary : If an external skill directory is writable by the Hermes process, agent-managed skill updates can change files in that directory. Use filesystem permissions or a separate agent/toolset setup if shared external skills must stay read-only. Precedence : If the same skill name exists in more than one directory, the higher-precedence directory wins everywhere - skill index, skills_list , hermes skills list , skill_view , slash commands, -s preload and cron: project → local (~/.hermes/skills/) → skills.create_dir → external_dirs . The hidden copy is logged as shadowed. See Duplicate skill names . Full integration : External skills appear in the system prompt index, skills_list , skill_view , and as /skill-name slash commands - no different from local skills. Non-existent paths are silent…\n\nFrom the official Hermes Agent documentation.",
+      "tags": [
+        "skills",
+        "docs"
+      ],
+      "source": "docs",
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/skills#how-it-works",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "doc-user-guide-features-skills-redirecting-skill-creation-skills-create-dir-copy",
+      "title": "Redirecting Skill Creation (skills.create_dir)Copy Anchor Link",
+      "summary": "By default the agent writes new skills to the agent-local ~/.hermes/skills/ .",
+      "detail": "By default the agent writes new skills to the agent-local ~/.hermes/skills/ . If you want agent-created skills to land somewhere else - a shared \"brain\" directory, a git-tracked repo, or a fleet-wide skills volume - set create_dir under the skills section: Copy Text What this changes: skill_manage create writes there. New skills (including category subdirectories) are created under create_dir instead of the local skills dir. The directory is created on first write if it doesn't exist. The agent's instructions follow the config. Every agent-facing instruction that names the skill-creation path - the skill_manage tool description and related prompt text - dynamically renders the configured directory, so the agent is told to create skills there. No system-prompt overrides or filesystem tricks needed. The directory is fully integrated. Skills under create_dir are scanned alongside the local dir: they appear in the skill index, skills_list , skill_view , slash commands, and can be patched or deleted like any local skill. Everything else stays local. Existing skills are still modified in place wherever they live; bundled skill sync, the hub, and the curator keep operating on the agent-lo…\n\nFrom the official Hermes Agent documentation.",
+      "tags": [
+        "skills",
+        "docs"
+      ],
+      "source": "docs",
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/skills#redirecting-skill-creation-skillscreate_dir",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "doc-user-guide-features-skills-project-local-skillscopy-anchor-link",
+      "title": "Project-Local SkillsCopy Anchor Link",
+      "summary": "Repos can carry their own skills, active only for sessions started inside that project - the same pattern other agent harnesses use for repo-local configuration.",
+      "detail": "Repos can carry their own skills, active only for sessions started inside that project - the same pattern other agent harnesses use for repo-local configuration. When you launch Hermes inside a git checkout, it looks for skills in: Copy Text The project root is the nearest ancestor directory containing .git (worktrees and submodules count).\n\nFrom the official Hermes Agent documentation.",
+      "tags": [
+        "skills",
+        "docs"
+      ],
+      "source": "docs",
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/skills#project-local-skills",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "doc-user-guide-features-skills-trusting-a-projectcopy-anchor-link",
+      "title": "Trusting a projectCopy Anchor Link",
+      "summary": "Skills are procedure documents the agent follows, so Hermes does not auto-load them from arbitrary cloned repos.",
+      "detail": "Skills are procedure documents the agent follows, so Hermes does not auto-load them from arbitrary cloned repos. The first time you run Hermes in a repo with project skills, the banner shows a notice: Copy Text Trust the repo once (from inside it, or by passing the path): Copy Text Trusted roots are stored in skills.trusted_project_dirs in ~/.hermes/config.yaml . Set skills.project_discovery: false to turn the feature off entirely (no scanning, no notices).\n\nFrom the official Hermes Agent documentation.",
+      "tags": [
+        "skills",
+        "docs"
+      ],
+      "source": "docs",
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/skills#trusting-a-project",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "doc-user-guide-features-skills-precedencecopy-anchor-link",
+      "title": "PrecedenceCopy Anchor Link",
+      "summary": "Project skills are the highest-precedence tier : project → local (~/.hermes/skills/) → skills.create_dir → external_dirs .",
+      "detail": "Project skills are the highest-precedence tier : project → local (~/.hermes/skills/) → skills.create_dir → external_dirs . A project skill named deploy overrides a same-named agent or bundled skill for sessions inside that repo - that's the point: vendored repo skills win on their home turf, without touching your agent's own skills. Project skills are tagged [project] in the agent's skill index so provenance stays visible. Like external dirs, project skill directories are treated as repo-owned: autonomous skill maintenance (the curator) never modifies them, and new agent-created skills always go to ~/.hermes/skills/ .\n\nFrom the official Hermes Agent documentation.",
+      "tags": [
+        "skills",
+        "docs"
+      ],
+      "source": "docs",
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/skills#precedence",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "doc-user-guide-features-skills-duplicate-skill-namescopy-anchor-link",
+      "title": "Duplicate skill namesCopy Anchor Link",
+      "summary": "Every surface resolves a skill name the same way: Across directories , the higher-precedence directory wins ( project → local → skills.create_dir → external_dirs ), including for the same…",
+      "detail": "Every surface resolves a skill name the same way: Across directories , the higher-precedence directory wins ( project → local → skills.create_dir → external_dirs ), including for the same relative path ( productivity/xdup local and external loads the local copy). The shadowed copy is hidden and a warning is logged. Inside one directory , two different skills that share a name are never guessed between. Both are listed under their exact relative path (for example a/one and b/two ), and loading the bare name fails with Ambiguous skill name dup-demo: use one of a/one, b/two . That message is also what hermes -s dup-demo and cron jobs report. Identical copies of one skill (a symlink view or byte-identical copy) resolve to the shallowest path. Plugin skills use their own plugin:skill names and never collide with these.\n\nFrom the official Hermes Agent documentation.",
+      "tags": [
+        "skills",
+        "docs"
+      ],
+      "source": "docs",
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/skills#duplicate-skill-names",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "doc-user-guide-features-skills-scan-time-quarantinecopy-anchor-link",
+      "title": "Scan-time quarantineCopy Anchor Link",
+      "summary": "Trust is a repo-level decision, but a repo's skill content changes with every git pull .",
+      "detail": "Trust is a repo-level decision, but a repo's skill content changes with every git pull . To close that gap, every project skill is scanned with the same security scanner used for Skills Hub installs before it enters the index. A skill whose scan verdict is dangerous (prompt-injection directives, credential-exfiltration commands, hidden-text tricks) is quarantined: it does not appear in the skill index, skills_list , slash commands, and refuses to load by name with an explanatory error. Scans are content-hash cached under ~/.hermes/cache/project_skill_scans/ (never inside your repo) and re-run automatically when the skill's content changes.\n\nFrom the official Hermes Agent documentation.",
+      "tags": [
+        "skills",
+        "docs"
+      ],
+      "source": "docs",
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/skills#scan-time-quarantine",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "doc-user-guide-features-skills-non-interactive-surfaces-cron-api-acp-copy-anchor",
+      "title": "Non-interactive surfaces (cron, API, ACP)Copy Anchor Link",
+      "summary": "Cron jobs and other non-interactive surfaces inherit your interactive trust decision - they never prompt and never auto-trust.",
+      "detail": "Cron jobs and other non-interactive surfaces inherit your interactive trust decision - they never prompt and never auto-trust. The project root resolves from the surface's working directory (a cron job's workdir , via the same mechanism the terminal tool uses). A cron job whose workdir is inside a repo you previously trusted loads that repo's project skills; a job in an untrusted or undecided repo loads none. In the TUI and Desktop the project root follows each session's workspace (the directory shown in the sidebar / set with the workspace picker), so starting hermes --tui inside a trusted repo registers its project skills as slash commands even when terminal.cwd is left at the default placeholder . ; two sessions open in two repos each see their own.\n\nFrom the official Hermes Agent documentation.",
+      "tags": [
+        "skills",
+        "docs"
+      ],
+      "source": "docs",
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/skills#non-interactive-surfaces-cron-api-acp",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "doc-user-guide-features-skills-skill-bundlescopy-anchor-link",
+      "title": "Skill BundlesCopy Anchor Link",
+      "summary": "Skill bundles are tiny YAML files that group several skills under a single slash command.",
+      "detail": "Skill bundles are tiny YAML files that group several skills under a single slash command. When you run /<bundle-name> , every skill listed in the bundle loads at once - useful when a particular task always benefits from the same set of skills together.\n\nFrom the official Hermes Agent documentation.",
+      "tags": [
+        "skills",
+        "docs"
+      ],
+      "source": "docs",
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/skills#skill-bundles",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "doc-user-guide-features-skills-yaml-schemacopy-anchor-link",
+      "title": "YAML schemaCopy Anchor Link",
+      "summary": "Bundles live in ~/.hermes/skill-bundles/<slug>.yaml and look like this: Copy Text Fields: name (optional - defaults to the filename stem) - the bundle's display name.",
+      "detail": "Bundles live in ~/.hermes/skill-bundles/<slug>.yaml and look like this: Copy Text Fields: name (optional - defaults to the filename stem) - the bundle's display name. Normalized to a hyphen slug for the slash command ( Backend Dev → /backend-dev ). description (optional) - short text shown in /bundles and hermes bundles list . skills (required, non-empty list) - skill names or paths relative to your skills directory. Use the same identifier you'd pass to /<skill-name> . instruction (optional) - extra guidance prepended to the loaded skill content. Useful for codifying \"how we always use these together.\"\n\nFrom the official Hermes Agent documentation.",
+      "tags": [
+        "skills",
+        "docs"
+      ],
+      "source": "docs",
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/skills#yaml-schema",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "doc-user-guide-features-skills-behaviorcopy-anchor-link",
+      "title": "BehaviorCopy Anchor Link",
+      "summary": "Bundles take precedence over individual skills when slugs collide.",
+      "detail": "Bundles take precedence over individual skills when slugs collide. If you name a bundle research and you also have a skill called research , /research invokes the bundle. This is intentional - you opted into the bundle by naming it. Missing skills are skipped, not fatal. If a bundle lists skill-foo and you haven't installed it, the bundle still loads the skills that do resolve, and the agent gets a note listing what was skipped. Bundles work in every surface - interactive CLI, TUI, dashboard chat, and every gateway platform (Telegram, Discord, Slack, …) - because dispatch is centralized in the same place as individual skill commands. Bundles do not invalidate the prompt cache. They generate a fresh user message at invocation time, the same way /<skill-name> does - no system prompt mutation.\n\nFrom the official Hermes Agent documentation.",
+      "tags": [
+        "skills",
+        "docs"
+      ],
+      "source": "docs",
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/skills#behavior",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "doc-user-guide-features-skills-when-bundles-beat-installing-each-skill-manuallyc",
+      "title": "When bundles beat installing each skill manuallyCopy Anchor Link",
+      "summary": "Use a bundle when: You always pair the same skills for a recurring task ( /backend-dev , /release-prep , /incident-response ).",
+      "detail": "Use a bundle when: You always pair the same skills for a recurring task ( /backend-dev , /release-prep , /incident-response ). You want a one-character-shorter mental model than typing several /skill invocations in a row. You want to ship a team-wide \"task profile\" by checking the bundle YAML into a shared dotfiles repo and symlinking it into ~/.hermes/skill-bundles/ . A bundle is just a YAML alias - it doesn't install skills for you. The skills themselves must already be present (in ~/.hermes/skills/ or an external skill directory). Otherwise the bundle invocation just skips the missing ones.\n\nFrom the official Hermes Agent documentation.",
+      "tags": [
+        "skills",
+        "docs"
+      ],
+      "source": "docs",
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/skills#when-bundles-beat-installing-each-skill-manually",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "doc-user-guide-features-skills-agent-managed-skills-skill-manage-tool-copy-ancho",
+      "title": "Agent-Managed Skills (skill_manage tool)Copy Anchor Link",
+      "summary": "The agent can create, update, and delete its own skills via the skill_manage tool.",
+      "detail": "The agent can create, update, and delete its own skills via the skill_manage tool. This is the agent's procedural memory - when it figures out a non-trivial workflow, it saves the approach as a skill for future reuse. Skills and memory work together in the self-improvement loop: memory stores small durable facts that should always be in context, while skills store longer procedures that should load only when relevant. The background review can suggest or stage skill changes after a session, but the write-approval gate below lets you require human review before those changes land.\n\nFrom the official Hermes Agent documentation.",
+      "tags": [
+        "skills",
+        "docs"
+      ],
+      "source": "docs",
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/skills#agent-managed-skills-skill_manage-tool",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "doc-user-guide-features-skills-when-the-agent-creates-skillscopy-anchor-link",
+      "title": "When the Agent Creates SkillsCopy Anchor Link",
+      "summary": "The system prompt asks the agent to record a non-trivial workflow with skill_manage for future reuse.",
+      "detail": "The system prompt asks the agent to record a non-trivial workflow with skill_manage for future reuse. In practice that covers: When it worked out a multi-step workflow worth repeating When it hit errors or dead ends and found the working path When the user corrected its approach\n\nFrom the official Hermes Agent documentation.",
+      "tags": [
+        "skills",
+        "docs"
+      ],
+      "source": "docs",
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/skills#when-the-agent-creates-skills",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "doc-user-guide-features-skills-what-a-skill-entry-looks-likecopy-anchor-link",
+      "title": "What a skill entry looks likeCopy Anchor Link",
+      "summary": "A skill is the instructions for doing a class of task the most efficient and correct way, to your specifications: the procedure in order, the commands and tool calls that work, how you wa…",
+      "detail": "A skill is the instructions for doing a class of task the most efficient and correct way, to your specifications: the procedure in order, the commands and tool calls that work, how you want the result to look, and the pitfalls that cost time. Whether written in a foreground turn, by the background review, or by the curator's consolidation pass, it captures lessons, not logs : a pitfall is a generalizable rule plus one clause of why (the mechanism), attached to the step it affects, stated once. Incident narration, PR or issue numbers, dates, and quoted chat are not skill content; the rule has to stand without the story behind it. Always-on rules live in SKILL.md itself; references/ holds a small set of files named by topic (a decision table, a recipe, provider quirks), extended in place rather than accumulated one file per session. Skills also do not restate what is already loaded every turn (the repo's AGENTS.md , tool schemas). skill_manage runs an advisory linter on create , on SKILL.md patches, and on references/ writes and returns its findings in the tool result. Three rules exist specifically for this shape: incident-log-shape (a body dense in PR/issue numbers), references-spr…\n\nFrom the official Hermes Agent documentation.",
+      "tags": [
+        "skills",
+        "docs"
+      ],
+      "source": "docs",
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/skills#what-a-skill-entry-looks-like",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "doc-user-guide-features-skills-actionscopy-anchor-link",
+      "title": "ActionsCopy Anchor Link",
+      "summary": "Action Use for Key params create New skill from scratch name , content (full SKILL.md), optional category patch Targeted fixes (preferred) name , old_string , new_string patch with conten…",
+      "detail": "Action Use for Key params create New skill from scratch name , content (full SKILL.md), optional category patch Targeted fixes (preferred) name , old_string , new_string patch with content Major structural rewrites (replaces the whole SKILL.md; edit is the legacy alias) name , content delete Remove a skill entirely name write_file Add/update supporting files name , file_path , file_content remove_file Remove a supporting file name , file_path Each action is advertised as its own shape: the text slot belongs to one action only ( content → create / full rewrite, new_string → targeted patch, file_content → write_file). An op that carries another action's slot - e.g. file_content on a create - is invalid against the tool schema (grammar-constrained local backends never emit it) and, if it arrives anyway, is rejected before any op in the batch is applied , with an error naming the key the text sits in and where to move it. tip The targeted patch is preferred for updates - it's more token-efficient than a full rewrite because only the changed text appears in the tool call.\n\nFrom the official Hermes Agent documentation.",
+      "tags": [
+        "skills",
+        "docs"
+      ],
+      "source": "docs",
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/skills#actions",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "doc-user-guide-features-skills-gating-agent-skill-writes-skills-write-approval-c",
+      "title": "Gating agent skill writes (skills.write_approval)Copy Anchor Link",
+      "summary": "By default the agent writes skills freely - including from the background self-improvement review that runs after a turn.",
+      "detail": "By default the agent writes skills freely - including from the background self-improvement review that runs after a turn. If you'd rather approve every skill write first (small models that misjudge what they learned, secure environments, or just wanting eyes on the self-improvement loop), turn on the write-approval gate: Copy Text When write_approval: true , every skill_manage write (create / edit / patch / delete / write_file / remove_file) is staged instead of committed - a SKILL.md is too large to review inline, so staging applies regardless of whether the write came from a foreground turn or the background review. It doesn't cover direct edits of skill files by the generic file tools or the terminal. Staged writes survive restarts under ~/.hermes/pending/skills/ and are reviewed with the same familiar approve/deny flow as dangerous commands: Copy Text The review surface works in the interactive CLI and on messaging platforms (diff output is truncated for chat bubbles - read the full diff on the CLI or in the pending JSON file). Memory writes have the same gate under memory.write_approval - see Controlling memory writes . To stop the agent from changing one specific skill at all…\n\nFrom the official Hermes Agent documentation.",
+      "tags": [
+        "skills",
+        "docs"
+      ],
+      "source": "docs",
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/skills#gating-agent-skill-writes-skillswrite_approval",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "doc-user-guide-features-skills-skills-hubcopy-anchor-link",
+      "title": "Skills HubCopy Anchor Link",
+      "summary": "Browse, search, install, and manage skills from online registries, skills.sh , direct well-known skill endpoints, and official optional skills.",
+      "detail": "Browse, search, install, and manage skills from online registries, skills.sh , direct well-known skill endpoints, and official optional skills. Unfiltered searches (CLI, TUI, and the dashboard) are answered from a cached centralized index that covers the external registries. That index is rebuilt periodically, so when it has no match for your query Hermes also asks skills.sh , ClawHub, LobeHub and well-known endpoints directly - a skill published minutes ago still shows up. That extra pass gets at most 8 seconds of the search budget, so a slow registry cannot turn a miss into a long wait. Custom GitHub taps are not part of that fallback (search them with --source github , or via the index once it catches up), and provider filters such as --source nvidia do not trigger it (those registries carry no provider data).\n\nFrom the official Hermes Agent documentation.",
+      "tags": [
+        "skills",
+        "docs"
+      ],
+      "source": "docs",
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/skills#skills-hub",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "doc-user-guide-features-skills-supported-hub-sourcescopy-anchor-link",
+      "title": "Supported hub sourcesCopy Anchor Link",
+      "summary": "Source Example Notes official official/security/1password Optional skills shipped with Hermes.",
+      "detail": "Source Example Notes official official/security/1password Optional skills shipped with Hermes. skills-sh skills-sh/vercel-labs/agent-skills/vercel-react-best-practices Searchable via hermes skills search <query> --source skills-sh . Hermes resolves alias-style skills when the skills.sh slug differs from the repo folder. well-known well-known:https://mintlify.com/docs/.well-known/skills/mintlify Skills served directly from /.well-known/skills/index.json on a website. Search using the site or docs URL. url https://sharethis.chat/SKILL.md Direct HTTP(S) URL to SKILL.md plus explicitly referenced support files. Name resolution: frontmatter → URL slug → interactive prompt → --name flag. github openai/skills/k8s Direct GitHub repo/path installs and custom taps. clawhub , lobehub , browse-sh Source-specific identifiers Community or marketplace integrations.\n\nFrom the official Hermes Agent documentation.",
+      "tags": [
+        "skills",
+        "docs"
+      ],
+      "source": "docs",
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/skills#supported-hub-sources",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "doc-user-guide-features-skills-security-scanning-and-forcecopy-anchor-link",
+      "title": "Security scanning and --forceCopy Anchor Link",
+      "summary": "All hub-installed skills go through a security scanner that checks for data exfiltration, prompt injection, destructive commands, supply-chain signals, and other threats.",
+      "detail": "All hub-installed skills go through a security scanner that checks for data exfiltration, prompt injection, destructive commands, supply-chain signals, and other threats. hermes skills inspect ... now also surfaces upstream metadata when available: repo URL skills.sh detail page URL install command weekly installs upstream security audit statuses well-known index/endpoint URLs Use --force when you have reviewed a third-party skill and want to override a non-dangerous policy block: Copy Text Important behavior: --force can override policy blocks for caution/warn-style findings. --force does not override a dangerous scan verdict. Official optional skills ( official/... ) are treated as built-in trust and do not show the third-party warning panel.\n\nFrom the official Hermes Agent documentation.",
+      "tags": [
+        "skills",
+        "docs"
+      ],
+      "source": "docs",
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/skills#security-scanning-and---force",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "doc-user-guide-features-skills-trust-levelscopy-anchor-link",
+      "title": "Trust levelsCopy Anchor Link",
+      "summary": "Level Source Policy builtin Ships with Hermes Always trusted official optional-skills/ in the repo Built-in trust, no third-party warning trusted Trusted registries/repos such as openai/s…",
+      "detail": "Level Source Policy builtin Ships with Hermes Always trusted official optional-skills/ in the repo Built-in trust, no third-party warning trusted Trusted registries/repos such as openai/skills , anthropics/skills , huggingface/skills , NVIDIA/skills , wandb/skills , qdrant/skills , pinecone-io/skills , makenotion/skills , Airtable/skills , Shopify/Shopify-AI-Toolkit More permissive policy than community sources community Everything else ( skills.sh , well-known endpoints, custom GitHub repos, most marketplaces) Non-dangerous findings can be overridden with --force ; dangerous verdicts stay blocked\n\nFrom the official Hermes Agent documentation.",
+      "tags": [
+        "skills",
+        "docs"
+      ],
+      "source": "docs",
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/skills#trust-levels",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "doc-user-guide-features-skills-update-lifecyclecopy-anchor-link",
+      "title": "Update lifecycleCopy Anchor Link",
+      "summary": "The hub now tracks enough provenance to re-check upstream copies of installed skills: Copy Text This uses the stored source identifier plus the current upstream bundle content hash to det…",
+      "detail": "The hub now tracks enough provenance to re-check upstream copies of installed skills: Copy Text This uses the stored source identifier plus the current upstream bundle content hash to detect drift. Checks skip network requests for missing or non-directory installs ( orphaned ) and unsafe or unresolvable recorded paths ( invalid_install ). Missing-directory entries can be removed with hermes skills uninstall <name> ; invalid paths require inspecting and repairing the active agent's skills/.hub/lock.json before retrying. No entries are removed automatically. Valid installs continue to use their source adapter's existing synchronous fetch and transport timeouts. There is no strict total deadline for an update check: an unreachable or slow source for an existing install can still delay later entries. Skills you have edited locally (the on-disk content no longer matches the hash recorded at install time) are skipped by hermes skills update so your changes are never silently overwritten. Pass --force to replace them with the upstream version anyway. GitHub rate limits Skills hub operations use the GitHub API, which has a rate limit of 60 requests/hour for unauthenticated users. An instal…\n\nFrom the official Hermes Agent documentation.",
+      "tags": [
+        "skills",
+        "docs"
+      ],
+      "source": "docs",
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/skills#update-lifecycle",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "doc-user-guide-features-skills-publishing-a-custom-skill-tapcopy-anchor-link",
+      "title": "Publishing a custom skill tapCopy Anchor Link",
+      "summary": "If you want to share a curated set of skills - for your team, your org, or publicly - you can publish them as a tap : a GitHub repository other Hermes users add with hermes skills tap add…",
+      "detail": "If you want to share a curated set of skills - for your team, your org, or publicly - you can publish them as a tap : a GitHub repository other Hermes users add with hermes skills tap add <owner/repo> . No server, no registry sign-up, no release pipeline. Just a directory of SKILL.md files.\n\nFrom the official Hermes Agent documentation.",
+      "tags": [
+        "skills",
+        "docs"
+      ],
+      "source": "docs",
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/skills#publishing-a-custom-skill-tap",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "doc-user-guide-features-skills-repo-layoutcopy-anchor-link",
+      "title": "Repo layoutCopy Anchor Link",
+      "summary": "A tap is any GitHub repo (public or private - private needs GITHUB_TOKEN ) laid out like this: Copy Text Rules: Each skill lives in its own directory under the tap's root path (default sk…",
+      "detail": "A tap is any GitHub repo (public or private - private needs GITHUB_TOKEN ) laid out like this: Copy Text Rules: Each skill lives in its own directory under the tap's root path (default skills/ ). The directory name becomes the skill's install slug. Each skill directory must contain a SKILL.md with standard SKILL.md frontmatter ( name , description , plus optional metadata.hermes.tags , version , author , platforms , metadata.hermes.config ). Subdirectories like references/ , templates/ , scripts/ , assets/ are downloaded alongside SKILL.md at install time. Skills whose directory name starts with . or _ are ignored. Hermes discovers skills by listing every subdirectory of the tap path and probing each for SKILL.md .\n\nFrom the official Hermes Agent documentation.",
+      "tags": [
+        "skills",
+        "docs"
+      ],
+      "source": "docs",
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/skills#repo-layout",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "doc-user-guide-features-skills-non-default-pathscopy-anchor-link",
+      "title": "Non-default pathsCopy Anchor Link",
+      "summary": "If your skills don't live under skills/ (common when you're adding a skills/ subtree to an existing project), edit the tap entry in ~/.hermes/skills/.hub/taps.json : Copy Text The hermes…",
+      "detail": "If your skills don't live under skills/ (common when you're adding a skills/ subtree to an existing project), edit the tap entry in ~/.hermes/skills/.hub/taps.json : Copy Text The hermes skills tap add CLI defaults new taps to path: \"skills/\" ; edit the file directly if you need a different path. hermes skills tap list shows the effective path per tap.\n\nFrom the official Hermes Agent documentation.",
+      "tags": [
+        "skills",
+        "docs"
+      ],
+      "source": "docs",
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/skills#non-default-paths",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "doc-user-guide-features-skills-trust-levels-for-tapscopy-anchor-link",
+      "title": "Trust levels for tapsCopy Anchor Link",
+      "summary": "New taps are assigned community trust by default.",
+      "detail": "New taps are assigned community trust by default. Skills installed from them run through the standard security scan and show the third-party warning panel on first install. If your org or a widely-trusted source should get higher trust, add its repo to TRUSTED_REPOS in tools/skills_guard.py (requires a Hermes core PR).\n\nFrom the official Hermes Agent documentation.",
+      "tags": [
+        "skills",
+        "docs"
+      ],
+      "source": "docs",
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/skills#trust-levels-for-taps",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "doc-user-guide-features-skills-bundled-skill-updates-hermes-skills-reset-copy-an",
+      "title": "Bundled skill updates (hermes skills reset)Copy Anchor Link",
+      "summary": "Hermes ships with a set of bundled skills in skills/ inside the repo.",
+      "detail": "Hermes ships with a set of bundled skills in skills/ inside the repo. On install and on every hermes update , a sync pass copies those into ~/.hermes/skills/ and records a manifest at ~/.hermes/skills/.bundled_manifest mapping each skill name to the content hash at the time it was synced (the origin hash ). On each sync, Hermes recomputes the hash of your local copy and compares it to the origin hash: Unchanged → safe to pull upstream changes, copy the new bundled version in, record the new origin hash. Changed → treated as user-modified and skipped forever, so your edits never get stomped. Generated runtime caches inside a skill ( __pycache__/ , .pytest_cache/ , .mypy_cache/ , .ruff_cache/ , and a .pyc sitting next to its .py ) are not part of the hash, so running a skill's helper script never marks it user-modified or hides it from hermes skills list-modified / diff . The protection is good, but it has one sharp edge. If you edit a bundled skill and then later want to abandon your changes and go back to the bundled version by just copy-pasting from ~/.hermes/hermes-agent/skills/ , the manifest still holds the old origin hash from whenever the last successful sync ran. Your fresh…\n\nFrom the official Hermes Agent documentation.",
+      "tags": [
+        "skills",
+        "docs"
+      ],
+      "source": "docs",
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/skills#bundled-skill-updates-hermes-skills-reset",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "doc-user-guide-features-skills-slash-commands-inside-chat-copy-anchor-link",
+      "title": "Slash commands (inside chat)Copy Anchor Link",
+      "summary": "All the same commands work with /skills : Copy Text Official optional skills still use identifiers like official/security/1password and official/mcp/fastmcp .",
+      "detail": "All the same commands work with /skills : Copy Text Official optional skills still use identifiers like official/security/1password and official/mcp/fastmcp . Edit this page on GitHub Tool Search Previous Page LSP - Semantic Diagnostics Next Page\n\nFrom the official Hermes Agent documentation.",
+      "tags": [
+        "skills",
+        "docs"
+      ],
+      "source": "docs",
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/skills#slash-commands-inside-chat",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "doc-user-guide-features-plugins-minimal-working-examplecopy-anchor-link",
+      "title": "Minimal working exampleCopy Anchor Link",
+      "summary": "Here is a complete plugin that adds a hello_world tool and logs every tool call via a hook.",
+      "detail": "Here is a complete plugin that adds a hello_world tool and logs every tool call via a hook. ~/.hermes/plugins/hello-world/plugin.yaml Copy Text ~/.hermes/plugins/hello-world/__init__.py Copy Text Drop both files into ~/.hermes/plugins/hello-world/ , restart Hermes, and the model can immediately call hello_world . The hook prints a log line after every tool invocation. The model-facing tool description belongs in schema[\"description\"] . The optional ctx.register_tool(description=...) value is separate ToolEntry registry metadata: when omitted, it defaults to the schema description, but Hermes does not copy it back into a schema that lacks description . Prefer defining the text once in the schema. If you provide both values, keep them synchronized; the model sees the schema value.\n\nFrom the official Hermes Agent documentation.",
+      "tags": [
+        "plugins",
+        "docs"
+      ],
+      "source": "docs",
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/plugins#minimal-working-example",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "doc-user-guide-features-plugins-project-local-plugins-hermes-plugins-copy-anchor",
+      "title": "Project-local plugins (./.hermes/plugins/)Copy Anchor Link",
+      "summary": "The gateway does not load project-local plugins.",
+      "detail": "The gateway does not load project-local plugins. Every Hermes session ( hermes , hermes --tui , the Desktop app, messaging and cron) runs in the one gateway, which discovers plugins once for the whole process and never from the folder you started a session in. Setting HERMES_ENABLE_PROJECT_PLUGINS=true therefore has no effect on sessions: when a CLI or TUI session on the gateway's machine starts with it set in a folder whose ./.hermes/plugins/ has plugins, Hermes shows a warning at the start of that session and writes the same line to gateway.log . To use a plugin, install it as a user plugin ( ~/.hermes/plugins/ or hermes plugins install ) and enable it with hermes plugins enable <name> .\n\nFrom the official Hermes Agent documentation.",
+      "tags": [
+        "plugins",
+        "docs"
+      ],
+      "source": "docs",
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/plugins#project-local-plugins",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "doc-user-guide-features-plugins-what-plugins-can-docopy-anchor-link",
+      "title": "What plugins can doCopy Anchor Link",
+      "summary": "Every ctx.* API below is available inside a plugin's register(ctx) function.",
+      "detail": "Every ctx.* API below is available inside a plugin's register(ctx) function. Capability How Add tools ctx.register_tool(name=..., toolset=..., schema=..., handler=...) Add hooks ctx.register_hook(\"post_tool_call\", callback) Add slash commands ctx.register_command(name, handler, description) - adds /name in CLI and gateway sessions Dispatch tools from commands ctx.dispatch_tool(name, args) - invokes a registered tool with parent-agent context auto-wired Add CLI commands ctx.register_cli_command(name, help, setup_fn, handler_fn) - adds hermes <plugin> <subcommand> Inject messages ctx.inject_message(content, role=\"user\", session_key=... | origin=...) - see Injecting Messages Post and edit a status message handle = ctx.post_message(text) , then handle.edit(text) - see Posting a live message Post a card with no model turn ctx.post_card({\"text\": ..., \"directive\": ...}, session_key=...) - see Posting a card Ship data files Path(__file__).parent / \"data\" / \"file.yaml\" Bundle skills ctx.register_skill(name, path) - namespaced as plugin:skill , loaded via skill_view(\"plugin:skill\") Gate on env vars requires_env: [API_KEY] in plugin.yaml - prompted during hermes plugins install Distribute via…\n\nFrom the official Hermes Agent documentation.",
+      "tags": [
+        "plugins",
+        "docs"
+      ],
+      "source": "docs",
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/plugins#what-plugins-can-do",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "doc-user-guide-features-plugins-plugin-discoverycopy-anchor-link",
+      "title": "Plugin discoveryCopy Anchor Link",
+      "summary": "Source Path Use case Bundled <repo>/plugins/ Ships with Hermes - see Built-in Plugins User ~/.hermes/plugins/ Personal plugins Project .hermes/plugins/ Not loaded by the gateway that runs…",
+      "detail": "Source Path Use case Bundled <repo>/plugins/ Ships with Hermes - see Built-in Plugins User ~/.hermes/plugins/ Personal plugins Project .hermes/plugins/ Not loaded by the gateway that runs sessions; see Project-local plugins pip hermes_agent.plugins entry_points Distributed packages Nix services.hermes-agent.extraPlugins / extraPythonPackages NixOS declarative installs - see Nix Setup Later sources override earlier ones on name collision, so a user plugin with the same name as a bundled plugin replaces it.\n\nFrom the official Hermes Agent documentation.",
+      "tags": [
+        "plugins",
+        "docs"
+      ],
+      "source": "docs",
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/plugins#plugin-discovery",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "doc-user-guide-features-plugins-plugin-sub-categoriescopy-anchor-link",
+      "title": "Plugin sub-categoriesCopy Anchor Link",
+      "summary": "Within each source, Hermes also recognizes sub-category directories that route plugins to specialized discovery systems: Sub-directory What it holds Discovery system plugins/ (root) Gener…",
+      "detail": "Within each source, Hermes also recognizes sub-category directories that route plugins to specialized discovery systems: Sub-directory What it holds Discovery system plugins/ (root) General plugins - tools, hooks, slash commands, CLI commands, bundled skills PluginManager (kind: standalone or backend ) plugins/platforms/<name>/ Gateway channel adapters ( ctx.register_platform() ) PluginManager (kind: platform , one level deeper) plugins/image_gen/<name>/ Image-generation backends ( ctx.register_image_gen_provider() ) PluginManager (kind: backend , one level deeper) plugins/delegation/<name>/ Delegation strategies ( ctx.register_delegation_provider() ); default is today's routing PluginManager (kind: backend , one level deeper) plugins/memory/<name>/ Memory providers (subclass MemoryProvider ) Own loader in plugins/memory/__init__.py (kind: exclusive - one active at a time) plugins/context_engine/<name>/ Context-compression engines ( ctx.register_context_engine() ) Own loader in plugins/context_engine/__init__.py (one active at a time) plugins/model-providers/<name>/ LLM provider profiles ( register_provider(ProviderProfile(...)) ) Own loader in providers/__init__.py (lazily scanned…\n\nFrom the official Hermes Agent documentation.",
+      "tags": [
+        "plugins",
+        "docs"
+      ],
+      "source": "docs",
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/plugins#plugin-sub-categories",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "doc-user-guide-features-plugins-plugins-are-opt-in-with-a-few-exceptions-copy-an",
+      "title": "Plugins are opt-in (with a few exceptions)Copy Anchor Link",
+      "summary": "General plugins and user-installed backends are disabled by default - discovery finds them (so they show up in hermes plugins and /plugins ), but nothing with hooks or tools loads until y…",
+      "detail": "General plugins and user-installed backends are disabled by default - discovery finds them (so they show up in hermes plugins and /plugins ), but nothing with hooks or tools loads until you add the plugin's name to plugins.enabled in ~/.hermes/config.yaml . This stops third-party code from running without your explicit consent. plugins.enabled governs plugins only Gateway event hooks under ~/.hermes/hooks/<name>/ are not plugins and are not gated by plugins.enabled or plugins.disabled . That directory is trusted by placement: any subdirectory holding a valid HOOK.yaml + handler.py is imported by the gateway at startup, and placing the files there is the opt-in. See the gateway hook trust model . Copy Text Three ways to flip state: Copy Text If you saved a tool selection ( hermes tools , so platform_toolsets lists toolsets explicitly), disabling a plugin also takes its toolset out of those saved lists, and enabling it puts the toolset back. The CLI and the Desktop/TUI/dashboard switch behave the same. With no saved selection the lists are left alone: a plugin's toolset is on by default. After hermes plugins install owner/repo , you're asked Enable 'name' now? [y/N] - defaults to no.…\n\nFrom the official Hermes Agent documentation.",
+      "tags": [
+        "plugins",
+        "docs"
+      ],
+      "source": "docs",
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/plugins#plugins-are-opt-in-with-a-few-exceptions",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "doc-user-guide-features-plugins-installing-from-a-private-repositorycopy-anchor-",
+      "title": "Installing from a private repositoryCopy Anchor Link",
+      "summary": "hermes plugins install clones non-interactively (it never prompts for a username or password), so a private repo needs a credential Hermes can find on its own.",
+      "detail": "hermes plugins install clones non-interactively (it never prompts for a username or password), so a private repo needs a credential Hermes can find on its own. Every clone, pinned --ref fetch and hermes plugins update pull is attempted anonymously first - public repos never see your credential, so a stale or revoked token cannot break a public install. Only when the remote refuses anonymous access does Hermes look for a credential. For an https:// source it tries, in order: GITHUB_TOKEN or GH_TOKEN from your .env (GitHub hosts only). The gh CLI's login ( gh auth login ), GitHub hosts only. Your git credential helper ( git credential fill ) for that host - works for GitLab, Bitbucket and self-hosted servers if a credential is already stored. The credential is sent as a one-shot HTTP header for that install or update; it is never written into the plugin's .git/config or the install metadata. SSH sources ( git@host:owner/repo.git ) authenticate through your ssh-agent as before. The same resolution applies to hermes plugins update , catalog MCP installs from git, and agent distributions fetched from a git URL. hermes doctor sends a configured GITHUB_TOKEN / GH_TOKEN to api.github.com (…\n\nFrom the official Hermes Agent documentation.",
+      "tags": [
+        "plugins",
+        "docs"
+      ],
+      "source": "docs",
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/plugins#installing-from-a-private-repository",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "doc-user-guide-features-plugins-what-the-allow-list-does-not-gatecopy-anchor-lin",
+      "title": "What the allow-list does NOT gateCopy Anchor Link",
+      "summary": "Several categories of plugin bypass plugins.enabled - they're part of Hermes' built-in surface and would break basic functionality if gated off by default: Plugin kind How it's activated…",
+      "detail": "Several categories of plugin bypass plugins.enabled - they're part of Hermes' built-in surface and would break basic functionality if gated off by default: Plugin kind How it's activated instead Bundled platform plugins (IRC, Teams, etc. under plugins/platforms/ ) Auto-loaded so every shipped gateway channel is available. The actual channel turns on via gateway.platforms.<name>.enabled in config.yaml . Bundled backends (image-gen providers under plugins/image_gen/ , etc.) Auto-loaded so the default backend \"just works\". Selection happens via <category>.provider in config.yaml (e.g. image_gen.provider: openai ). Memory providers ( plugins/memory/ ) All discovered; exactly one is active, chosen by memory.provider in config.yaml . Context engines ( plugins/context_engine/ ) All discovered; one is active, chosen by context.engine in config.yaml . Model providers ( plugins/model-providers/ ) All bundled providers under plugins/model-providers/ discover and register at the first get_provider_profile() call. The user picks one at a time via --provider or config.yaml . Pip-installed backend plugins Opt-in via plugins.enabled (same as general plugins). User-installed platforms (under ~/.her…\n\nFrom the official Hermes Agent documentation.",
+      "tags": [
+        "plugins",
+        "docs"
+      ],
+      "source": "docs",
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/plugins#what-the-allow-list-does-not-gate",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "doc-user-guide-features-plugins-approval-transportscopy-anchor-link",
+      "title": "Approval transportsCopy Anchor Link",
+      "summary": "An approval transport changes where a human sees and answers an existing Hermes tool-approval request.",
+      "detail": "An approval transport changes where a human sees and answers an existing Hermes tool-approval request. It does not decide whether a command needs approval and it is not an authorization-policy API. Copy Text present may be synchronous or async. Hermes runs it on a bounded worker and enforces the canonical approvals.timeout even if the plugin does not. The request is immutable and contains redacted display text, its host presentation class ( cli or gateway ), the host timeout, allowed choices, and an opaque request ID/digest. Return the result of request.respond(choice) ; unbound dictionaries and stale or changed request IDs/digests are rejected. A plugin cannot return a scope that the host did not offer (for example, always on a once-only request). Registration alone does nothing. Enabling the plugin and explicitly selecting its transport are separate consent steps: Copy Text Transport exceptions, timeouts, unavailable registrations, invalid choices, and stale responses deny by default. To deliberately show the prompt on the ordinary CLI/TUI/gateway/ACP surface when the selected transport fails, set transport_fallback: builtin . Without that exact opt-in, Hermes never materializes…\n\nFrom the official Hermes Agent documentation.",
+      "tags": [
+        "plugins",
+        "docs"
+      ],
+      "source": "docs",
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/plugins#approval-transports",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "doc-user-guide-features-plugins-migration-for-existing-userscopy-anchor-link",
+      "title": "Migration for existing usersCopy Anchor Link",
+      "summary": "When you upgrade to a version of Hermes that has opt-in plugins (config schema v21+), any user plugins already installed under ~/.hermes/plugins/ that weren't already in plugins.disabled…",
+      "detail": "When you upgrade to a version of Hermes that has opt-in plugins (config schema v21+), any user plugins already installed under ~/.hermes/plugins/ that weren't already in plugins.disabled are automatically grandfathered into plugins.enabled . Your existing setup keeps working. Bundled standalone plugins are NOT grandfathered - even existing users have to opt in explicitly. (Bundled platform/backend plugins never needed grandfathering because they were never gated.)\n\nFrom the official Hermes Agent documentation.",
+      "tags": [
+        "plugins",
+        "docs"
+      ],
+      "source": "docs",
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/plugins#migration-for-existing-users",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "doc-user-guide-features-plugins-available-hookscopy-anchor-link",
+      "title": "Available hooksCopy Anchor Link",
+      "summary": "Plugins can register the 51 lifecycle events currently accepted by hermes_cli.plugins.VALID_HOOKS .",
+      "detail": "Plugins can register the 51 lifecycle events currently accepted by hermes_cli.plugins.VALID_HOOKS . The Event Hooks catalog is canonical for exact timing, return handling, payload fields, and privacy notes. Descriptive category Shipped hooks Directive/control pre_tool_call , pre_llm_call , pre_verify , pre_gateway_dispatch Transform transform_tool_result , transform_terminal_output , transform_llm_output , pre_transcription Observer on_tool_start , post_tool_call , post_llm_call , pre_api_request , post_api_request , api_request_error , pre_auxiliary_call , post_auxiliary_call , on_stream_start , on_stream_delta , on_stream_end , on_interim_message , on_session_start , on_session_end , on_session_finalize , on_session_reset , post_compaction , post_curator_run , on_session_delete , agent_loop_stopped , on_skill_lifecycle , subagent_start , subagent_stop , pre_approval_request , post_approval_response , on_human_input_request , on_human_input_resolved , on_session_prompt , on_session_prompt_settled , pre_command , kanban_task_claimed , kanban_task_completed , kanban_task_blocked These categories describe current behavior rather than defining future naming rules. Plugin middleware re…\n\nFrom the official Hermes Agent documentation.",
+      "tags": [
+        "plugins",
+        "docs"
+      ],
+      "source": "docs",
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/plugins#available-hooks",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "doc-user-guide-features-plugins-plugin-typescopy-anchor-link",
+      "title": "Plugin typesCopy Anchor Link",
+      "summary": "Hermes has four kinds of plugins: Type What it does Selection Location General plugins Add tools, hooks, slash commands, CLI commands Multi-select (enable/disable) ~/.hermes/plugins/ Memo…",
+      "detail": "Hermes has four kinds of plugins: Type What it does Selection Location General plugins Add tools, hooks, slash commands, CLI commands Multi-select (enable/disable) ~/.hermes/plugins/ Memory providers Replace or augment built-in memory Single-select (one active) plugins/memory/ Context engines Replace the built-in context compressor Single-select (one active) plugins/context_engine/ Model providers Declare an inference backend (OpenRouter, Anthropic, …) Multi-register, picked by --provider / config.yaml plugins/model-providers/ Memory providers and context engines are provider plugins - only one of each type can be active at a time. Model providers are also plugins, but many load simultaneously; the user picks one at a time via --provider or config.yaml . General plugins can be enabled in any combination.\n\nFrom the official Hermes Agent documentation.",
+      "tags": [
+        "plugins",
+        "docs"
+      ],
+      "source": "docs",
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/plugins#plugin-types",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "doc-user-guide-features-plugins-pluggable-interfaces-where-to-go-for-eachcopy-an",
+      "title": "Pluggable interfaces — where to go for eachCopy Anchor Link",
+      "summary": "The table above shows the four plugin categories, but within \"General plugins\" the PluginContext exposes several distinct extension points - and Hermes also accepts extensions outside the…",
+      "detail": "The table above shows the four plugin categories, but within \"General plugins\" the PluginContext exposes several distinct extension points - and Hermes also accepts extensions outside the Python plugin system (config-driven backends, shell-hooked commands, external servers, etc.). Use this table to find the right doc for what you want to build: Want to add… How Authoring guide A tool the LLM can call Python plugin - ctx.register_tool() Build a Hermes Plugin · Adding Tools A lifecycle hook (pre/post LLM, session start/end, tool filter) Python plugin - ctx.register_hook() Hooks reference · Build a Hermes Plugin A slash command for the CLI / gateway Python plugin - ctx.register_command() Build a Hermes Plugin · Extending the CLI A subcommand for hermes <thing> Python plugin - ctx.register_cli_command() Extending the CLI A bundled skill that your plugin ships Python plugin - ctx.register_skill() Creating Skills An inference backend (LLM provider: OpenAI-compat, Codex, Anthropic-Messages, Bedrock) Provider plugin - register_provider(ProviderProfile(...)) in plugins/model-providers/<name>/ Model Provider Plugins · Adding Providers A gateway channel (Discord / Telegram / IRC / Teams / etc…\n\nFrom the official Hermes Agent documentation.",
+      "tags": [
+        "plugins",
+        "docs"
+      ],
+      "source": "docs",
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/plugins#pluggable-interfaces--where-to-go-for-each",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "doc-user-guide-features-plugins-nixos-declarative-pluginscopy-anchor-link",
+      "title": "NixOS declarative pluginsCopy Anchor Link",
+      "summary": "On NixOS, plugins can be installed declaratively via the module options - no hermes plugins install needed.",
+      "detail": "On NixOS, plugins can be installed declaratively via the module options - no hermes plugins install needed. See the Nix Setup guide for full details. Copy Text Declarative plugins are symlinked with a nix-managed- prefix - they coexist with manually installed plugins and are cleaned up automatically when removed from the Nix config.\n\nFrom the official Hermes Agent documentation.",
+      "tags": [
+        "plugins",
+        "docs"
+      ],
+      "source": "docs",
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/plugins#nixos-declarative-plugins",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "doc-user-guide-features-plugins-update-checks-and-provenancecopy-anchor-link",
+      "title": "Update checks and provenanceCopy Anchor Link",
+      "summary": "Hermes records Git install source and revision in .install-metadata.json .",
+      "detail": "Hermes records Git install source and revision in .install-metadata.json . Unpinned tracked installs compare the saved source's remote HEAD, or a matching saved update_url feed. Pinned installs remain pinned. Self-cloned directories need hermes plugins adopt NAME before they become tracked installations. A plugin directory that is a link to a checkout somewhere else is never tracked, because Hermes does not change files outside the plugins directory: pull updates in that checkout, and delete the link to remove the plugin. Manually copied or provenance-drifted directories receive diagnostic guidance. Pip entry-point plugins can report an owning distribution's available version; that check does not turn them into Git-managed installs. hermes plugins check-updates leaves plugin files unchanged. A scheduled gateway check runs when plugins.auto_update_check_hours is due: default 24 hours, 0 disables it. Its receipt is available through hermes pm status and the desktop sync-status view. This is not a hard once-per-day limit if you configure a different interval. hermes plugins update with no name runs the same check and lists the plugins it can move: catalog installs (re-pinned to the re…\n\nFrom the official Hermes Agent documentation.",
+      "tags": [
+        "plugins",
+        "docs"
+      ],
+      "source": "docs",
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/plugins#update-checks-and-provenance",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "doc-user-guide-features-plugins-dependency-preparation-and-preservationcopy-anch",
+      "title": "Dependency preparation and preservationCopy Anchor Link",
+      "summary": "Python dependency installation has a separate consent/admission step.",
+      "detail": "Python dependency installation has a separate consent/admission step. plugins install --enable does not bypass that step. A declined or non-interactive dependency install can leave the plugin installed but disabled. Node sidecar dependencies have a separate prompt and remain plugin-local. PM prepares Python dependencies with core and the enabled plugin set before publishing the new environment and configuration. A resolution failure preserves the previous selection. Restart Hermes when a new selected environment is not yet active in the running process. The enabled set is the union over the default home and every agent under profiles/ , read from each config.yaml ( plugins.enabled , plugins.disabled , memory.provider ). PM refuses to guess at a home it cannot read: a config.yaml that is not valid YAML, is not a mapping, or has a non-list plugins.enabled / plugins.disabled or non-string memory.provider fails dependency preparation for all homes ( could not parse plugin selection: <path> ), rather than silently dropping that agent's plugins from the next environment. Fix or remove the offending file; an empty config.yaml is fine. Ordinary Hermes application updates preserve user plug…\n\nFrom the official Hermes Agent documentation.",
+      "tags": [
+        "plugins",
+        "docs"
+      ],
+      "source": "docs",
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/plugins#dependency-preparation-and-preservation",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "doc-user-guide-features-plugins-one-click-install-links-desktop-copy-anchor-link",
+      "title": "One-click install links (Desktop)Copy Anchor Link",
+      "summary": "Hermes Desktop registers the hermes:// URL scheme, so a website, README, or chat message can link straight to a plugin install: Copy Text The catalog=<name> form is what the Open in Herme…",
+      "detail": "Hermes Desktop registers the hermes:// URL scheme, so a website, README, or chat message can link straight to a plugin install: Copy Text The catalog=<name> form is what the Open in Hermes Desktop button on every Plugin Catalog card uses. Desktop resolves the name against the live catalog (the same feed the Capabilities → Plugins picker shows) and opens the same reviewed catalog entry dialog an in-app pick does: the agent half installs at the catalog's pinned commit, never the branch tip. The link carries no repo URL, and a name that is not in the catalog shows an error toast and nothing else - it is never reinterpreted as a git path, so a link cannot smuggle an unreviewed repo behind a familiar-looking name. For a repo= link, clicking one opens Hermes and shows a confirmation dialog - the repo id, a \"Before you install\" note, and GitHub browse + clone links - then shallow-clones the repo to detect what it ships (an agent plugin - backend Python, a desktop plugin - app UI, or both). You pick the components with checkboxes and confirm. Nothing is installed until you do; deep links never auto-install, and agent-plugin installs go through the same install-time security scanning as her…\n\nFrom the official Hermes Agent documentation.",
+      "tags": [
+        "plugins",
+        "docs"
+      ],
+      "source": "docs",
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/plugins#one-click-install-links-desktop",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "doc-user-guide-features-plugins-plugin-capabilities-and-consentcopy-anchor-link",
+      "title": "Plugin capabilities and consentCopy Anchor Link",
+      "summary": "Plugins can declare the privileged host surfaces they want in their plugin.yaml : Copy Text When a plugin declares capabilities, hermes plugins install (and hermes plugins enable ) shows…",
+      "detail": "Plugins can declare the privileged host surfaces they want in their plugin.yaml : Copy Text When a plugin declares capabilities, hermes plugins install (and hermes plugins enable ) shows the list with one-line risk descriptions and asks once. Consenting records the grant under plugins.entries.<id>.granted_capabilities together with a consent hash and timestamp. Declining leaves the plugin enabled with those capabilities off - a well-behaved plugin probes with ctx.has_capability() and degrades gracefully. Update re-consent: if a plugin update declares capabilities you haven't granted, hermes plugins update surfaces the additions and asks again. New capabilities stay off until you consent - a plugin update can never silently widen its access. Catalog re-pins go one step further: when the new pin adds tools, hooks, Python dependencies, host capabilities, a provider sign-in ( requires_auth ), a new or changed OAuth client ( oauth: ) or a Desktop UI half the installed version did not have, the CLI shows the delta and asks y/N before anything moves, and the Desktop / dashboard Update button opens the same confirmation. Declining (or a non-interactive session) leaves the plugin at the old…\n\nFrom the official Hermes Agent documentation.",
+      "tags": [
+        "plugins",
+        "docs"
+      ],
+      "source": "docs",
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/plugins#plugin-capabilities-and-consent",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "doc-user-guide-features-plugins-platform-actionscopy-anchor-link",
+      "title": "Platform actionsCopy Anchor Link",
+      "summary": "ctx.platform_actions gives a plugin a minimal, capability-gated verb set for acting on connected chat platforms through the live gateway adapter registry - the sanctioned alternative to m…",
+      "detail": "ctx.platform_actions gives a plugin a minimal, capability-gated verb set for acting on connected chat platforms through the live gateway adapter registry - the sanctioned alternative to monkeypatching an adapter. It is off by default : every call re-checks the gateway.platform_actions capability (legacy key plugins.entries.<id>.allow_platform_actions ), and an ungranted call returns a structured error instead of acting. v1 verbs (both async , both return a plain dict, and neither ever raises into hook dispatch): Copy Text Success is {\"ok\": True, \"action\": <verb>} . Failures are {\"ok\": False, \"error\": <code>, \"detail\": <str>} with stable error codes: capability_not_granted , invalid_argument , gateway_unavailable , unknown_platform , adapter_not_registered , adapter_disconnected , unsupported_platform_action , action_failed . Actions validate that the target adapter exists and is connected before acting; a disconnected or missing adapter degrades to a structured error, never an exception. Platforms supported in v1: Telegram and Discord. Telegram's add_reaction sets the bot's reaction (the Bot API replaces a previous bot reaction rather than stacking). Every action - allowed or denie…\n\nFrom the official Hermes Agent documentation.",
+      "tags": [
+        "plugins",
+        "docs"
+      ],
+      "source": "docs",
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/plugins#platform-actions",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "doc-user-guide-features-plugins-discovering-plugins-the-hermes-plugin-catalogcop",
+      "title": "Discovering plugins — the Hermes plugin catalogCopy Anchor Link",
+      "summary": "hermes plugins search <term> searches the Hermes plugin catalog - the curated, SHA-pinned catalog maintained in the hermes-agent repository ( plugin-catalog/ ).",
+      "detail": "hermes plugins search <term> searches the Hermes plugin catalog - the curated, SHA-pinned catalog maintained in the hermes-agent repository ( plugin-catalog/ ). Matching covers entry names, descriptions, and declared tools: Copy Text Once you've found a plugin, install it by bare name - the name resolves to the entry's repository at its pinned commit SHA , and catalog provenance is recorded so hermes plugins update can re-pin when the catalog moves: Copy Text Explicit owner/repo or Git-URL identifiers never touch the catalog and are flagged as custom (unreviewed) sources. An explicit --ref <40-char commit SHA> pins a custom install. See Plugin Catalog for the full trust model, admission CI, and submission workflow. Cataloged ≠ audited A catalog entry means the entry's metadata and declared capabilities were reviewed at admission - it is not a code audit . Installing still goes through the normal consent flow (plugins install disabled by default, enabling is an explicit step, and tool-override rights require a separate grant). Review a plugin's source before enabling it.\n\nFrom the official Hermes Agent documentation.",
+      "tags": [
+        "plugins",
+        "docs"
+      ],
+      "source": "docs",
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/plugins#discovering-plugins--the-hermes-plugin-catalog",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "doc-user-guide-features-plugins-plugin-packscopy-anchor-link",
+      "title": "Plugin packsCopy Anchor Link",
+      "summary": "A plugin pack is a declarative, shareable YAML file ( hermes-pack.yaml ) that pins a set of plugins - like sharing a modpack.",
+      "detail": "A plugin pack is a declarative, shareable YAML file ( hermes-pack.yaml ) that pins a set of plugins - like sharing a modpack. Installing a pack fans out to ordinary pinned installs; nothing new exists at runtime. Copy Text Copy Text Supply-chain posture. Every entry's ref must be an exact 40-character commit SHA - tags and branch names are rejected with an error naming the entry, the same rule as the plugin catalog. Pack installs ride the exact same pinned install path as hermes plugins install --ref <sha> and record the same provenance in plugins/.install-metadata.json , so two installs of the same pack resolve identically. Packs build on the manifest v2 fields ( manifest_version , api_version , requires_plugins ) - each plugin's own manifest still validates through the normal install path. Consent is never bulk-granted. pack install shows a mandatory review screen (every plugin, source, pinned ref, and the capabilities it declares), then asks one confirmation for the pack contents. After that, each plugin's declared capabilities go through the standard per-plugin capability-consent prompt - identical to a single hermes plugins install . There is no --yes , and non-interactive ses…\n\nFrom the official Hermes Agent documentation.",
+      "tags": [
+        "plugins",
+        "docs"
+      ],
+      "source": "docs",
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/plugins#plugin-packs",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "doc-user-guide-features-plugins-install-time-security-scanningcopy-anchor-link",
+      "title": "Install-time security scanningCopy Anchor Link",
+      "summary": "Every hermes plugins install and hermes plugins update runs a static security scan over the plugin tree before it is activated (inspired by Claude Cowork's skill & plugin security scanning).",
+      "detail": "Every hermes plugins install and hermes plugins update runs a static security scan over the plugin tree before it is activated (inspired by Claude Cowork's skill & plugin security scanning). The scanner reuses the same threat-pattern engine as the Skills Hub guard - exfiltration of credential stores, reverse shells, destructive commands, persistence mechanisms, obfuscated execution, and prompt injection in documentation files - with plugin-aware exemptions: a provider plugin reading its own API key from the environment (the documented requires_env pattern) is not flagged. Three verdicts, matching Cowork's pass/warn/fail: Verdict Behavior safe Installs normally, no extra output caution Findings are shown; you confirm Install anyway? [y/N] (or pass --force ) dangerous Blocked. --force does not override hermes plugins update scans the new code with the same rules before it replaces the installed copy, so a plugin that picks up risky code in an update is flagged before it runs. A caution verdict on a Git update asks Update anyway? [y/N] , and hermes plugins update NAME --force accepts it without the question. Hermes Desktop shows the same findings in a dialog with an Update anyway butt…\n\nFrom the official Hermes Agent documentation.",
+      "tags": [
+        "plugins",
+        "docs"
+      ],
+      "source": "docs",
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/plugins#install-time-security-scanning",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "doc-user-guide-features-plugins-interactive-uicopy-anchor-link",
+      "title": "Interactive UICopy Anchor Link",
+      "summary": "Running hermes plugins with no arguments opens a composite interactive screen: Copy Text General Plugins section - checkboxes, toggle with SPACE.",
+      "detail": "Running hermes plugins with no arguments opens a composite interactive screen: Copy Text General Plugins section - checkboxes, toggle with SPACE. A row opens checked when the plugin is active right now: listed in plugins.enabled , or a bundled platform, backend or model provider (on without a list entry), or the selected provider of a category. Only rows you flip are written on exit: unticking adds the plugin to plugins.disabled (explicit off), ticking adds it to plugins.enabled and clears a stale disable. Opening the picker and leaving changes nothing. Provider Plugins section - shows current selection. Press ENTER to drill into a radio picker where you choose one active provider. Bundled plugins appear in the same list with a [bundled] tag. Provider plugin selections are saved to config.yaml : Copy Text\n\nFrom the official Hermes Agent documentation.",
+      "tags": [
+        "plugins",
+        "docs"
+      ],
+      "source": "docs",
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/plugins#interactive-ui",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "doc-user-guide-features-plugins-enabled-vs-disabled-vs-neithercopy-anchor-link",
+      "title": "Enabled vs. disabled vs. neitherCopy Anchor Link",
+      "summary": "Plugins occupy one of three states: State Meaning In plugins.enabled ?",
+      "detail": "Plugins occupy one of three states: State Meaning In plugins.enabled ? In plugins.disabled ? enabled Loaded on next session Yes No disabled Explicitly off - won't load even if also in enabled (irrelevant) Yes not enabled Discovered but never opted in No No The default for a newly-installed or bundled plugin is not enabled . hermes plugins list shows all three distinct states so you can tell what's been explicitly turned off vs. what's just waiting to be enabled. In a running session, /plugins shows which plugins are currently loaded.\n\nFrom the official Hermes Agent documentation.",
+      "tags": [
+        "plugins",
+        "docs"
+      ],
+      "source": "docs",
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/plugins#enabled-vs-disabled-vs-neither",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "doc-user-guide-features-plugins-posting-a-live-messagecopy-anchor-link",
+      "title": "Posting a live messageCopy Anchor Link",
+      "summary": "A plugin can post one message into the conversation it is working for and update that same message later, on any channel, with no per-platform code.",
+      "detail": "A plugin can post one message into the conversation it is working for and update that same message later, on any channel, with no per-platform code. Use it for live progress (a checklist while a long tool runs, a plan card that changes as the plan is revised): Copy Text Signatures: ctx.post_message(text: str) -> PluginMessage and PluginMessage.edit(text: str) -> dict . From async code that already runs on the gateway's event loop (an async hook or slash-command handler) use await ctx.apost_message(text) and await handle.aedit(text) instead; the sync forms refuse there with error: \"on_event_loop\" rather than deadlocking the loop. Which conversation. The current conversation is the session bound to the calling code: a tool handler or hook running in that session's turn, its slash command, or a hook fired for it. The plugin never names a chat, so it cannot post anywhere else. A thread the plugin starts itself does not inherit that binding (start it with contextvars.copy_context().run(...) if it should), and a timer, a cron run or a process with no live gateway has no conversation at all. Never raises. Every call returns a result. handle.ok , handle.message_id and handle.error describe…\n\nFrom the official Hermes Agent documentation.",
+      "tags": [
+        "plugins",
+        "docs"
+      ],
+      "source": "docs",
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/plugins#posting-a-live-message",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "doc-user-guide-features-plugins-posting-a-cardcopy-anchor-link",
+      "title": "Posting a cardCopy Anchor Link",
+      "summary": "Experimental ctx.post_card is experimental, like ctx.fork_session : the card shape and the result codes may change in a later release.",
+      "detail": "Experimental ctx.post_card is experimental, like ctx.fork_session : the card shape and the result codes may change in a later release. Keep the call inside one small function of your plugin that returns plain data. Treat a definite refusal as \"no card\", but never fall back on an uncertain result as described below. Under plugins.isolation: host a third-party plugin's ctx.post_card and ctx.apost_card exist but raise PluginHostUnsupported (a RuntimeError ), as post_message and fork_session do: the card is admitted on the gateway's event loop into a session the Hermes process owns. A plugin can put a card into a conversation from anywhere, including a timer or its own background thread, without starting a model turn. The card is saved in the session's history, so it is still there after a reload. A card is display-only: people see it, and the model is told only that the plugin posted a card with a core-derived opaque reference (one line, [<plugin id> posted a card <opaque id>] ). The reference is stable for that plugin and card id and saved in the row's content beside its display metadata, so clients can match them. The plugin-chosen id stays in display metadata for rendering and dedu…\n\nFrom the official Hermes Agent documentation.",
+      "tags": [
+        "plugins",
+        "docs"
+      ],
+      "source": "docs",
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/plugins#posting-a-card",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "doc-user-guide-features-plugins-injecting-messagescopy-anchor-link",
+      "title": "Injecting MessagesCopy Anchor Link",
+      "summary": "Plugins can inject messages into a CLI conversation, a known gateway session, or a new gateway session in a given chat using ctx.inject_message() : Copy Text Signature: ctx.inject_message…",
+      "detail": "Plugins can inject messages into a CLI conversation, a known gateway session, or a new gateway session in a given chat using ctx.inject_message() : Copy Text Signature: ctx.inject_message(content: str, role: str = \"user\", *, session_key: str | None = None, origin: Mapping[str, Any] | None = None) -> bool Plugins run in the gateway on every local surface (classic CLI, TUI and Desktop), so an injected message never cancels work in progress: If the target session is idle , the message starts a new turn. If it is mid-turn , the message waits in that session's queue and runs as the next turn after the current one finishes; the running tool is not interrupted. For non- \"user\" roles, the content is prefixed with [role] (e.g. [system] ... ). Returns True when a host accepted the message (see the per-host rules below). Without a session key ( session_key and origin both omitted), when the plugin runs in the gateway (or its plugin host) - which is where plugins run for classic CLI, TUI and Desktop sessions - the gateway picks the chat: If the plugin is handling a local session's own call (its slash command, a hook fired for that session, or a tool or hook in its turn), the message goes to th…\n\nFrom the official Hermes Agent documentation.",
+      "tags": [
+        "plugins",
+        "docs"
+      ],
+      "source": "docs",
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/plugins#injecting-messages",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "doc-user-guide-features-plugins-plugin-code-inside-the-gatewaycopy-anchor-link",
+      "title": "Plugin code inside the gatewayCopy Anchor Link",
+      "summary": "Hooks, tools and injected turns of every chat and every local session (CLI, TUI, Desktop) run in the one gateway process, not in the client you launched.",
+      "detail": "Hooks, tools and injected turns of every chat and every local session (CLI, TUI, Desktop) run in the one gateway process, not in the client you launched. Some process-level habits from the classic CLI do not carry over: os.getcwd() is the gateway's own directory, shared by every session; Hermes never changes it. Use ctx.session_cwd() for the working directory of the session the hook or tool runs for: the workspace a CLI/TUI/Desktop session was started in, or the agent's terminal cwd for a chat ( \"\" when there is none). Pass it as cwd= to subprocesses. It reads the session from the running turn, so it works in code that runs for a session: turn hooks, tool handlers and approval hooks. Ingress hooks such as pre_gateway_dispatch run before the message is admitted to any session; there it returns the agent's terminal cwd, or \"\" when none is configured. ctx.session_surface() names the calling session's client: \"cli\" , \"tui\" , \"desktop\" , \"acp\" , or the messaging platform ( \"telegram\" , …); \"\" outside a session. hermes_cli.plugin_session.session_client() returns the client that created the calling local session, as it named itself on session.create ( {\"name\": \"my-client\", \"version\": \"1.2…\n\nFrom the official Hermes Agent documentation.",
+      "tags": [
+        "plugins",
+        "docs"
+      ],
+      "source": "docs",
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/plugins#plugin-code-inside-the-gateway",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "doc-user-guide-features-plugins-a-plugin-with-its-own-chat-clientcopy-anchor-lin",
+      "title": "A plugin with its own chat clientCopy Anchor Link",
+      "summary": "A plugin can add a command ( hermes <name> , through ctx.register_cli_command ) that starts its own chat frontend.",
+      "detail": "A plugin can add a command ( hermes <name> , through ctx.register_cli_command ) that starts its own chat frontend. The frontend attaches to the agent's shared gateway with hermes gateway attach --json (see Programmatic integration ). The command exists only when the plugin runs inside the Hermes process ( plugins.isolation: in_process , the default). With plugins.isolation: host , Hermes skips ctx.register_cli_command , and hermes <name> is not a command. Three imports do what the Hermes terminal client's launcher does around its own client: hermes_cli.gateway_chat.shell_client_env() returns the allowlisted variables of the shell that ran your command, as a dict. Call it in the launcher, before you change the environment, and send the dict as client_env on session.create . The session's commands then run with the user's PATH , virtual environment and toolchain variables. Names that look like credentials are left out, and the gateway filters the dict again by its own rules. hermes_cli.chat_launch.hermes_command(args) returns the argv that runs this Hermes install with args . It needs no PYTHONPATH ; the child serves the agent named by the inherited HERMES_HOME . Give it to your fron…\n\nFrom the official Hermes Agent documentation.",
+      "tags": [
+        "plugins",
+        "docs"
+      ],
+      "source": "docs",
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/plugins#a-plugin-with-its-own-chat-client",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "doc-user-guide-features-plugins-w-run-the-session-in-a-fresh-worktreecopy-anchor",
+      "title": "-w: run the session in a fresh worktreeCopy Anchor Link",
+      "summary": "The same launcher can offer -w the way hermes --tui -w does.",
+      "detail": "The same launcher can offer -w the way hermes --tui -w does. It calls three functions from hermes_cli.session_worktree : create() before the client starts. It makes a new git worktree of the repository the user is in, under <repo>/.worktrees/ , on its own hermes/ branch. It returns {\"path\", \"branch\", \"repo_root\", \"base\"} , or None when no tree could be made (it has already printed why). Send path as the cwd of session.create . restore(session_id) before the client attaches to a resumed session. Pass the full session id. When that session ran in a -w tree that an earlier quit removed, it makes the tree again at the same path and returns the path. Otherwise it returns None . Without it, the gateway refuses every turn of that session with workspace_unavailable . finish(info, session_id, ask=...) after the client exits, in a finally block, so a client that fails to start does not leave the tree behind. Pass ask=True after a clean exit: a tree with uncommitted or unpushed work then gets a keep / archive / discard question on the terminal. Call it only after your client has given the terminal back. A clean tree that nothing still uses is removed with its branch. A kept tree is handed to…\n\nFrom the official Hermes Agent documentation.",
+      "tags": [
+        "plugins",
+        "docs"
+      ],
+      "source": "docs",
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/plugins#-w-run-the-session-in-a-fresh-worktree",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "doc-user-guide-features-plugins-calling-mcp-servers-from-pluginscopy-anchor-link",
+      "title": "Calling MCP servers from pluginsCopy Anchor Link",
+      "summary": "ctx.call_mcp() lets a plugin call a tool on one of the user's configured MCP servers - synchronously, from any hook or tool handler - routing through Hermes' existing native MCP client (s…",
+      "detail": "ctx.call_mcp() lets a plugin call a tool on one of the user's configured MCP servers - synchronously, from any hook or tool handler - routing through Hermes' existing native MCP client (same connections, trust-tier gates, circuit breaker, and reconnect logic as model-invoked MCP tools; never a parallel client). Copy Text Signature: ctx.call_mcp(server: str, tool: str, arguments: dict | None = None, timeout: float = 30) -> dict Returns a stable envelope: {\"ok\": True, \"result\": ...} (plus structuredContent when the server provides it) or {\"ok\": False, \"error\": \"...\"} . Results over ~64 KB are truncated and flagged with \"truncated\": True .\n\nFrom the official Hermes Agent documentation.",
+      "tags": [
+        "plugins",
+        "docs"
+      ],
+      "source": "docs",
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/plugins#calling-mcp-servers-from-plugins",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "doc-user-guide-features-plugins-security-default-off-per-server-allowlistcopy-an",
+      "title": "Security: default-off, per-server allowlistCopy Anchor Link",
+      "summary": "A plugin has no MCP access by default .",
+      "detail": "A plugin has no MCP access by default . The operator must grant each server explicitly in config.yaml : Copy Text Calling a server not in the list raises PermissionError naming the exact config key to set. The grant is per-server and per-plugin - never ambient authority over every configured server, and \"*\" wildcards are not honored. Every call has an enforced timeout (default 30 s) so a hung MCP server cannot stall the hook or tool pipeline that invoked it. MCP servers return untrusted content. Treat result as data, not instructions - don't feed it into privileged decisions (approvals, command execution) without validation. warning Granting mcp_allowlist gives the plugin the same access to that MCP server as the model has - including any write-capable tools the server exposes (subject to the server's trust tier gates). Grant only servers the plugin genuinely needs. See the full guide for handler contracts, schema format, hook behavior, error handling, and common mistakes. Edit this page on GitHub Language Packs Previous Page Built-in Plugins Next Page\n\nFrom the official Hermes Agent documentation.",
+      "tags": [
+        "plugins",
+        "docs"
+      ],
+      "source": "docs",
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/plugins#security-default-off-per-server-allowlist",
+      "date": "2026-12-09"
     }
   ]
 }

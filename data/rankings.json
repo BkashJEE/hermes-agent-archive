@@ -1,7 +1,7 @@
 {
   "version": 1,
   "model": "jev-latest",
-  "classifiedAt": "2026-12-09T21:18:15.884Z",
+  "classifiedAt": "2026-12-09T22:43:47.032Z",
   "policy": "usefulness band, then public popularity, then usefulness score; alphabetical ties; never date",
   "results": {
     "story-solo-building-a-job-site-app-where-the-agent-files-its-own-t": {
@@ -9429,6 +9429,1020 @@
       "usefulness": 0.12,
       "popularity": "unknown",
       "confidence": 0.91
+    },
+    "doc-getting-started-learning-path-how-to-use-this-pagecopy-anchor-link": {
+      "input": "1f3f67f5530b830e7f63f9205330a99a7edd1ddda64233efa7d1daf48e6f3114",
+      "usefulness": 0.06,
+      "popularity": "unknown",
+      "confidence": 0.96
+    },
+    "doc-getting-started-learning-path-by-experience-levelcopy-anchor-link": {
+      "input": "083473ab51753117bedb1d6fcd486a420ddb1fae220825540b4256100be6ff58",
+      "usefulness": 1.14,
+      "popularity": "unknown",
+      "confidence": 0.63
+    },
+    "doc-getting-started-learning-path-i-want-a-cli-coding-assistant-copy-anchor-link": {
+      "input": "8ff1e08dff1029e63e4a4caddc710202f4982f2464863bf26f7aa78c4a5b093e",
+      "usefulness": 0.75,
+      "popularity": "unknown",
+      "confidence": 0.64
+    },
+    "doc-getting-started-learning-path-i-want-a-telegram-discord-bot-copy-anchor-link": {
+      "input": "718c0c04b7752d68f39cc595e099f0f4b3a1633b0b0e06d7a0db50cd45e22a40",
+      "usefulness": 0.45,
+      "popularity": "unknown",
+      "confidence": 0.62
+    },
+    "doc-getting-started-learning-path-i-want-to-automate-tasks-copy-anchor-link": {
+      "input": "c275de260cbdc867e07fc34698f6c1af3df26e0790fe2bc54c2d0748ed24e6ee",
+      "usefulness": 0.54,
+      "popularity": "unknown",
+      "confidence": 0.57
+    },
+    "doc-getting-started-learning-path-i-want-a-team-of-specialist-agents-copy-anchor": {
+      "input": "dd70022bc92fb7ffc792a92890210cf8de07cedde54b8a0972cdc81cb8a16833",
+      "usefulness": 0.67,
+      "popularity": "unknown",
+      "confidence": 0.68
+    },
+    "doc-getting-started-learning-path-i-want-to-build-custom-tools-skills-copy-ancho": {
+      "input": "984c0e9e6ae2a20ac1fcbcb9957af61b1e00198974f5a213f1a76cc1d51145b7",
+      "usefulness": 0.64,
+      "popularity": "unknown",
+      "confidence": 0.58
+    },
+    "doc-getting-started-learning-path-i-want-to-train-models-copy-anchor-link": {
+      "input": "f1684e04adfcfbf04e85be6a4a8a323a2f0110099e0c6529d6f528ebc2806c73",
+      "usefulness": 0.57,
+      "popularity": "unknown",
+      "confidence": 0.59
+    },
+    "doc-getting-started-learning-path-key-features-at-a-glancecopy-anchor-link": {
+      "input": "e94c7d68756fd1c8253309d8f07b50d964a207e2feaef0aca8a211bb97f283ac",
+      "usefulness": 0.09,
+      "popularity": "unknown",
+      "confidence": 0.92
+    },
+    "doc-getting-started-learning-path-what-to-read-nextcopy-anchor-link": {
+      "input": "a40de56f00bc1ee4e683fac360fc22810aa649a6b8238d8c59e60be3c4c97da6",
+      "usefulness": 0.43,
+      "popularity": "unknown",
+      "confidence": 0.67
+    },
+    "doc-user-guide-features-overview-corecopy-anchor-link": {
+      "input": "20057fbb5d5675928855252ba3323d69b7b2579b4da3afb1d564fd0d0cca4bac",
+      "usefulness": 0.39,
+      "popularity": "unknown",
+      "confidence": 0.67
+    },
+    "doc-user-guide-features-overview-automationcopy-anchor-link": {
+      "input": "90b5acd8cea1094d86f368f4613dbdac04e8c7c65cdb39dd0e35af2fa55f74ac",
+      "usefulness": 0.88,
+      "popularity": "unknown",
+      "confidence": 0.54
+    },
+    "doc-user-guide-features-overview-media-webcopy-anchor-link": {
+      "input": "589663d6da7d14dc9b99b7914ead9c9d1f4e30b35f79c81d6fd4595909bb427b",
+      "usefulness": 0.27,
+      "popularity": "unknown",
+      "confidence": 0.79
+    },
+    "doc-user-guide-features-overview-integrationscopy-anchor-link": {
+      "input": "ef70ecbe2e511629e63819aef97c0b4546a60a2de0b031e4873cd3782b15515b",
+      "usefulness": 0.64,
+      "popularity": "unknown",
+      "confidence": 0.48
+    },
+    "doc-user-guide-features-overview-customizationcopy-anchor-link": {
+      "input": "1eb5ec6d0001584ccb5052af4d8303dd28f3be289d22796b0c71b524313671c9",
+      "usefulness": 0.92,
+      "popularity": "unknown",
+      "confidence": 0.68
+    },
+    "doc-guides-use-voice-mode-with-hermes-what-voice-mode-is-good-forcopy-anchor-lin": {
+      "input": "18d8043c894a0fbb98f45a28f7ff488c83ac5f3522109ce827d793a56218a5be",
+      "usefulness": 0.82,
+      "popularity": "unknown",
+      "confidence": 0.66
+    },
+    "doc-guides-use-voice-mode-with-hermes-choose-your-voice-mode-setupcopy-anchor-li": {
+      "input": "cca66f5316e9ee81871aa79ef875da63cc7f0c6c1d9a545e0082bb5c9f0c21ea",
+      "usefulness": 1.63,
+      "popularity": "unknown",
+      "confidence": 0.42
+    },
+    "doc-guides-use-voice-mode-with-hermes-local-neutts-optional-copy-anchor-link": {
+      "input": "c87ad0f8127a49f4a2725b22787ba5c60a5ea5f38d1a97230e2271978c23fdde",
+      "usefulness": 1.26,
+      "popularity": "unknown",
+      "confidence": 0.62
+    },
+    "doc-guides-use-voice-mode-with-hermes-ubuntu-debiancopy-anchor-link": {
+      "input": "882b391cc9b110448305b7b5981eab93466372d5529fa91b748d375793093cfd",
+      "usefulness": 0.85,
+      "popularity": "unknown",
+      "confidence": 0.64
+    },
+    "doc-guides-use-voice-mode-with-hermes-if-you-use-hermes-setupcopy-anchor-link": {
+      "input": "f60df42b863ce6f5f970ce405a5c4e84a1be3b8de6db4592d43e43d8b436d227",
+      "usefulness": 1.45,
+      "popularity": "unknown",
+      "confidence": 0.51
+    },
+    "doc-guides-use-voice-mode-with-hermes-recording-flowcopy-anchor-link": {
+      "input": "6b4cbc264990264f425361fe11197f2db1504f2c0b81b29e661721fa7c48dabf",
+      "usefulness": 2.36,
+      "popularity": "unknown",
+      "confidence": 0.44
+    },
+    "doc-guides-use-voice-mode-with-hermes-required-discord-permissionscopy-anchor-li": {
+      "input": "1782759857bb5b030b724bbe6425d3347ecd45c66212da875a8cd2a609b65ce5",
+      "usefulness": 1.68,
+      "popularity": "unknown",
+      "confidence": 0.36
+    },
+    "doc-guides-use-voice-mode-with-hermes-suggested-first-week-setupcopy-anchor-link": {
+      "input": "6890c52d2de6cbe232002b36e02130805ace887caba347807439eff53f8b9a73",
+      "usefulness": 2.56,
+      "popularity": "unknown",
+      "confidence": 0.61
+    },
+    "doc-guides-run-nemotron-3-ultra-free-switching-to-it-latercopy-anchor-link": {
+      "input": "f840cff29d928e819f327dc672cf02d640b5e6bd570036dcca4736b609ad3db6",
+      "usefulness": 2,
+      "popularity": "unknown",
+      "confidence": 0.43
+    },
+    "doc-guides-run-nemotron-3-ultra-free-troubleshootingcopy-anchor-link": {
+      "input": "91fccffd45e88299beb12f56486d893a03ba83f14c002a5f77643aaf3425fc3e",
+      "usefulness": 2.22,
+      "popularity": "unknown",
+      "confidence": 0.48
+    },
+    "doc-guides-run-nemotron-3-ultra-free-see-alsocopy-anchor-link": {
+      "input": "1646221b199a111812b0a8eb5c019f123b96ddb12c6db7f31ee8308fa47ee6d2",
+      "usefulness": 0.1,
+      "popularity": "unknown",
+      "confidence": 0.92
+    },
+    "doc-developer-guide-architecture-recommended-reading-ordercopy-anchor-link": {
+      "input": "c01b4b98694f3c0829226fc58e569666d03d5b06f52b50fe9e6f8e0f45165fbc",
+      "usefulness": 0.51,
+      "popularity": "unknown",
+      "confidence": 0.57
+    },
+    "doc-developer-guide-architecture-agent-loopcopy-anchor-link": {
+      "input": "0b8f3922282c0694f59ac8f87d37b559f18f498c47f73152baec328b1be29d87",
+      "usefulness": 0.78,
+      "popularity": "unknown",
+      "confidence": 0.68
+    },
+    "doc-developer-guide-architecture-prompt-systemcopy-anchor-link": {
+      "input": "a8aaac2176de20239813b588b9469ab6f51f8ee493e5a9d0bcd6d47a2e7167c6",
+      "usefulness": 1.89,
+      "popularity": "unknown",
+      "confidence": 0.53
+    },
+    "doc-developer-guide-architecture-provider-resolutioncopy-anchor-link": {
+      "input": "3d2894f8d8aed0d371c7567ecf9af151c73eb40862d9bcdabb4b7def8037ce88",
+      "usefulness": 0.95,
+      "popularity": "unknown",
+      "confidence": 0.74
+    },
+    "doc-developer-guide-architecture-tool-systemcopy-anchor-link": {
+      "input": "3648ff5a8b251e34331fc582f7e4595c17125c06bbb664562658b4ca249f31c4",
+      "usefulness": 0.97,
+      "popularity": "unknown",
+      "confidence": 0.67
+    },
+    "doc-developer-guide-architecture-session-persistencecopy-anchor-link": {
+      "input": "b95a70597c5557faa646479c85b259369a83ee9e3b170383c133229430fb4212",
+      "usefulness": 1.1,
+      "popularity": "unknown",
+      "confidence": 0.73
+    },
+    "doc-developer-guide-architecture-messaging-gatewaycopy-anchor-link": {
+      "input": "70dd30bf190e80290cad624c8f568c97f965e0288df73c08d9a4c9f721f9cf4a",
+      "usefulness": 0.39,
+      "popularity": "unknown",
+      "confidence": 0.68
+    },
+    "doc-developer-guide-architecture-plugin-systemcopy-anchor-link": {
+      "input": "010264d74e5a0d7bdd06451d435a52e8f57dd198e97e75a0edfeaba1a88c0e09",
+      "usefulness": 1.2,
+      "popularity": "unknown",
+      "confidence": 0.68
+    },
+    "doc-developer-guide-architecture-design-principlescopy-anchor-link": {
+      "input": "adb99d5de35c280289d14a1c0967e62cabeca5ffbccbff2d54e93b2effbc54c3",
+      "usefulness": 1.53,
+      "popularity": "unknown",
+      "confidence": 0.43
+    },
+    "doc-developer-guide-architecture-file-dependency-chaincopy-anchor-link": {
+      "input": "332ee4c6dcb9478c49ecf1e395fc2682da5e4e7abbb0d64ee3c96a2483dbd35c",
+      "usefulness": 1.5,
+      "popularity": "unknown",
+      "confidence": 0.5
+    },
+    "doc-user-guide-features-skills-desktop-install-linkscopy-anchor-link": {
+      "input": "5ef77b82c7929049ceaed81ae80ea87d7c851cfd9a4f4a72534a67da41451f25",
+      "usefulness": 3.07,
+      "popularity": "unknown",
+      "confidence": 0.62
+    },
+    "doc-user-guide-features-skills-starting-with-a-blank-slatecopy-anchor-link": {
+      "input": "38ce0e1a10ef6f5536d7ef7e2f99a379d7bc02a8243ebb1f67eebfb6618fabf9",
+      "usefulness": 3.04,
+      "popularity": "unknown",
+      "confidence": 0.63
+    },
+    "doc-user-guide-features-skills-stacking-multiple-skills-in-one-commandcopy-ancho": {
+      "input": "ff28067277af1ca089623df1adaaf5390f3c6d9117351c13360b102d0eee176f",
+      "usefulness": 2.56,
+      "popularity": "unknown",
+      "confidence": 0.46
+    },
+    "doc-user-guide-features-skills-learning-a-skill-from-sources-learn-copy-anchor-l": {
+      "input": "4789f6728262e398a6c6190ff6c847448a20edfac646da52404fb6652fdce2dc",
+      "usefulness": 2.02,
+      "popularity": "unknown",
+      "confidence": 0.52
+    },
+    "doc-user-guide-features-skills-large-sources-become-knowledge-base-skillscopy-an": {
+      "input": "3e235e9c3c0d18c67cf7230864b7f634c4f2bf744ccfba542bf70952fedea6d3",
+      "usefulness": 2.94,
+      "popularity": "unknown",
+      "confidence": 0.65
+    },
+    "doc-user-guide-features-skills-skills-added-during-a-conversationcopy-anchor-lin": {
+      "input": "5dcac2e0b6d8e99f864e436b3f35af196aaa2f381313c6ec8d1de68d3243768b",
+      "usefulness": 2.12,
+      "popularity": "unknown",
+      "confidence": 0.4
+    },
+    "doc-user-guide-features-skills-platform-specific-skillscopy-anchor-link": {
+      "input": "98623b3ea061c24b792282d152f4027610509110bfcc95f99e9ac692e7f0a8b6",
+      "usefulness": 1.73,
+      "popularity": "unknown",
+      "confidence": 0.43
+    },
+    "doc-user-guide-features-skills-skill-output-and-media-deliverycopy-anchor-link": {
+      "input": "b941705d66af68521a4396ddea3737a917b679746856ea1b47fa34911110a8d1",
+      "usefulness": 2.2,
+      "popularity": "unknown",
+      "confidence": 0.48
+    },
+    "doc-user-guide-features-skills-forcing-document-style-delivery-as-document-copy-": {
+      "input": "7c768afcadd988da7b573a4ab786c740674367dfacd6e0e75728e81ad05559f5",
+      "usefulness": 3.42,
+      "popularity": "unknown",
+      "confidence": 0.57
+    },
+    "doc-user-guide-features-skills-conditional-activation-fallback-skills-copy-ancho": {
+      "input": "310de88b0fff2054c179958476cce0cb6159632c9a92b90f82b8a6bf181621e5",
+      "usefulness": 3.08,
+      "popularity": "unknown",
+      "confidence": 0.64
+    },
+    "doc-user-guide-features-skills-secure-setup-on-loadcopy-anchor-link": {
+      "input": "c17593812d69bf591c9dec141441f4a912cc2f3082f1e794840833fefc5762e3",
+      "usefulness": 2.8,
+      "popularity": "unknown",
+      "confidence": 0.61
+    },
+    "doc-user-guide-features-skills-skill-config-settingscopy-anchor-link": {
+      "input": "e7adcef6ae8b0bd19211d5424bff1b72926aa4cf53416942bbda9a2c4bedb6cb",
+      "usefulness": 1.58,
+      "popularity": "unknown",
+      "confidence": 0.45
+    },
+    "doc-user-guide-features-skills-skill-directory-structurecopy-anchor-link": {
+      "input": "7a558f933ffa1eaabf19f41a214cce4df56465d05df3eb4aea3506b5e4693135",
+      "usefulness": 2,
+      "popularity": "unknown",
+      "confidence": 0.48
+    },
+    "doc-user-guide-features-skills-advisory-skillevaluator-scancopy-anchor-link": {
+      "input": "75a904025f2f8570434aa3b435ee78d8fd2e3928f4428c4a8fef51c3e67601f2",
+      "usefulness": 2.3,
+      "popularity": "unknown",
+      "confidence": 0.46
+    },
+    "doc-user-guide-features-skills-external-skill-directoriescopy-anchor-link": {
+      "input": "774fc189f3e8494c669ae0322329c30b71bff4f109257ded044052f624724f7c",
+      "usefulness": 2.57,
+      "popularity": "unknown",
+      "confidence": 0.57
+    },
+    "doc-user-guide-features-skills-how-it-workscopy-anchor-link": {
+      "input": "05bf132c29201c455a0996adf62f9e12c67ebd8600ec0033aac4c4a8a36d5873",
+      "usefulness": 2.39,
+      "popularity": "unknown",
+      "confidence": 0.42
+    },
+    "doc-user-guide-features-skills-redirecting-skill-creation-skills-create-dir-copy": {
+      "input": "4ccca98891a458e43592d1b3118178b1b9f37673f0fd4d71ad11a6ae4bdfb51f",
+      "usefulness": 3.26,
+      "popularity": "unknown",
+      "confidence": 0.61
+    },
+    "doc-user-guide-features-skills-project-local-skillscopy-anchor-link": {
+      "input": "430a893041b1741015ddb78929bf749449d5e7e54411a92ccdcdd358da63ae24",
+      "usefulness": 1.69,
+      "popularity": "unknown",
+      "confidence": 0.41
+    },
+    "doc-user-guide-features-skills-trusting-a-projectcopy-anchor-link": {
+      "input": "805c5babdbf794dd37c1d7209c0e5739ff09615e23c966f7460e57a4f3a2e4e1",
+      "usefulness": 2.62,
+      "popularity": "unknown",
+      "confidence": 0.57
+    },
+    "doc-user-guide-features-skills-precedencecopy-anchor-link": {
+      "input": "382452f2b729e712b1c4e37342c916f85e7cd0b75dda70c58a34a3b16d194ce3",
+      "usefulness": 2.31,
+      "popularity": "unknown",
+      "confidence": 0.45
+    },
+    "doc-user-guide-features-skills-duplicate-skill-namescopy-anchor-link": {
+      "input": "bf1b1902e89f2d9b6076a151b8d86fe8b421a444c622f6be52fdada1141fcb8b",
+      "usefulness": 1.95,
+      "popularity": "unknown",
+      "confidence": 0.27
+    },
+    "doc-user-guide-features-skills-scan-time-quarantinecopy-anchor-link": {
+      "input": "11f6a551d4db63028766b939b1657a6ab1e7060bc41fc7ce85376a73ed5d6053",
+      "usefulness": 2.64,
+      "popularity": "unknown",
+      "confidence": 0.49
+    },
+    "doc-user-guide-features-skills-non-interactive-surfaces-cron-api-acp-copy-anchor": {
+      "input": "035adb9ee752516c31d6ace3f268965662e4d30492ec9979fcd35c677121ae79",
+      "usefulness": 2.13,
+      "popularity": "unknown",
+      "confidence": 0.47
+    },
+    "doc-user-guide-features-skills-skill-bundlescopy-anchor-link": {
+      "input": "9716906fc93f7478a4c28899974ff69124ee5ba6429761edc23112a5b20842f3",
+      "usefulness": 1.54,
+      "popularity": "unknown",
+      "confidence": 0.54
+    },
+    "doc-user-guide-features-skills-yaml-schemacopy-anchor-link": {
+      "input": "5e0e804a51a7ba6f5eba226d3f49930caf4e70e69187216642a8951a7e536810",
+      "usefulness": 2.49,
+      "popularity": "unknown",
+      "confidence": 0.48
+    },
+    "doc-user-guide-features-skills-behaviorcopy-anchor-link": {
+      "input": "98bdb1cce9060af9d5ecd12f5b421950ba5ca8630f1dce8a9d078f7febcd9f69",
+      "usefulness": 1.97,
+      "popularity": "unknown",
+      "confidence": 0.42
+    },
+    "doc-user-guide-features-skills-when-bundles-beat-installing-each-skill-manuallyc": {
+      "input": "efc1d63571fbf58682aab5c118c081312fedb81ebe63a6efa6c9757da31d1ce5",
+      "usefulness": 2.96,
+      "popularity": "unknown",
+      "confidence": 0.66
+    },
+    "doc-user-guide-features-skills-agent-managed-skills-skill-manage-tool-copy-ancho": {
+      "input": "ca379d8f6c5752d0a8cbbf7a5c8ed08d27b17d0ed30395976a53ec012db783f5",
+      "usefulness": 1.08,
+      "popularity": "unknown",
+      "confidence": 0.77
+    },
+    "doc-user-guide-features-skills-when-the-agent-creates-skillscopy-anchor-link": {
+      "input": "f9e06209ac9faaeda42d8f688c91317b47addd5414d61e1f1c2c74536a2603b8",
+      "usefulness": 0.82,
+      "popularity": "unknown",
+      "confidence": 0.68
+    },
+    "doc-user-guide-features-skills-what-a-skill-entry-looks-likecopy-anchor-link": {
+      "input": "f28e2610eb7d668b075702e6e2c94dc2daa502e76b653c57aaf4d1c4bf56e386",
+      "usefulness": 2.47,
+      "popularity": "unknown",
+      "confidence": 0.39
+    },
+    "doc-user-guide-features-skills-actionscopy-anchor-link": {
+      "input": "7043cf83537d1cc6c9a7f48257cfa2de7edd8d81e3a3784ee44554bb71272108",
+      "usefulness": 2.55,
+      "popularity": "unknown",
+      "confidence": 0.37
+    },
+    "doc-user-guide-features-skills-gating-agent-skill-writes-skills-write-approval-c": {
+      "input": "c956faaddfdc781a2e99ab510c409d6c37a6d5a9294d4330e96a117f633b1c91",
+      "usefulness": 3.07,
+      "popularity": "unknown",
+      "confidence": 0.74
+    },
+    "doc-user-guide-features-skills-skills-hubcopy-anchor-link": {
+      "input": "7c28638da72162d22ded9e584c454f5b35078e88da136bde08dfdc43834fed54",
+      "usefulness": 2.14,
+      "popularity": "unknown",
+      "confidence": 0.38
+    },
+    "doc-user-guide-features-skills-supported-hub-sourcescopy-anchor-link": {
+      "input": "747dd3d780939d0f22e69a204413baa71dfad52a72f6c580e36b2e253823e548",
+      "usefulness": 1.83,
+      "popularity": "unknown",
+      "confidence": 0.41
+    },
+    "doc-user-guide-features-skills-security-scanning-and-forcecopy-anchor-link": {
+      "input": "6082a9d82c5f452d3fa6f5bf969d102e09c80236d377023be5016058bf6f5f26",
+      "usefulness": 2.06,
+      "popularity": "unknown",
+      "confidence": 0.48
+    },
+    "doc-user-guide-features-skills-trust-levelscopy-anchor-link": {
+      "input": "14a97120741b02c2fb465908a85c26ebdeab6e2e9968a6749e2564dd4db35d6d",
+      "usefulness": 1.13,
+      "popularity": "unknown",
+      "confidence": 0.56
+    },
+    "doc-user-guide-features-skills-update-lifecyclecopy-anchor-link": {
+      "input": "bdd27adc3c93f25005a415791c2d77bcba4d7939a985cbb156d424758cdc312d",
+      "usefulness": 2.82,
+      "popularity": "unknown",
+      "confidence": 0.61
+    },
+    "doc-user-guide-features-skills-publishing-a-custom-skill-tapcopy-anchor-link": {
+      "input": "9f93acb18e92f1573ed55460b0eaaefb4eb4d2c4bc780e6c31074bb334b8f90a",
+      "usefulness": 1.68,
+      "popularity": "unknown",
+      "confidence": 0.42
+    },
+    "doc-user-guide-features-skills-repo-layoutcopy-anchor-link": {
+      "input": "63a9903b28118df0ab8e06b27394a2247760ea0774d94b01e47bff593510f58f",
+      "usefulness": 2.69,
+      "popularity": "unknown",
+      "confidence": 0.51
+    },
+    "doc-user-guide-features-skills-non-default-pathscopy-anchor-link": {
+      "input": "9cdf626379092215ff2ef1545f778e19e8ec80158a0da810b6b1014c0bf0ac94",
+      "usefulness": 2.53,
+      "popularity": "unknown",
+      "confidence": 0.56
+    },
+    "doc-user-guide-features-skills-trust-levels-for-tapscopy-anchor-link": {
+      "input": "8b9c7c8dc81bb30343a29b4df682e2e2d4e06757398591a7e93e815a16aca082",
+      "usefulness": 1.96,
+      "popularity": "unknown",
+      "confidence": 0.51
+    },
+    "doc-user-guide-features-skills-bundled-skill-updates-hermes-skills-reset-copy-an": {
+      "input": "a9a395a0fd95a20373b0d2d8e6ae7a5770b01881a4d0254e642df3c57eb769ed",
+      "usefulness": 2.99,
+      "popularity": "unknown",
+      "confidence": 0.62
+    },
+    "doc-user-guide-features-skills-slash-commands-inside-chat-copy-anchor-link": {
+      "input": "bd8fb67be4c01f6cbfeee63d8a9780185972f34e93dc90398cc333407a631d06",
+      "usefulness": 0.56,
+      "popularity": "unknown",
+      "confidence": 0.53
+    },
+    "doc-user-guide-features-plugins-minimal-working-examplecopy-anchor-link": {
+      "input": "f3fcb010ecbe71ca0ea1bd54825899583b982664c136d1cdd46e21a307703787",
+      "usefulness": 2.87,
+      "popularity": "unknown",
+      "confidence": 0.52
+    },
+    "doc-user-guide-features-plugins-project-local-plugins-hermes-plugins-copy-anchor": {
+      "input": "5310d378edf26ce69138b8fefd64d5877d73f29fd75cda5902c5cd0b387134c3",
+      "usefulness": 1.79,
+      "popularity": "unknown",
+      "confidence": 0.38
+    },
+    "doc-user-guide-features-plugins-what-plugins-can-docopy-anchor-link": {
+      "input": "532d2948dc29a835469bf231850de2967ac909bc8b74b094bacdb605a16e78cd",
+      "usefulness": 1.33,
+      "popularity": "unknown",
+      "confidence": 0.4
+    },
+    "doc-user-guide-features-plugins-plugin-discoverycopy-anchor-link": {
+      "input": "2270e6057c98e311ddfa01414628ac82387f93ec7d3b5f871eee79208e5d20db",
+      "usefulness": 1.76,
+      "popularity": "unknown",
+      "confidence": 0.43
+    },
+    "doc-user-guide-features-plugins-plugin-sub-categoriescopy-anchor-link": {
+      "input": "84ee52f01954c11c0cba5a8847257b9a59f02dcf5ac46b57870b6b321235658f",
+      "usefulness": 1.99,
+      "popularity": "unknown",
+      "confidence": 0.44
+    },
+    "doc-user-guide-features-plugins-plugins-are-opt-in-with-a-few-exceptions-copy-an": {
+      "input": "ec1fcd170ca983d754fd84056eb2d0741c9510b2d9cc95355aea1c618e1b7706",
+      "usefulness": 2.54,
+      "popularity": "unknown",
+      "confidence": 0.42
+    },
+    "doc-user-guide-features-plugins-installing-from-a-private-repositorycopy-anchor-": {
+      "input": "54413d73e35e7315dd0f126f347e9cae3c4337050232abd5589068c09d8260ac",
+      "usefulness": 3.26,
+      "popularity": "unknown",
+      "confidence": 0.62
+    },
+    "doc-user-guide-features-plugins-what-the-allow-list-does-not-gatecopy-anchor-lin": {
+      "input": "f223fca570d7804d10e5dbef6877db9e1a1c1268edde589da33ce7cf4cf6c725",
+      "usefulness": 1.7,
+      "popularity": "unknown",
+      "confidence": 0.38
+    },
+    "doc-user-guide-features-plugins-approval-transportscopy-anchor-link": {
+      "input": "64debe97fb85c7250652afae995f152408871a1b099519cdd3cb49036b852be3",
+      "usefulness": 2.56,
+      "popularity": "unknown",
+      "confidence": 0.38
+    },
+    "doc-user-guide-features-plugins-migration-for-existing-userscopy-anchor-link": {
+      "input": "fb91c09fde1223df5a17565a0156531c4bfb18d1dbf2cc367d93e4a4ca3f5dcf",
+      "usefulness": 1.66,
+      "popularity": "unknown",
+      "confidence": 0.47
+    },
+    "doc-user-guide-features-plugins-available-hookscopy-anchor-link": {
+      "input": "582f54a6522ad1bd29e37e71eff4aa01783416c2b295b804ba4db4383fb0b827",
+      "usefulness": 0.88,
+      "popularity": "unknown",
+      "confidence": 0.64
+    },
+    "doc-user-guide-features-plugins-plugin-typescopy-anchor-link": {
+      "input": "7580fbd48e7e1c1ec8c1d50d3f249756302925294e045d400c2a39aba9490313",
+      "usefulness": 0.86,
+      "popularity": "unknown",
+      "confidence": 0.62
+    },
+    "doc-user-guide-features-plugins-pluggable-interfaces-where-to-go-for-eachcopy-an": {
+      "input": "64ed3c1d2c657d604bd5026ba1de6c0633a6b4a095d0bb0ed4c080f0d1d5cff1",
+      "usefulness": 1.61,
+      "popularity": "unknown",
+      "confidence": 0.33
+    },
+    "doc-user-guide-features-plugins-nixos-declarative-pluginscopy-anchor-link": {
+      "input": "d4521de4615e21d9e0191d764a63e3c775a3c051ec98087781e018281da51bb0",
+      "usefulness": 1.62,
+      "popularity": "unknown",
+      "confidence": 0.54
+    },
+    "doc-user-guide-features-plugins-update-checks-and-provenancecopy-anchor-link": {
+      "input": "6d003f94c5a128c67ade375c5eb609433d78e17ae8459cbf4673d2b4d8e845ef",
+      "usefulness": 2.55,
+      "popularity": "unknown",
+      "confidence": 0.48
+    },
+    "doc-user-guide-features-plugins-dependency-preparation-and-preservationcopy-anch": {
+      "input": "c4855e5f04fe9455fd094f2d0ea968a1e4e343b8e5ceddd3ddd12d9ac159d502",
+      "usefulness": 2.7,
+      "popularity": "unknown",
+      "confidence": 0.53
+    },
+    "doc-user-guide-features-plugins-one-click-install-links-desktop-copy-anchor-link": {
+      "input": "8627dc811579f2b601e99c559ad83f049be2e899874bc8eceeb982dc594394f8",
+      "usefulness": 3.21,
+      "popularity": "unknown",
+      "confidence": 0.56
+    },
+    "doc-user-guide-features-plugins-plugin-capabilities-and-consentcopy-anchor-link": {
+      "input": "1d3c4cbd3638fe4ef5793a003a9b55937cf81e9040cea61df32fb28ce2204027",
+      "usefulness": 2.71,
+      "popularity": "unknown",
+      "confidence": 0.52
+    },
+    "doc-user-guide-features-plugins-platform-actionscopy-anchor-link": {
+      "input": "d7c2176bc23340a641919a25d04ffd97fdb786953c78a60254636a06182d18bc",
+      "usefulness": 2.36,
+      "popularity": "unknown",
+      "confidence": 0.3
+    },
+    "doc-user-guide-features-plugins-discovering-plugins-the-hermes-plugin-catalogcop": {
+      "input": "3783d6e2ae841d5850d09a2c89a8ff44a93920f4c79113bade4faefdebe7b1d6",
+      "usefulness": 2.72,
+      "popularity": "unknown",
+      "confidence": 0.59
+    },
+    "doc-user-guide-features-plugins-plugin-packscopy-anchor-link": {
+      "input": "ecc6bcc600ca1466386e5a6fe52183d5330f6316764b595a04cacd4dc355f883",
+      "usefulness": 2.88,
+      "popularity": "unknown",
+      "confidence": 0.6
+    },
+    "doc-user-guide-features-plugins-install-time-security-scanningcopy-anchor-link": {
+      "input": "4bb9b3ca1805648a7cd69bab4512dd4d28f452bf79fbc561f0e05fd29dd65cce",
+      "usefulness": 2.94,
+      "popularity": "unknown",
+      "confidence": 0.57
+    },
+    "doc-user-guide-features-plugins-interactive-uicopy-anchor-link": {
+      "input": "1a196ecf92bc3d8d73d4ce382675415dd8e547403600001fbac9b227cdc6ab34",
+      "usefulness": 2.55,
+      "popularity": "unknown",
+      "confidence": 0.48
+    },
+    "doc-user-guide-features-plugins-enabled-vs-disabled-vs-neithercopy-anchor-link": {
+      "input": "6a0fc91b3c2feb426bac7c910cf85f8cb376f480d05a182683afa112a04618b3",
+      "usefulness": 1.77,
+      "popularity": "unknown",
+      "confidence": 0.47
+    },
+    "doc-user-guide-features-plugins-posting-a-live-messagecopy-anchor-link": {
+      "input": "7bdecc18d020a46b42cf14901038740644931cb09cd0004837db6a74e473b841",
+      "usefulness": 3.2,
+      "popularity": "unknown",
+      "confidence": 0.52
+    },
+    "doc-user-guide-features-plugins-posting-a-cardcopy-anchor-link": {
+      "input": "378689220609ae5c400715891eaab2b689dfe105eb278c119f0d25cafb7429c9",
+      "usefulness": 1.99,
+      "popularity": "unknown",
+      "confidence": 0.47
+    },
+    "doc-user-guide-features-plugins-injecting-messagescopy-anchor-link": {
+      "input": "ed3327e58d707111768650676be4fcd406831b8e5acf389f8c2fb23faf6498e2",
+      "usefulness": 2.36,
+      "popularity": "unknown",
+      "confidence": 0.4
+    },
+    "doc-user-guide-features-plugins-plugin-code-inside-the-gatewaycopy-anchor-link": {
+      "input": "b4908581ed17864305d6d13e2f7664e27e05b87cbea4a18272c8eecc694192c3",
+      "usefulness": 2.72,
+      "popularity": "unknown",
+      "confidence": 0.47
+    },
+    "doc-user-guide-features-plugins-a-plugin-with-its-own-chat-clientcopy-anchor-lin": {
+      "input": "7751ae8202baea0170e445ade71a340aae8641686a1ba94999905c0c125aa0bd",
+      "usefulness": 2.89,
+      "popularity": "unknown",
+      "confidence": 0.54
+    },
+    "doc-user-guide-features-plugins-w-run-the-session-in-a-fresh-worktreecopy-anchor": {
+      "input": "36dfabf8a4a919341a0a38b5a627910651c3deb88b27af1c357684c5e86ede68",
+      "usefulness": 3.24,
+      "popularity": "unknown",
+      "confidence": 0.61
+    },
+    "doc-user-guide-features-plugins-calling-mcp-servers-from-pluginscopy-anchor-link": {
+      "input": "1ad2dacf805fed2d3a615ddb4446c67bc728e1d3514b560724e261babadfa05b",
+      "usefulness": 2.83,
+      "popularity": "unknown",
+      "confidence": 0.43
+    },
+    "doc-user-guide-features-plugins-security-default-off-per-server-allowlistcopy-an": {
+      "input": "8f1deb8f339745b9fedd5cf02646853dbdab0453d9f161866cf1805f2e92d96f",
+      "usefulness": 2.89,
+      "popularity": "unknown",
+      "confidence": 0.52
+    },
+    "doc-getting-started-platform-support-tier-1copy-anchor-link": {
+      "input": "4ca20802045a515f3e3b942cc7a60a792dd6fad517cb86be93453a22afc3d578",
+      "usefulness": 1.71,
+      "popularity": "unknown",
+      "confidence": 0.29
+    },
+    "doc-getting-started-platform-support-tier-2copy-anchor-link": {
+      "input": "0e7e8c01562c66f705edeaf8316df334b2ae955e3eff0b17841f13c3995e22dd",
+      "usefulness": 1.18,
+      "popularity": "unknown",
+      "confidence": 0.52
+    },
+    "doc-getting-started-platform-support-build-targets-and-support-prioritycopy-anch": {
+      "input": "ab61c55886159f6d80c38a6c59a2b0c3bc889cfe93d2bfa8ab4f4c208ae165ae",
+      "usefulness": 2,
+      "popularity": "unknown",
+      "confidence": 0.38
+    },
+    "doc-getting-started-platform-support-unsupportedcopy-anchor-link": {
+      "input": "c96996d20082b4fef9c9ba0b0f0cfd3e5e3a96c305a719953319983a7c062798",
+      "usefulness": 0.59,
+      "popularity": "unknown",
+      "confidence": 0.52
+    },
+    "doc-getting-started-termux-installcopy-anchor-link": {
+      "input": "3105307420e5b0dea29b4c8d118a585f2a8691a4d88557b2e56314f03261e104",
+      "usefulness": 2.36,
+      "popularity": "unknown",
+      "confidence": 0.36
+    },
+    "doc-getting-started-termux-files-and-updatescopy-anchor-link": {
+      "input": "e18f3cca7dac3774dac4fe5b987bfa32928d9777c3ecf0b8dd01621b06b88c2f",
+      "usefulness": 1.97,
+      "popularity": "unknown",
+      "confidence": 0.48
+    },
+    "doc-getting-started-termux-gatewaycopy-anchor-link": {
+      "input": "f6d1bb8aa8d125cf29e99303d34cad1a92841a5d69183da524937208499aae1b",
+      "usefulness": 1.3,
+      "popularity": "unknown",
+      "confidence": 0.62
+    },
+    "doc-getting-started-termux-limitscopy-anchor-link": {
+      "input": "ae47c92b526059a17f27374f3449961f29e2062a78765487ec0948dc2e1cfd88",
+      "usefulness": 0.56,
+      "popularity": "unknown",
+      "confidence": 0.52
+    },
+    "doc-getting-started-termux-troubleshootingcopy-anchor-link": {
+      "input": "93c6ea4d3d9ea634c8724781022900ea1d882bb611ea1c12cb45eb5120923d56",
+      "usefulness": 1.84,
+      "popularity": "unknown",
+      "confidence": 0.44
+    },
+    "doc-getting-started-quickstart-prefer-to-watch-copy-anchor-link": {
+      "input": "09d15bce79cbfd070276ddca394acaed3a1ffb2558b097537941411dbbe5b2d1",
+      "usefulness": 0.06,
+      "popularity": "unknown",
+      "confidence": 0.96
+    },
+    "doc-getting-started-quickstart-who-this-is-forcopy-anchor-link": {
+      "input": "28554e050ffc2b7a3012f17c4f0d5088e96b9e29547c3682ed66ec38f653f5bf",
+      "usefulness": 0.06,
+      "popularity": "unknown",
+      "confidence": 0.96
+    },
+    "doc-getting-started-quickstart-the-fastest-pathcopy-anchor-link": {
+      "input": "24d2629676f28917e662e45b7f4f18e1bf59360b3e8bf1da649127bdf1d89e4f",
+      "usefulness": 2.26,
+      "popularity": "unknown",
+      "confidence": 0.33
+    },
+    "doc-getting-started-quickstart-how-settings-are-storedcopy-anchor-link": {
+      "input": "4b563190cce6048ee0df9ee033a917fbe9570487341cb64a0b4e7901ab2ffa2f",
+      "usefulness": 1.85,
+      "popularity": "unknown",
+      "confidence": 0.51
+    },
+    "doc-getting-started-quickstart-slash-commandscopy-anchor-link": {
+      "input": "e0babb4725d221a08e9144b8c06d51ad672c04a860ab30e45155082152a5687d",
+      "usefulness": 0.74,
+      "popularity": "unknown",
+      "confidence": 0.65
+    },
+    "doc-getting-started-quickstart-multi-line-inputcopy-anchor-link": {
+      "input": "8c895eb67a29c3763d81db992294c66c337dfc13373e8d7cc43a757897f47021",
+      "usefulness": 1.97,
+      "popularity": "unknown",
+      "confidence": 0.38
+    },
+    "doc-getting-started-quickstart-sandboxed-terminalcopy-anchor-link": {
+      "input": "5b21c7f8c8a1e8a4e111ab3928f0f1b7e2db701c414c2ba06e9212378e7c6e90",
+      "usefulness": 2.24,
+      "popularity": "unknown",
+      "confidence": 0.47
+    },
+    "doc-getting-started-quickstart-voice-modecopy-anchor-link": {
+      "input": "c72b19611bfca885df36ea9547dcab7590d661f77bf34d93a10a03441df29e81",
+      "usefulness": 1.63,
+      "popularity": "unknown",
+      "confidence": 0.41
+    },
+    "doc-getting-started-quickstart-skillscopy-anchor-link": {
+      "input": "c8068b4a5165a4f8217d5e7c0669813c4f72a2efffbb898e3ea94315f433ed26",
+      "usefulness": 2.38,
+      "popularity": "unknown",
+      "confidence": 0.41
+    },
+    "doc-getting-started-quickstart-editor-integration-acp-copy-anchor-link": {
+      "input": "b0771aa37b9562c07c18aee003897da4963c4fd13b808750bcb2d9df57edde2a",
+      "usefulness": 1.42,
+      "popularity": "unknown",
+      "confidence": 0.51
+    },
+    "doc-getting-started-quickstart-common-failure-modescopy-anchor-link": {
+      "input": "61e57d22ba31d435114ccb7987a525171f507d59459e3bfe39b35b56d458096f",
+      "usefulness": 2.7,
+      "popularity": "unknown",
+      "confidence": 0.57
+    },
+    "doc-getting-started-quickstart-recovery-toolkitcopy-anchor-link": {
+      "input": "01ad28c947db6a06497b3f36d2ae2f86b745ceb4b02679840571ad953e919158",
+      "usefulness": 1.95,
+      "popularity": "unknown",
+      "confidence": 0.16
+    },
+    "doc-getting-started-quickstart-quick-referencecopy-anchor-link": {
+      "input": "4d5aa60222c590bdfc26a4ccb96623346a0201107371f5a183c855bab2a06b57",
+      "usefulness": 0.51,
+      "popularity": "unknown",
+      "confidence": 0.58
+    },
+    "doc-getting-started-quickstart-next-stepscopy-anchor-link": {
+      "input": "5ba89e67ec698ac3b9bac63e7d74e9d4b0b6c161fd32f251c7f401499933f17e",
+      "usefulness": 0.16,
+      "popularity": "unknown",
+      "confidence": 0.88
+    },
+    "doc-getting-started-installation-desktop-packages-on-macos-windows-and-linuxcopy": {
+      "input": "a2b8fc238144d75d870db93d8d07401d6609d933ee613e375c24684cdfb95675",
+      "usefulness": 2.7,
+      "popularity": "unknown",
+      "confidence": 0.55
+    },
+    "doc-getting-started-installation-what-the-source-installer-doescopy-anchor-link": {
+      "input": "96da2ea26f22b24fc82d4dabea083f7ed223a44c9d6650eb8a32f593e11a222a",
+      "usefulness": 2.35,
+      "popularity": "unknown",
+      "confidence": 0.35
+    },
+    "doc-getting-started-installation-install-layoutcopy-anchor-link": {
+      "input": "67c65f5ae77ce0e1d19d35faf899777acfd5f1c054f91e68e3b1727a4a4b3c17",
+      "usefulness": 1,
+      "popularity": "unknown",
+      "confidence": 0.47
+    },
+    "doc-getting-started-installation-after-installationcopy-anchor-link": {
+      "input": "d7a5d21459311ad0a8dceb79c94ce96ce3a2de332a683cf720cc5ae55d891ca7",
+      "usefulness": 1.53,
+      "popularity": "unknown",
+      "confidence": 0.31
+    },
+    "doc-getting-started-installation-prerequisitescopy-anchor-link": {
+      "input": "359decff6b56148145b58b49648496830abb0afc5c32cd23201f60dcaca9f4ca",
+      "usefulness": 1.92,
+      "popularity": "unknown",
+      "confidence": 0.46
+    },
+    "doc-getting-started-installation-manual-developer-installationcopy-anchor-link": {
+      "input": "1b9b2beaf775d0a53238e9d8fb57372dbca93becfe36a86701c62352627b5a27",
+      "usefulness": 0.55,
+      "popularity": "unknown",
+      "confidence": 0.55
+    },
+    "doc-getting-started-installation-non-sudo-system-service-user-installscopy-ancho": {
+      "input": "89a853929276326f053344a4853d26268f8be434805d93898c99e34c2011bd19",
+      "usefulness": 2.93,
+      "popularity": "unknown",
+      "confidence": 0.67
+    },
+    "doc-getting-started-installation-troubleshootingcopy-anchor-link": {
+      "input": "897169f47f3c6ee0d514b54a703a75cd229786db16d95c43e3b20693b112581a",
+      "usefulness": 2.28,
+      "popularity": "unknown",
+      "confidence": 0.33
+    },
+    "doc-getting-started-installation-install-method-auto-detectioncopy-anchor-link": {
+      "input": "369d53e879c6e2488091fa35cbcfa2e376400ba5e02cccb8701817cb14e6166a",
+      "usefulness": 1.16,
+      "popularity": "unknown",
+      "confidence": 0.66
+    },
+    "doc-user-guide-cli-worktree-cleanupcopy-anchor-link": {
+      "input": "d3c4f811497317f2abda0c7fc87ad03b24ef0814d14db71d72fe4d26fafab940",
+      "usefulness": 2.6,
+      "popularity": "unknown",
+      "confidence": 0.43
+    },
+    "doc-user-guide-cli-plugin-managementcopy-anchor-link": {
+      "input": "8ab0024a6650f76338cd350415e6f0db442b897d52efc3892c0f96737fee49f7",
+      "usefulness": 0.81,
+      "popularity": "unknown",
+      "confidence": 0.7
+    },
+    "doc-user-guide-cli-interface-layoutcopy-anchor-link": {
+      "input": "31c79bab529ba112a196e8fd1e6698c7b99161fb2a6f671b79833b19ac686a47",
+      "usefulness": 2.13,
+      "popularity": "unknown",
+      "confidence": 0.35
+    },
+    "doc-user-guide-cli-layout-stylescopy-anchor-link": {
+      "input": "68c7b8271bda4ad7c4aacf6e0dd06c37ba14d4e1ef9a34742b368e743a2c201e",
+      "usefulness": 1.4,
+      "popularity": "unknown",
+      "confidence": 0.39
+    },
+    "doc-user-guide-cli-status-barcopy-anchor-link": {
+      "input": "0fb61bc805f0a17e45d5c6fc94a190c70d6b04b3363df7edc7f8def5e12383bf",
+      "usefulness": 0.71,
+      "popularity": "unknown",
+      "confidence": 0.43
+    },
+    "doc-user-guide-cli-session-resume-displaycopy-anchor-link": {
+      "input": "ca887177b1ba131362248ec38c57d5468cca6a259ac4671fb8c48d71c5c0c21f",
+      "usefulness": 1.26,
+      "popularity": "unknown",
+      "confidence": 0.68
+    },
+    "doc-user-guide-cli-keybindingscopy-anchor-link": {
+      "input": "19b982baa7a4d74264c1a6331511389acd0c727d3a20992e7f612efdb4edac2b",
+      "usefulness": 2.71,
+      "popularity": "unknown",
+      "confidence": 0.36
+    },
+    "doc-user-guide-cli-shell-modecopy-anchor-link": {
+      "input": "4dc610776a78598bf85992b04dd76d5d66278bd34ab9702c1902a221e870fc82",
+      "usefulness": 3.41,
+      "popularity": "unknown",
+      "confidence": 0.48
+    },
+    "doc-user-guide-cli-quick-commandscopy-anchor-link": {
+      "input": "915b03ee3616983e0d6076a845daf6e99bce83c6685be1f0fdd08e936d368035",
+      "usefulness": 1.5,
+      "popularity": "unknown",
+      "confidence": 0.55
+    },
+    "doc-user-guide-cli-preloading-skills-at-launchcopy-anchor-link": {
+      "input": "d03093b59228347e30b7472486a9137435486c1adcaf6f756237584ebce313e3",
+      "usefulness": 1.76,
+      "popularity": "unknown",
+      "confidence": 0.34
+    },
+    "doc-user-guide-cli-persistent-auto-load-via-configcopy-anchor-link": {
+      "input": "560384f2e23a916768545688cd0ba89a2f2cb74a39ed42ee0ce68df7c3e2175a",
+      "usefulness": 3.43,
+      "popularity": "unknown",
+      "confidence": 0.52
+    },
+    "doc-user-guide-cli-personalitiescopy-anchor-link": {
+      "input": "5e92f2a303f40689647944aad9b7224f77989027c119c125674595600988646e",
+      "usefulness": 1.99,
+      "popularity": "unknown",
+      "confidence": 0.49
+    },
+    "doc-user-guide-cli-shift-enter-compatibilitycopy-anchor-link": {
+      "input": "3ae2af86b2e9776aca9a31a2c22e281a9445809499207a17278d4e28e1ba731a",
+      "usefulness": 2.85,
+      "popularity": "unknown",
+      "confidence": 0.47
+    },
+    "doc-user-guide-cli-redirecting-the-agent-mid-turncopy-anchor-link": {
+      "input": "caf8f6810183310c68e42c3f1173ebcdf5b7cc798f88b66e7282fc0d4a5fdd4e",
+      "usefulness": 3.05,
+      "popularity": "unknown",
+      "confidence": 0.69
+    },
+    "doc-user-guide-cli-busy-input-modecopy-anchor-link": {
+      "input": "d3ac25a4ff13e0d48e7ffa39697dc13dc3317c3d3a9365d69cb26f18b9b17ad1",
+      "usefulness": 2.65,
+      "popularity": "unknown",
+      "confidence": 0.42
+    },
+    "doc-user-guide-cli-suspending-to-backgroundcopy-anchor-link": {
+      "input": "cae1182949e61923990cf51ce1b26da1a0f1d3a1107975c0509a1f3f0230ccdf",
+      "usefulness": 1.91,
+      "popularity": "unknown",
+      "confidence": 0.52
+    },
+    "doc-user-guide-cli-tool-progress-displaycopy-anchor-link": {
+      "input": "39fae1f5b8b93dd82b8dcd484f2d5bc03faac2a499554ae1c6f9b78bf33470df",
+      "usefulness": 0.68,
+      "popularity": "unknown",
+      "confidence": 0.62
+    },
+    "doc-user-guide-cli-tool-preview-lengthcopy-anchor-link": {
+      "input": "80a50bb22f9bb06edc2ea75a631e1c0fb4ddb9cbce2df4849bd4a288e9c978f9",
+      "usefulness": 1.66,
+      "popularity": "unknown",
+      "confidence": 0.38
+    },
+    "doc-user-guide-cli-inline-imagescopy-anchor-link": {
+      "input": "152ed59740e2c73e6349a0649cac3b4946c8efc7e651bf2b3ad3778cb9c87b68",
+      "usefulness": 1.93,
+      "popularity": "unknown",
+      "confidence": 0.38
+    },
+    "doc-user-guide-cli-resuming-sessionscopy-anchor-link": {
+      "input": "001167edc3b1aa78a89395c3a019621d2ccc62c2f31967235130490d3df5a1b2",
+      "usefulness": 2.58,
+      "popularity": "unknown",
+      "confidence": 0.58
+    },
+    "doc-user-guide-cli-session-storagecopy-anchor-link": {
+      "input": "d2d52d581f32b1d48134beeb4f27b8141dc67eacf7be603586c254481fd72af2",
+      "usefulness": 1,
+      "popularity": "unknown",
+      "confidence": 0.66
+    },
+    "doc-user-guide-cli-context-compressioncopy-anchor-link": {
+      "input": "48955e58cffdd21fa226096fd2892a739142b9a4ad779681f8f50f8fa90d2dba",
+      "usefulness": 1.45,
+      "popularity": "unknown",
+      "confidence": 0.54
+    },
+    "doc-user-guide-cli-how-it-workscopy-anchor-link": {
+      "input": "a9489c53165e8bd3871a5494d058b03b5db2dd11e091d0d31cb14ac4a78b3cbe",
+      "usefulness": 1.88,
+      "popularity": "unknown",
+      "confidence": 0.48
+    },
+    "doc-user-guide-cli-resultscopy-anchor-link": {
+      "input": "d48980f8d22ac06a48cd3694bcbb365f9c537e05b8b326f546f4318a019fc47f",
+      "usefulness": 0.83,
+      "popularity": "unknown",
+      "confidence": 0.7
+    },
+    "doc-user-guide-cli-use-casescopy-anchor-link": {
+      "input": "bcbb215d19d9cbfb88005c5ff6e136a550d895879da1a5c61e6659edb37df6c7",
+      "usefulness": 2.07,
+      "popularity": "unknown",
+      "confidence": 0.52
+    },
+    "doc-user-guide-cli-quiet-modecopy-anchor-link": {
+      "input": "80b7bdd0cf65232dba7d5a1406b2b72123251f561e870bf4b322b5e37dbc6990",
+      "usefulness": 0.65,
+      "popularity": "unknown",
+      "confidence": 0.62
     }
   }
 }
