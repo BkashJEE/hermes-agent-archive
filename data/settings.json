@@ -1660,6 +1660,132 @@
       "author": "Nous Research",
       "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/mcp#per-user-identity-header",
       "verifiedAt": "2026-09-28"
+    },
+    {
+      "id": "doc-getting-started-platform-support-tier-1copy-anchor-link",
+      "title": "Tier 1Copy Anchor Link",
+      "summary": "We strive to never break installations and updates for these.",
+      "detail": "We strive to never break installations and updates for these. Issues & regressions in Tier 1 are our first priority and take precedence over other platforms. OS / Architecture Installation methods Notes macOS (Apple Silicon) Hermes Desktop , install.sh The macOS desktop bundle ( Hermes Agent.app ) requires macOS 13 Ventura or later on Apple Silicon ( arm64 ). Intel Macs and macOS 12 or earlier use install.sh . Windows 10 / 11 (x86_64, aarch64) Microsoft Store / MSIX desktop , install.ps1 Desktop bundles (Microsoft Store and .appinstaller MSIX, x64 or ARM64) require Windows 11 22H2 or later ( 10.0.22621.0 ) . Windows 10 and Windows 11 earlier than 22H2 use install.ps1 or WSL2 . Optional dependencies have architecture limits . Linux / WSL2 (x86_64, aarch64) install.sh We test on the latest Ubuntu and WSL2. If your distro has glibc, systemd, and follows the Filesystem Hierarchy Standard, install.sh works broadly. Desktop AppImages require Ubuntu 22.04 / Debian 12 ( glibc 2.35 ) on x86_64 (CUDA/ROCm local engines require glibc 2.38 ) or Ubuntu 24.04 / Debian 13 ( glibc 2.39 ) on arm64 ; no download page lists them yet ( details ). Docker Container (x86_64, aarch64) docker pull Docker i…\n\nFrom the official Hermes Agent documentation.",
+      "tags": [
+        "platform",
+        "getting-started",
+        "docs"
+      ],
+      "source": "docs",
+      "url": "https://hermes-agent.nousresearch.com/docs/getting-started/platform-support#tier-1",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "doc-getting-started-platform-support-tier-2copy-anchor-link",
+      "title": "Tier 2Copy Anchor Link",
+      "summary": "These platforms are maintained in-tree only as a best effort.",
+      "detail": "These platforms are maintained in-tree only as a best effort. Releases may break them, and we can't promise we'll fix them promptly when they break. PRs will be accepted to fix issues with them, but they will take precedence below fixing issues with Tier 1 platforms. OS / Architecture Installation methods Notes Nix (macOS, Linux, NixOS) Nix flake and modules Nix owns runtime installation and updates. Android / Termux (aarch64) Signed APT repository , then pkg install hermes-agent Prerelease package with Python, Node, and TUI. Not built by default: only releases cut with --with termux (and windows and macos-arm64 ) update the APT channel. Run the gateway in a Termux session; Android can terminate background processes.\n\nFrom the official Hermes Agent documentation.",
+      "tags": [
+        "platform",
+        "getting-started",
+        "docs"
+      ],
+      "source": "docs",
+      "url": "https://hermes-agent.nousresearch.com/docs/getting-started/platform-support#tier-2",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "doc-getting-started-platform-support-build-targets-and-support-prioritycopy-anch",
+      "title": "Build targets and support priorityCopy Anchor Link",
+      "summary": "Releases build the macOS desktop bundle ( Hermes Agent.app ) for Apple Silicon ( arm64 ) on macOS 13 Ventura or later ( LSMinimumSystemVersion 13.0 , matching Electron 44's OS floor); no…",
+      "detail": "Releases build the macOS desktop bundle ( Hermes Agent.app ) for Apple Silicon ( arm64 ) on macOS 13 Ventura or later ( LSMinimumSystemVersion 13.0 , matching Electron 44's OS floor); no release or CI workflow builds or tests an Intel macOS ( x64 ) bundle. The macOS update feed is arm64-only, so Intel Macs installed from an older desktop bundle get no update. Intel Macs and macOS 12 Monterey or earlier should use the CLI / source installer ( install.sh ) . Windows desktop bundles (both the Microsoft Store package and the signed .appinstaller MSIX bundle, x64 and ARM64) require Windows 11 22H2 or later ( 10.0.22621.0 ) . Windows 10 and Windows 11 earlier than 22H2 are supported through the Windows source installer ( install.ps1 ) or WSL2 . The Termux APT package is not built by default : a release includes it only when it is cut with release.py release --with termux . A release without Termux leaves the Termux APT channel on its previous release. The legacy Hermes-Setup.dmg bootstrap installer is built for Apple Silicon only, so on an Intel Mac it reports \"not supported on this Mac\". Linux desktop AppImages ( x86_64 on Ubuntu 22.04 / Debian 12 glibc 2.35+ with optional CUDA/ROCm eng…\n\nFrom the official Hermes Agent documentation.",
+      "tags": [
+        "platform",
+        "getting-started",
+        "docs"
+      ],
+      "source": "docs",
+      "url": "https://hermes-agent.nousresearch.com/docs/getting-started/platform-support#build-targets-and-support-priority",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "doc-getting-started-platform-support-unsupportedcopy-anchor-link",
+      "title": "UnsupportedCopy Anchor Link",
+      "summary": "These platforms and distribution methods are not supported.",
+      "detail": "These platforms and distribution methods are not supported. We suggest that you migrate to a supported distribution method or platform. They may be broken right now, they may break more in the future. PRs to fix them will not be accepted, and any code that keeps compatibility with them may be removed at any point. Android / Termux on non-aarch64 devices (aarch64 is supported via our APT package) installs via the AUR (we might upstream patches if it helps out <3) 32-bit x86 macOS, Intel x86_64 macOS desktop bundles (none are built), and desktop bundles on macOS 12 Monterey or earlier (use install.sh instead) Windows desktop bundles (Microsoft Store or .appinstaller MSIX) on Windows 10 or Windows 11 earlier than 22H2 (use install.ps1 or WSL2 instead) installs via pypi (e.g. uv tool install hermes-agent , pip install hermes-agent , etc.) installs via brew ( brew install hermes-agent ) If you are using an unsupported distribution method, please read the the installation guide to learn how to switch to a supported one. Edit this page on GitHub Installation Previous Page Android / Termux Next Page\n\nFrom the official Hermes Agent documentation.",
+      "tags": [
+        "platform",
+        "getting-started",
+        "docs"
+      ],
+      "source": "docs",
+      "url": "https://hermes-agent.nousresearch.com/docs/getting-started/platform-support#unsupported",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "doc-getting-started-termux-installcopy-anchor-link",
+      "title": "InstallCopy Anchor Link",
+      "summary": "Use the standard Termux application.",
+      "detail": "Use the standard Termux application. The package requires its standard prefix, /data/data/com.termux/files/usr . Other architectures and renamed Termux application packages are not supported. The wheels target Android API 24 ( android_24_arm64_v8a ). Do not use the desktop/server install.sh or a glibc Linux archive on this target. Install the tools for repository setup: Copy Text Download the public key: Copy Text Verify its primary fingerprint: Copy Text The repository key fingerprint is: Copy Text If the fingerprint differs, stop. Do not disable signature verification. Add the repository: Copy Text Install Hermes: Copy Text Configure a provider, then start the TUI: Copy Text The hermes , hermes-agent , and hermes-acp commands use the packaged runtimes. They do not require Termux's python or nodejs packages.\n\nFrom the official Hermes Agent documentation.",
+      "tags": [
+        "android",
+        "termux",
+        "docs"
+      ],
+      "source": "docs",
+      "url": "https://hermes-agent.nousresearch.com/docs/getting-started/termux#install",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "doc-getting-started-termux-files-and-updatescopy-anchor-link",
+      "title": "Files and updatesCopy Anchor Link",
+      "summary": "Contents Location Package files $PREFIX/lib/hermes-agent/ Command symlinks $PREFIX/bin/hermes , $PREFIX/bin/hermes-agent , $PREFIX/bin/hermes-acp Configuration and user data ~/.hermes/ ,…",
+      "detail": "Contents Location Package files $PREFIX/lib/hermes-agent/ Command symlinks $PREFIX/bin/hermes , $PREFIX/bin/hermes-agent , $PREFIX/bin/hermes-acp Configuration and user data ~/.hermes/ , or the selected HERMES_HOME Update through APT: Copy Text hermes update refuses to modify an APT-owned installation. It prints the package-manager command instead. Canary versions contain ~canary.<timestamp> and sort before the corresponding stable version. Each suite only lists its own channel's packages; to move between channels (once stable is published), edit the channel path and suite in hermes-agent.list , then pkg update && pkg upgrade hermes-agent .\n\nFrom the official Hermes Agent documentation.",
+      "tags": [
+        "android",
+        "termux",
+        "docs"
+      ],
+      "source": "docs",
+      "url": "https://hermes-agent.nousresearch.com/docs/getting-started/termux#files-and-updates",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "doc-getting-started-termux-gatewaycopy-anchor-link",
+      "title": "GatewayCopy Anchor Link",
+      "summary": "This APT installation does not use systemd, launchd, or Windows Scheduled Tasks.",
+      "detail": "This APT installation does not use systemd, launchd, or Windows Scheduled Tasks. Run the gateway in a Termux session: Copy Text For a background process: Copy Text Android process limits Android can suspend or terminate background Termux processes. Battery optimization exemptions and termux-wake-lock can help, but do not guarantee persistent operation.\n\nFrom the official Hermes Agent documentation.",
+      "tags": [
+        "android",
+        "termux",
+        "docs"
+      ],
+      "source": "docs",
+      "url": "https://hermes-agent.nousresearch.com/docs/getting-started/termux#gateway",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "doc-getting-started-termux-limitscopy-anchor-link",
+      "title": "LimitsCopy Anchor Link",
+      "summary": "The package does not include the nemo-relay exporter.",
+      "detail": "The package does not include the nemo-relay exporter. Its vendored build toolchain does not support this target. The package does not include Electron, a bundled Chromium, or desktop computer-use tools. The browser tool launches a system chromium when one is on PATH ( pkg install chromium , where your repository provides it); without one, browsing is unavailable and the browser tool says so. A local Docker daemon is not part of the Termux environment. Remote services have their own requirements and connectivity limits. Phone-native Termux:API microphone and clipboard adapters are not provided by this package path. The prebuilt CLI/TUI is not proof of local voice or wake-word support. Optional integrations and third-party plugins can require dependencies that do not support Android. Python 3.14 on this target reports sys.platform == \"android\" . A dependency or skill gated only to linux is not automatically available on Android.\n\nFrom the official Hermes Agent documentation.",
+      "tags": [
+        "android",
+        "termux",
+        "docs"
+      ],
+      "source": "docs",
+      "url": "https://hermes-agent.nousresearch.com/docs/getting-started/termux#limits",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "doc-getting-started-termux-troubleshootingcopy-anchor-link",
+      "title": "TroubleshootingCopy Anchor Link",
+      "summary": "Package not found: verify the repository entry, then run pkg update .",
+      "detail": "Package not found: verify the repository entry, then run pkg update . Signature error: verify the public key fingerprint. Do not use an unsigned repository or bypass the error. Missing command: verify that $PREFIX/bin is on PATH , or reinstall the package. Missing library or TUI bundle: report hermes --version and the complete error. The core package must not require a local rebuild. Gateway stops with the screen off: review Android's battery and background-process limits. For general diagnostics, run hermes doctor . Edit this page on GitHub Platform Support Previous Page Nix & NixOS Setup Next Page\n\nFrom the official Hermes Agent documentation.",
+      "tags": [
+        "android",
+        "termux",
+        "docs"
+      ],
+      "source": "docs",
+      "url": "https://hermes-agent.nousresearch.com/docs/getting-started/termux#troubleshooting",
+      "date": "2026-12-09"
     }
   ]
 }

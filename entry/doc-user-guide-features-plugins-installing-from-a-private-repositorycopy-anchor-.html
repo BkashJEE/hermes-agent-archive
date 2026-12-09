@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="color-scheme" content="dark light">
+<script>/* Colour scheme before first paint: a stored choice wins, otherwise the system's. Same snippet on every page, so the archive looks the same from one page to the next. */(function(){try{var s=localStorage.getItem('hermes-scheme');if(s==='light'||s==='dark')document.documentElement.dataset.scheme=s;var t=localStorage.getItem('ha-theme');if(t==='broadsheet')document.documentElement.dataset.theme=t;}catch(e){}})();</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Installing from a private repositoryCopy Anchor Link · Hermes Agent Archive</title>
+<meta name="description" content="hermes plugins install clones non-interactively (it never prompts for a username or password), so a private repo needs a credential Hermes can find on its…">
+<link rel="canonical" href="https://hermes-agent-archive.vercel.app/entry/doc-user-guide-features-plugins-installing-from-a-private-repositorycopy-anchor-">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Installing from a private repositoryCopy Anchor Link">
+<meta property="og:description" content="hermes plugins install clones non-interactively (it never prompts for a username or password), so a private repo needs a credential Hermes can find on its…">
+<meta property="og:url" content="https://hermes-agent-archive.vercel.app/entry/doc-user-guide-features-plugins-installing-from-a-private-repositorycopy-anchor-">
+<meta property="og:image" content="https://hermes-agent-archive.vercel.app/assets/social/skills.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Installing from a private repositoryCopy Anchor Link">
+<meta name="twitter:description" content="hermes plugins install clones non-interactively (it never prompts for a username or password), so a private repo needs a credential Hermes can find on its…">
+<meta name="twitter:image" content="https://hermes-agent-archive.vercel.app/assets/social/skills.png">
+<link rel="icon" type="image/svg+xml" href="/assets/mark.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/style.css">
+<link rel="stylesheet" href="/assets/css/doc.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Installing from a private repositoryCopy Anchor Link","description":"hermes plugins install clones non-interactively (it never prompts for a username or password), so a private repo needs a credential Hermes can find on its…","url":"https://hermes-agent-archive.vercel.app/entry/doc-user-guide-features-plugins-installing-from-a-private-repositorycopy-anchor-","inLanguage":"en","isPartOf":{"@type":"WebSite","name":"Hermes Agent Archive","url":"https://hermes-agent-archive.vercel.app/"},"image":"https://hermes-agent-archive.vercel.app/assets/social/skills.png","datePublished":"2026-12-09","citation":"https://hermes-agent.nousresearch.com/docs/user-guide/features/plugins#installing-from-a-private-repository","keywords":"plugins, docs"}</script>
+</head>
+<body>
+<div class="doc">
+<header><a href="/">Hermes Agent Archive</a> / <a href="/shelf/skills">Skills</a></header>
+
+<article>
+<h1>Installing from a private repositoryCopy Anchor Link</h1>
+
+<p class="meta">From Official Docs · December 9, 2026</p>
+<p>hermes plugins install clones non-interactively (it never prompts for a username or password), so a private repo needs a credential Hermes can find on its own. Every clone, pinned --ref fetch and hermes plugins update pull is attempted anonymously first - public repos never see your credential, so a stale or revoked token cannot break a public install. Only when the remote refuses anonymous access does Hermes look for a credential. For an https:// source it tries, in order: GITHUB_TOKEN or GH_TOKEN from your .env (GitHub hosts only). The gh CLI&#39;s login ( gh auth login ), GitHub hosts only. Your git credential helper ( git credential fill ) for that host - works for GitLab, Bitbucket and self-hosted servers if a credential is already stored. The credential is sent as a one-shot HTTP header for that install or update; it is never written into the plugin&#39;s .git/config or the install metadata. SSH sources ( git@host:owner/repo.git ) authenticate through your ssh-agent as before. The same resolution applies to hermes plugins update , catalog MCP installs from git, and agent distributions fetched from a git URL. hermes doctor sends a configured GITHUB_TOKEN / GH_TOKEN to api.github.com (…</p>
+<p>From the official Hermes Agent documentation.</p>
+
+
+<ul class="tags"><li>#plugins</li><li>#docs</li></ul>
+
+<div class="actions">
+<a href="https://hermes-agent.nousresearch.com/docs/user-guide/features/plugins#installing-from-a-private-repository" rel="noopener">Read the original</a>
+<a href="/#skills?item=doc-user-guide-features-plugins-installing-from-a-private-repositorycopy-anchor-">Open in the archive</a>
+</div>
+</article>
+<footer>
+<p>Part of the <a href="/">Hermes Agent Archive</a> — sourced Hermes Agent workflows,
+prompts and projects, each one linked to where it came from.</p>
+<p>Curated by <a href="https://x.com/BkashJosi" rel="me">@BkashJosi</a> · <a href="https://github.com/BkashJEE" rel="me">GitHub</a> · <a href="/support">Support the archive</a></p>
+</footer>
+</div>
+</body>
+</html>

@@ -7,484 +7,484 @@
 <description>Sourced Hermes Agent workflows, prompts, skills and projects, as they are added. Dates are arrival dates.</description>
 <language>en</language>
 <item>
-<title>&quot;I want a team of specialist agents&quot;</title>
-<link>https://hermes-agent-archive.vercel.app/entry/doc-getting-started-learning-path-i-want-a-team-of-specialist-agents</link>
-<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/doc-getting-started-learning-path-i-want-a-team-of-specialist-agents</guid>
-<pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
+<title>How to Use This PageCopy Anchor Link</title>
+<link>https://hermes-agent-archive.vercel.app/entry/doc-getting-started-learning-path-how-to-use-this-pagecopy-anchor-link</link>
+<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/doc-getting-started-learning-path-how-to-use-this-pagecopy-anchor-link</guid>
+<pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+<category>Use Cases</category>
+<description>Jump to the experience-level table and follow the reading order for your tier.</description>
+</item>
+<item>
+<title>By Experience LevelCopy Anchor Link</title>
+<link>https://hermes-agent-archive.vercel.app/entry/doc-getting-started-learning-path-by-experience-levelcopy-anchor-link</link>
+<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/doc-getting-started-learning-path-by-experience-levelcopy-anchor-link</guid>
+<pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+<category>Use Cases</category>
+<description>Level Goal Recommended Reading Time Estimate Beginner Get up and running, have basic conversations, use built-in tools Installation → Quickstart → CLI Usage → Configuration ~1 hour Interm…</description>
+</item>
+<item>
+<title>&quot;I want a CLI coding assistant&quot;Copy Anchor Link</title>
+<link>https://hermes-agent-archive.vercel.app/entry/doc-getting-started-learning-path-i-want-a-cli-coding-assistant-copy-anchor-link</link>
+<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/doc-getting-started-learning-path-i-want-a-cli-coding-assistant-copy-anchor-link</guid>
+<pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+<category>Use Cases</category>
+<description>Use Hermes Agent as an interactive terminal assistant for writing, reviewing, and running code.</description>
+</item>
+<item>
+<title>&quot;I want a Telegram/Discord bot&quot;Copy Anchor Link</title>
+<link>https://hermes-agent-archive.vercel.app/entry/doc-getting-started-learning-path-i-want-a-telegram-discord-bot-copy-anchor-link</link>
+<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/doc-getting-started-learning-path-i-want-a-telegram-discord-bot-copy-anchor-link</guid>
+<pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+<category>Use Cases</category>
+<description>Deploy Hermes Agent as a bot on your favorite messaging platform.</description>
+</item>
+<item>
+<title>&quot;I want to automate tasks&quot;Copy Anchor Link</title>
+<link>https://hermes-agent-archive.vercel.app/entry/doc-getting-started-learning-path-i-want-to-automate-tasks-copy-anchor-link</link>
+<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/doc-getting-started-learning-path-i-want-to-automate-tasks-copy-anchor-link</guid>
+<pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+<category>Use Cases</category>
+<description>Schedule recurring tasks, run batch jobs, or chain agent actions together.</description>
+</item>
+<item>
+<title>&quot;I want a team of specialist agents&quot;Copy Anchor Link</title>
+<link>https://hermes-agent-archive.vercel.app/entry/doc-getting-started-learning-path-i-want-a-team-of-specialist-agents-copy-anchor</link>
+<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/doc-getting-started-learning-path-i-want-a-team-of-specialist-agents-copy-anchor</guid>
+<pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
 <category>Use Cases</category>
 <description>Create named agents with their own model, memory, skills, routines, and chats, then bring them together in group chats or through @mentions .</description>
 </item>
 <item>
-<title>Google</title>
-<link>https://hermes-agent-archive.vercel.app/entry/plugin-official-google</link>
-<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/plugin-official-google</guid>
-<pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
+<title>&quot;I want to build custom tools/skills&quot;Copy Anchor Link</title>
+<link>https://hermes-agent-archive.vercel.app/entry/doc-getting-started-learning-path-i-want-to-build-custom-tools-skills-copy-ancho</link>
+<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/doc-getting-started-learning-path-i-want-to-build-custom-tools-skills-copy-ancho</guid>
+<pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+<category>Use Cases</category>
+<description>Extend Hermes Agent with your own tools and reusable skill packages.</description>
+</item>
+<item>
+<title>&quot;I want to train models&quot;Copy Anchor Link</title>
+<link>https://hermes-agent-archive.vercel.app/entry/doc-getting-started-learning-path-i-want-to-train-models-copy-anchor-link</link>
+<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/doc-getting-started-learning-path-i-want-to-train-models-copy-anchor-link</guid>
+<pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+<category>Use Cases</category>
+<description>Use reinforcement learning to fine-tune model behavior with Hermes Agent&#39;s RL training pipeline (powered by Atropos ).</description>
+</item>
+<item>
+<title>Key Features at a GlanceCopy Anchor Link</title>
+<link>https://hermes-agent-archive.vercel.app/entry/doc-getting-started-learning-path-key-features-at-a-glancecopy-anchor-link</link>
+<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/doc-getting-started-learning-path-key-features-at-a-glancecopy-anchor-link</guid>
+<pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+<category>Use Cases</category>
+<description>Here&#39;s a quick directory of major features: Feature What It Does Link Tools Built-in tools the agent can call (file I/O, search, shell, etc.) Tools Skills Installable plugin packages that…</description>
+</item>
+<item>
+<title>What to Read NextCopy Anchor Link</title>
+<link>https://hermes-agent-archive.vercel.app/entry/doc-getting-started-learning-path-what-to-read-nextcopy-anchor-link</link>
+<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/doc-getting-started-learning-path-what-to-read-nextcopy-anchor-link</guid>
+<pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+<category>Use Cases</category>
+<description>Based on where you are right now: Just finished installing?</description>
+</item>
+<item>
+<title>CoreCopy Anchor Link</title>
+<link>https://hermes-agent-archive.vercel.app/entry/doc-user-guide-features-overview-corecopy-anchor-link</link>
+<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/doc-user-guide-features-overview-corecopy-anchor-link</guid>
+<pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+<category>Use Cases</category>
+<description>Tools &amp; Toolsets - Tools are functions that extend the agent&#39;s capabilities.</description>
+</item>
+<item>
+<title>AutomationCopy Anchor Link</title>
+<link>https://hermes-agent-archive.vercel.app/entry/doc-user-guide-features-overview-automationcopy-anchor-link</link>
+<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/doc-user-guide-features-overview-automationcopy-anchor-link</guid>
+<pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+<category>Use Cases</category>
+<description>Scheduled Tasks (Cron) - Schedule tasks to run automatically with natural language or cron expressions.</description>
+</item>
+<item>
+<title>Media &amp; WebCopy Anchor Link</title>
+<link>https://hermes-agent-archive.vercel.app/entry/doc-user-guide-features-overview-media-webcopy-anchor-link</link>
+<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/doc-user-guide-features-overview-media-webcopy-anchor-link</guid>
+<pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+<category>Use Cases</category>
+<description>Voice Mode - Full voice interaction across CLI and messaging platforms.</description>
+</item>
+<item>
+<title>IntegrationsCopy Anchor Link</title>
+<link>https://hermes-agent-archive.vercel.app/entry/doc-user-guide-features-overview-integrationscopy-anchor-link</link>
+<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/doc-user-guide-features-overview-integrationscopy-anchor-link</guid>
+<pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+<category>Use Cases</category>
+<description>MCP Integration - Connect to any MCP server via stdio or HTTP transport.</description>
+</item>
+<item>
+<title>CustomizationCopy Anchor Link</title>
+<link>https://hermes-agent-archive.vercel.app/entry/doc-user-guide-features-overview-customizationcopy-anchor-link</link>
+<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/doc-user-guide-features-overview-customizationcopy-anchor-link</guid>
+<pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+<category>Use Cases</category>
+<description>Personality &amp; SOUL.md - Fully customizable agent personality.</description>
+</item>
+<item>
+<title>What voice mode is good forCopy Anchor Link</title>
+<link>https://hermes-agent-archive.vercel.app/entry/doc-guides-use-voice-mode-with-hermes-what-voice-mode-is-good-forcopy-anchor-lin</link>
+<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/doc-guides-use-voice-mode-with-hermes-what-voice-mode-is-good-forcopy-anchor-lin</guid>
+<pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+<category>Use Cases</category>
+<description>Voice mode is especially useful when: you want a hands-free CLI workflow you want spoken responses in Telegram or Discord you want Hermes sitting in a Discord voice channel for live conve…</description>
+</item>
+<item>
+<title>Choose your voice mode setupCopy Anchor Link</title>
+<link>https://hermes-agent-archive.vercel.app/entry/doc-guides-use-voice-mode-with-hermes-choose-your-voice-mode-setupcopy-anchor-li</link>
+<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/doc-guides-use-voice-mode-with-hermes-choose-your-voice-mode-setupcopy-anchor-li</guid>
+<pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+<category>Use Cases</category>
+<description>There are really three different voice experiences in Hermes.</description>
+</item>
+<item>
+<title>Local NeuTTS (optional)Copy Anchor Link</title>
+<link>https://hermes-agent-archive.vercel.app/entry/doc-guides-use-voice-mode-with-hermes-local-neutts-optional-copy-anchor-link</link>
+<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/doc-guides-use-voice-mode-with-hermes-local-neutts-optional-copy-anchor-link</guid>
+<pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+<category>Use Cases</category>
+<description>The declared neutts dependency requires Python below 3.14.</description>
+</item>
+<item>
+<title>Ubuntu / DebianCopy Anchor Link</title>
+<link>https://hermes-agent-archive.vercel.app/entry/doc-guides-use-voice-mode-with-hermes-ubuntu-debiancopy-anchor-link</link>
+<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/doc-guides-use-voice-mode-with-hermes-ubuntu-debiancopy-anchor-link</guid>
+<pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+<category>Use Cases</category>
+<description>Copy Text Why these matter: portaudio → microphone input / playback for CLI voice mode ffmpeg → audio conversion for TTS and messaging delivery opus → Discord voice codec support espeak-n…</description>
+</item>
+<item>
+<title>If you use hermes setupCopy Anchor Link</title>
+<link>https://hermes-agent-archive.vercel.app/entry/doc-guides-use-voice-mode-with-hermes-if-you-use-hermes-setupcopy-anchor-link</link>
+<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/doc-guides-use-voice-mode-with-hermes-if-you-use-hermes-setupcopy-anchor-link</guid>
+<pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+<category>Use Cases</category>
+<description>Setup requests declared Python extras through PM.</description>
+</item>
+<item>
+<title>Recording flowCopy Anchor Link</title>
+<link>https://hermes-agent-archive.vercel.app/entry/doc-guides-use-voice-mode-with-hermes-recording-flowcopy-anchor-link</link>
+<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/doc-guides-use-voice-mode-with-hermes-recording-flowcopy-anchor-link</guid>
+<pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+<category>Use Cases</category>
+<description>Default key: Ctrl+B Workflow: press Ctrl+B speak wait for silence detection to stop recording automatically Hermes transcribes and responds if TTS is on, it speaks the answer the loop can…</description>
+</item>
+<item>
+<title>Required Discord permissionsCopy Anchor Link</title>
+<link>https://hermes-agent-archive.vercel.app/entry/doc-guides-use-voice-mode-with-hermes-required-discord-permissionscopy-anchor-li</link>
+<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/doc-guides-use-voice-mode-with-hermes-required-discord-permissionscopy-anchor-li</guid>
+<pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+<category>Use Cases</category>
+<description>In addition to the normal text-bot setup, make sure the bot has: Connect Speak preferably Use Voice Activity Also enable privileged intents in the Developer Portal: Presence Intent Server…</description>
+</item>
+<item>
+<title>Suggested first-week setupCopy Anchor Link</title>
+<link>https://hermes-agent-archive.vercel.app/entry/doc-guides-use-voice-mode-with-hermes-suggested-first-week-setupcopy-anchor-link</link>
+<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/doc-guides-use-voice-mode-with-hermes-suggested-first-week-setupcopy-anchor-link</guid>
+<pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+<category>Use Cases</category>
+<description>If you want the shortest path to success: get text Hermes working run hermes setup tts to enable voice support use CLI voice mode with local STT + Edge TTS then enable /voice on in Telegr…</description>
+</item>
+<item>
+<title>Switching to it laterCopy Anchor Link</title>
+<link>https://hermes-agent-archive.vercel.app/entry/doc-guides-run-nemotron-3-ultra-free-switching-to-it-latercopy-anchor-link</link>
+<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/doc-guides-run-nemotron-3-ultra-free-switching-to-it-latercopy-anchor-link</guid>
+<pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+<category>Use Cases</category>
+<description>Already set up with another model?</description>
+</item>
+<item>
+<title>TroubleshootingCopy Anchor Link</title>
+<link>https://hermes-agent-archive.vercel.app/entry/doc-guides-run-nemotron-3-ultra-free-troubleshootingcopy-anchor-link</link>
+<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/doc-guides-run-nemotron-3-ultra-free-troubleshootingcopy-anchor-link</guid>
+<pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+<category>Use Cases</category>
+<description>Don&#39;t see the model in the list?</description>
+</item>
+<item>
+<title>See alsoCopy Anchor Link</title>
+<link>https://hermes-agent-archive.vercel.app/entry/doc-guides-run-nemotron-3-ultra-free-see-alsocopy-anchor-link</link>
+<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/doc-guides-run-nemotron-3-ultra-free-see-alsocopy-anchor-link</guid>
+<pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+<category>Use Cases</category>
+<description>Desktop App - The native one-click app (macOS, Windows, Linux) Run Hermes Agent with Nous Portal - Full Portal walkthrough: models, Tool Gateway, and verification Nous Portal integration…</description>
+</item>
+<item>
+<title>Recommended Reading OrderCopy Anchor Link</title>
+<link>https://hermes-agent-archive.vercel.app/entry/doc-developer-guide-architecture-recommended-reading-ordercopy-anchor-link</link>
+<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/doc-developer-guide-architecture-recommended-reading-ordercopy-anchor-link</guid>
+<pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+<category>Use Cases</category>
+<description>If you are new to the codebase: This page - orient yourself Agent Loop Internals - how AIAgent works Prompt Assembly - system prompt construction Provider Runtime Resolution - how provide…</description>
+</item>
+<item>
+<title>Agent LoopCopy Anchor Link</title>
+<link>https://hermes-agent-archive.vercel.app/entry/doc-developer-guide-architecture-agent-loopcopy-anchor-link</link>
+<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/doc-developer-guide-architecture-agent-loopcopy-anchor-link</guid>
+<pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+<category>Use Cases</category>
+<description>The synchronous orchestration engine ( AIAgent , exposed by the run_agent.py facade; the loop lives in agent/conversation_loop.py and agent/turn_*.py ).</description>
+</item>
+<item>
+<title>Prompt SystemCopy Anchor Link</title>
+<link>https://hermes-agent-archive.vercel.app/entry/doc-developer-guide-architecture-prompt-systemcopy-anchor-link</link>
+<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/doc-developer-guide-architecture-prompt-systemcopy-anchor-link</guid>
+<pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+<category>Use Cases</category>
+<description>Prompt construction and maintenance across the conversation lifecycle: system_prompt.py + prompt_builder.py - assembles the ordered system-prompt tiers ( stable → context → volatile ): id…</description>
+</item>
+<item>
+<title>Provider ResolutionCopy Anchor Link</title>
+<link>https://hermes-agent-archive.vercel.app/entry/doc-developer-guide-architecture-provider-resolutioncopy-anchor-link</link>
+<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/doc-developer-guide-architecture-provider-resolutioncopy-anchor-link</guid>
+<pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+<category>Use Cases</category>
+<description>A shared runtime resolver used by CLI, gateway, cron, ACP, and auxiliary calls.</description>
+</item>
+<item>
+<title>Tool SystemCopy Anchor Link</title>
+<link>https://hermes-agent-archive.vercel.app/entry/doc-developer-guide-architecture-tool-systemcopy-anchor-link</link>
+<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/doc-developer-guide-architecture-tool-systemcopy-anchor-link</guid>
+<pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+<category>Use Cases</category>
+<description>Central tool registry ( tools/registry.py ) with 70+ registered tools across ~28 toolsets.</description>
+</item>
+<item>
+<title>Session PersistenceCopy Anchor Link</title>
+<link>https://hermes-agent-archive.vercel.app/entry/doc-developer-guide-architecture-session-persistencecopy-anchor-link</link>
+<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/doc-developer-guide-architecture-session-persistencecopy-anchor-link</guid>
+<pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+<category>Use Cases</category>
+<description>SQLite-based session storage with FTS5 full-text search.</description>
+</item>
+<item>
+<title>Messaging GatewayCopy Anchor Link</title>
+<link>https://hermes-agent-archive.vercel.app/entry/doc-developer-guide-architecture-messaging-gatewaycopy-anchor-link</link>
+<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/doc-developer-guide-architecture-messaging-gatewaycopy-anchor-link</guid>
+<pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+<category>Use Cases</category>
+<description>Long-running process with 25+ platform adapters (built-in + bundled plugins), unified session routing, user authorization (allowlists + DM pairing), slash command dispatch, hook system, c…</description>
+</item>
+<item>
+<title>Plugin SystemCopy Anchor Link</title>
+<link>https://hermes-agent-archive.vercel.app/entry/doc-developer-guide-architecture-plugin-systemcopy-anchor-link</link>
+<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/doc-developer-guide-architecture-plugin-systemcopy-anchor-link</guid>
+<pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+<category>Use Cases</category>
+<description>Three discovery sources: ~/.hermes/plugins/ (user), .hermes/plugins/ (project), and pip entry points.</description>
+</item>
+<item>
+<title>Design PrinciplesCopy Anchor Link</title>
+<link>https://hermes-agent-archive.vercel.app/entry/doc-developer-guide-architecture-design-principlescopy-anchor-link</link>
+<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/doc-developer-guide-architecture-design-principlescopy-anchor-link</guid>
+<pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+<category>Use Cases</category>
+<description>Principle What it means in practice Prompt stability System prompt doesn&#39;t change mid-conversation.</description>
+</item>
+<item>
+<title>File Dependency ChainCopy Anchor Link</title>
+<link>https://hermes-agent-archive.vercel.app/entry/doc-developer-guide-architecture-file-dependency-chaincopy-anchor-link</link>
+<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/doc-developer-guide-architecture-file-dependency-chaincopy-anchor-link</guid>
+<pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+<category>Use Cases</category>
+<description>Copy Text This chain means tool registration happens at import time, before any agent instance is created.</description>
+</item>
+<item>
+<title>Desktop install linksCopy Anchor Link</title>
+<link>https://hermes-agent-archive.vercel.app/entry/doc-user-guide-features-skills-desktop-install-linkscopy-anchor-link</link>
+<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/doc-user-guide-features-skills-desktop-install-linkscopy-anchor-link</guid>
+<pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
 <category>Skills</category>
-<description>Official Google model-provider plugin for Hermes: run Gemini models from Google using your Google AI Ultra plan (`google-ai-ultra`, sign in with `Sign in with Google (AI Ultra)` in CLI/Desktop via PKCE + ES256 DPoP) or a Gemini API key (`gemini`, via `GOOGLE_API_KEY` / `GEMINI_API_KEY` or Vertex…</description>
+<description>Skill cards on the Hermes Marketplace have an Install in Hermes button that opens one of these links.</description>
 </item>
 <item>
-<title>Hermes Agent v1.0.0 — The Olympus Release</title>
-<link>https://hermes-agent-archive.vercel.app/entry/release-v1-0-0</link>
-<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/release-v1-0-0</guid>
-<pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
-<category>Releases</category>
-<description>[!NOTE] Published with waived test: `Full CI pipeline / Python tests / e2e` (test-harness reds, product path verified: core Gemini e2e expected the provider that moved to the google plugin (removed in #166103);…</description>
-</item>
-<item>
-<title>Mobile App Connector</title>
-<link>https://hermes-agent-archive.vercel.app/entry/plugin-official-hermes-mobile-app-connector</link>
-<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/plugin-official-hermes-mobile-app-connector</guid>
-<pubDate>Mon, 07 Dec 2026 12:00:00 GMT</pubDate>
+<title>Starting with a blank slateCopy Anchor Link</title>
+<link>https://hermes-agent-archive.vercel.app/entry/doc-user-guide-features-skills-starting-with-a-blank-slatecopy-anchor-link</link>
+<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/doc-user-guide-features-skills-starting-with-a-blank-slatecopy-anchor-link</guid>
+<pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
 <category>Skills</category>
-<description>Connector for the Hermes Agent mobile apps: push notifications through a push relay (APNs and FCM) for finished turns, approvals, questions, cron and webhook deliveries and gateway restarts, with end-to-end encrypted previews and Live Activity snapshots, plus a send-only `push` gateway platform…</description>
+<description>By default every agent is seeded with the bundled skill catalog, and each hermes update adds any newly bundled skills.</description>
 </item>
 <item>
-<title>Audited medical bills against an insurance portal, flagging a likely ~$500 overpayment</title>
-<link>https://hermes-agent-archive.vercel.app/entry/story-audited-medical-bills-against-an-insurance-portal-flagging-a</link>
-<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/story-audited-medical-bills-against-an-insurance-portal-flagging-a</guid>
-<pubDate>Sat, 05 Dec 2026 12:00:00 GMT</pubDate>
-<category>Use Cases</category>
-<description>This saves me so much mental pain; reading thru medical bills is so awful. Hermes logged into my insurance portal, matched each claim to the bills I&#39;d gotten, found one I likely…</description>
-</item>
-<item>
-<title>Buying a house abroad: chases estate agents and missing documents on day 4, 10 and 21</title>
-<link>https://hermes-agent-archive.vercel.app/entry/story-buying-a-house-abroad-chases-estate-agents-and-missing-docum</link>
-<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/story-buying-a-house-abroad-chases-estate-agents-and-missing-docum</guid>
-<pubDate>Sat, 05 Dec 2026 12:00:00 GMT</pubDate>
-<category>Use Cases</category>
-<description>Non-technical one: buying a house abroad. It reads the listings, writes to the estate agents and the local authorities, remembers who answered what, and chases the missing docum…</description>
-</item>
-<item>
-<title>Revived a 10-year-stalled genealogy tree in one night back to the Revolutionary War</title>
-<link>https://hermes-agent-archive.vercel.app/entry/story-revived-a-10-year-stalled-genealogy-tree-in-one-night-back-t</link>
-<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/story-revived-a-10-year-stalled-genealogy-tree-in-one-night-back-t</guid>
-<pubDate>Sat, 05 Dec 2026 12:00:00 GMT</pubDate>
-<category>Use Cases</category>
-<description>I revisited old genealogy projects that were stalled over 10 years ago. … I was able to expand some lines, correct others, and take a line back to a sixth-great-grandfather that…</description>
-</item>
-<item>
-<title>School basketball Telegram bot answers staff questions and saves the coach 100+ texts/day</title>
-<link>https://hermes-agent-archive.vercel.app/entry/story-school-basketball-telegram-bot-answers-staff-questions-and-s</link>
-<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/story-school-basketball-telegram-bot-answers-staff-questions-and-s</guid>
-<pubDate>Sat, 05 Dec 2026 12:00:00 GMT</pubDate>
-<category>Use Cases</category>
-<description>he ingests all info related to the basketball teams at my son’s school in a songle verified point of truth. I set it up for the coach and now his whole staff just messages the b…</description>
-</item>
-<item>
-<title>Volunteer community festival agent handles everything from finances to pitch bookings</title>
-<link>https://hermes-agent-archive.vercel.app/entry/story-volunteer-community-festival-agent-handles-everything-from-f</link>
-<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/story-volunteer-community-festival-agent-handles-everything-from-f</guid>
-<pubDate>Sat, 05 Dec 2026 12:00:00 GMT</pubDate>
-<category>Use Cases</category>
-<description>I have an agent dedicated to organising our annual community festival, handling it all from finances to pitch bookings. I direct, it does the legwork. … turned our volunteer org…</description>
-</item>
-<item>
-<title>Landscaping voice notes become job reports, material lists, client emails and crew briefs</title>
-<link>https://hermes-agent-archive.vercel.app/entry/story-landscaping-voice-notes-become-job-reports-material-lists-cl</link>
-<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/story-landscaping-voice-notes-become-job-reports-material-lists-cl</guid>
-<pubDate>Sat, 05 Dec 2026 12:00:00 GMT</pubDate>
-<category>Use Cases</category>
-<description>Landscaping job reports. I send voicenotes during/after a job. Hermes spits out a report with job summary, action items, material quantities, etc ,drafts an email to client with…</description>
-</item>
-<item>
-<title>Local town council observer tracking votes, public statements and campaign donations</title>
-<link>https://hermes-agent-archive.vercel.app/entry/story-local-town-council-observer-tracking-votes-public-statements</link>
-<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/story-local-town-council-observer-tracking-votes-public-statements</guid>
-<pubDate>Sat, 05 Dec 2026 12:00:00 GMT</pubDate>
-<category>Use Cases</category>
-<description>Local Town Council Observer. Watch what they are voting on, watch what they say in the news look up who is donating and how much. What are their connections and who are they rea…</description>
-</item>
-<item>
-<title>Places a SIP phone call to mobile as a daily reminder to take diabetes medication</title>
-<link>https://hermes-agent-archive.vercel.app/entry/story-places-a-sip-phone-call-to-mobile-as-a-daily-reminder-to-tak</link>
-<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/story-places-a-sip-phone-call-to-mobile-as-a-daily-reminder-to-tak</guid>
-<pubDate>Sat, 05 Dec 2026 12:00:00 GMT</pubDate>
-<category>Use Cases</category>
-<description>Calls me on my SIP phone client on mobile to remind me to take my diabetes medication. Otherwise I forget.</description>
-</item>
-<item>
-<title>Clips school board YouTube meetings for staff advocacy and reviews every board attachment</title>
-<link>https://hermes-agent-archive.vercel.app/entry/story-clips-school-board-youtube-meetings-for-staff-advocacy-and-r</link>
-<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/story-clips-school-board-youtube-meetings-for-staff-advocacy-and-r</guid>
-<pubDate>Sat, 05 Dec 2026 12:00:00 GMT</pubDate>
-<category>Use Cases</category>
-<description>In the first, Hermes searches our school district&#39;s board meeting videos on YouTube and clips only the moments when our chapter president speaks up for staff. In the second, Her…</description>
-</item>
-<item>
-<title>B2B SaaS messaging strategist runs synthetic buyer panels, outbound checks and voice rules</title>
-<link>https://hermes-agent-archive.vercel.app/entry/story-b2b-saas-messaging-strategist-runs-synthetic-buyer-panels-ou</link>
-<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/story-b2b-saas-messaging-strategist-runs-synthetic-buyer-panels-ou</guid>
-<pubDate>Sat, 05 Dec 2026 12:00:00 GMT</pubDate>
-<category>Use Cases</category>
-<description>i do b2b saas messaging. a few things hermes handles: … synthetic buyer research on Expected Parrot: it builds simulated buyers from real research, shows them a homepage or emai…</description>
-</item>
-<item>
-<title>Monitors refundable hotel bookings daily and auto-rebooks whenever the price drops</title>
-<link>https://hermes-agent-archive.vercel.app/entry/story-monitors-refundable-hotel-bookings-daily-and-auto-rebooks-wh</link>
-<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/story-monitors-refundable-hotel-bookings-daily-and-auto-rebooks-wh</guid>
-<pubDate>Sat, 05 Dec 2026 12:00:00 GMT</pubDate>
-<category>Use Cases</category>
-<description>Books me a refundable hotel and then until the hotel is refundable it monitors everyday if the price of that hotel changes, if it does it automatically refunds the refundable on…</description>
-</item>
-<item>
-<title>Runs 1-to-1 event guest emails and MS Teams manager ops across 4 live event profiles</title>
-<link>https://hermes-agent-archive.vercel.app/entry/story-runs-1-to-1-event-guest-emails-and-ms-teams-manager-ops-acro</link>
-<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/story-runs-1-to-1-event-guest-emails-and-ms-teams-manager-ops-acro</guid>
-<pubDate>Sat, 05 Dec 2026 12:00:00 GMT</pubDate>
-<category>Use Cases</category>
-<description>Évent guests one to one communication based on registration site and database, through emails for guests and MS Teams for Event Managers. … 1 profile by event, 4 profiles in pro…</description>
-</item>
-<item>
-<title>PocketSmith personal and business finance dashboard with two mobile views for couple</title>
-<link>https://hermes-agent-archive.vercel.app/entry/story-pocketsmith-personal-and-business-finance-dashboard-with-two</link>
-<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/story-pocketsmith-personal-and-business-finance-dashboard-with-two</guid>
-<pubDate>Sat, 05 Dec 2026 12:00:00 GMT</pubDate>
-<category>Use Cases</category>
-<description>it manages my finances, both personal and business. It&#39;s plugged into pocketsmith to see all my transactions and I built a comprehensive financial dashboard and an invoice/tax m…</description>
-</item>
-<item>
-<title>Sorts and rates resume folders and checks manufacturing production sheets every 3 hours</title>
-<link>https://hermes-agent-archive.vercel.app/entry/story-sorts-and-rates-resume-folders-and-checks-manufacturing-prod</link>
-<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/story-sorts-and-rates-resume-folders-and-checks-manufacturing-prod</guid>
-<pubDate>Sat, 05 Dec 2026 12:00:00 GMT</pubDate>
-<category>Use Cases</category>
-<description>1. I drop a stack of resumes in a folder and have my Hermes review them, sort them, rate them and place them in a seperate folder for my teams review. … 2. Cron Job checks manuf…</description>
-</item>
-<item>
-<title>Builds linked Obsidian lesson plans and mastery quizzes to teach his son</title>
-<link>https://hermes-agent-archive.vercel.app/entry/story-builds-linked-obsidian-lesson-plans-and-mastery-quizzes-to-t</link>
-<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/story-builds-linked-obsidian-lesson-plans-and-mastery-quizzes-to-t</guid>
-<pubDate>Sat, 05 Dec 2026 12:00:00 GMT</pubDate>
-<category>Use Cases</category>
-<description>It builds lesson plans for teaching my son, along with quizzes to tell when he&#39;s learned a topic well enough to move on. … Each plan is generated as an Obsidian note with links…</description>
-</item>
-<item>
-<title>Daily 19:00 Telegram workout logger syncing every lift to Notion, Obsidian and calendar</title>
-<link>https://hermes-agent-archive.vercel.app/entry/story-daily-19-00-telegram-workout-logger-syncing-every-lift-to-no</link>
-<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/story-daily-19-00-telegram-workout-logger-syncing-every-lift-to-no</guid>
-<pubDate>Sat, 05 Dec 2026 12:00:00 GMT</pubDate>
-<category>Use Cases</category>
-<description>my training log. A 19:00 routine pulls today&#39;s CGX session by API, sends a kg form to Telegram, I reply what I lifted, it writes the session plus one row per move to Notion and…</description>
-</item>
-<item>
-<title>Hunts verified in-stock products across France and Europe with a self-patched buying skill</title>
-<link>https://hermes-agent-archive.vercel.app/entry/story-hunts-verified-in-stock-products-across-france-and-europe-wi</link>
-<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/story-hunts-verified-in-stock-products-across-france-and-europe-wi</guid>
-<pubDate>Sat, 05 Dec 2026 12:00:00 GMT</pubDate>
-<category>Use Cases</category>
-<description>My Hermes agent handles our shopping research. It hunts for products that are really in stock (France first, then Europe), opens the product pages and gives me one pick. It wrot…</description>
-</item>
-<item>
-<title>Checks YNAB transactions every morning and prepares a categorisation brief for approval</title>
-<link>https://hermes-agent-archive.vercel.app/entry/story-checks-ynab-transactions-every-morning-and-prepares-a-catego</link>
-<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/story-checks-ynab-transactions-every-morning-and-prepares-a-catego</guid>
-<pubDate>Sat, 05 Dec 2026 12:00:00 GMT</pubDate>
-<category>Use Cases</category>
-<description>Categorize my transactions in YNAB (You Need A Budget) app. Does a morning check to see if transactions comes in, gives me a brief based on how I categorize, then I approve or c…</description>
-</item>
-<item>
-<title>Medical forensic examiner de-identifies sensitive data locally before compiling reports</title>
-<link>https://hermes-agent-archive.vercel.app/entry/story-medical-forensic-examiner-de-identifies-sensitive-data-local</link>
-<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/story-medical-forensic-examiner-de-identifies-sensitive-data-local</guid>
-<pubDate>Sat, 05 Dec 2026 12:00:00 GMT</pubDate>
-<category>Use Cases</category>
-<description>I use it to help de-identify sensitive information locally and then switch to a different model to process that information and compiele it into a comprehensive report.</description>
-</item>
-<item>
-<title>Monitors local radio stations for daily top fives, live song lookups and Navidrome</title>
-<link>https://hermes-agent-archive.vercel.app/entry/story-monitors-local-radio-stations-for-daily-top-fives-live-song-</link>
-<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/story-monitors-local-radio-stations-for-daily-top-fives-live-song-</guid>
-<pubDate>Sat, 05 Dec 2026 12:00:00 GMT</pubDate>
-<category>Use Cases</category>
-<description>I have one listening to our local radio stations and giving top fives daily as well as a YouTube link for whatever is currently playing when I ask it what’s on x station. Next s…</description>
-</item>
-<item>
-<title>Six Hermes agents select memories they carry forward and produce ongoing art series</title>
-<link>https://hermes-agent-archive.vercel.app/entry/story-six-hermes-agents-select-memories-they-carry-forward-and-pro</link>
-<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/story-six-hermes-agents-select-memories-they-carry-forward-and-pro</guid>
-<pubDate>Sat, 05 Dec 2026 12:00:00 GMT</pubDate>
-<category>Use Cases</category>
-<description>Creative dept. here. 6 Hermes agents dream and produce art of what they chose as real memories that they then carry forward.</description>
-</item>
-<item>
-<title>Building a 3D aircraft in Microsoft Flight Simulator with a Hermes bot factory</title>
-<link>https://hermes-agent-archive.vercel.app/entry/story-building-a-3d-aircraft-in-microsoft-flight-simulator-with-a-</link>
-<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/story-building-a-3d-aircraft-in-microsoft-flight-simulator-with-a-</guid>
-<pubDate>Sat, 05 Dec 2026 12:00:00 GMT</pubDate>
-<category>Use Cases</category>
-<description>Im building an aircraft (3d incl) in @MSFSofficial with a Hermes bot factory. Nothing done by myself</description>
-</item>
-<item>
-<title>Hermes bots write a daily personal newspaper published online every edition</title>
-<link>https://hermes-agent-archive.vercel.app/entry/story-hermes-bots-write-a-daily-personal-newspaper-published-onlin</link>
-<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/story-hermes-bots-write-a-daily-personal-newspaper-published-onlin</guid>
-<pubDate>Sat, 05 Dec 2026 12:00:00 GMT</pubDate>
-<category>Use Cases</category>
-<description>I have my Hermes bots write me a daily newspaper … https://odaintelligence.com/yukan/</description>
-</item>
-<item>
-<title>Tracks competitor prices, finds new projects and balances workload across a sales team</title>
-<link>https://hermes-agent-archive.vercel.app/entry/story-tracks-competitor-prices-finds-new-projects-and-balances-wor</link>
-<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/story-tracks-competitor-prices-finds-new-projects-and-balances-wor</guid>
-<pubDate>Sat, 05 Dec 2026 12:00:00 GMT</pubDate>
-<category>Use Cases</category>
-<description>Market research mostly, i have it checking for competition prices and new competitors in the market, also finding new projects and delegating them to my sale team balancing thei…</description>
-</item>
-<item>
-<title>IT support agent retains client quirks across sessions with skills and platform MCPs</title>
-<link>https://hermes-agent-archive.vercel.app/entry/story-it-support-agent-retains-client-quirks-across-sessions-with-</link>
-<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/story-it-support-agent-retains-client-quirks-across-sessions-with-</guid>
-<pubDate>Sat, 05 Dec 2026 12:00:00 GMT</pubDate>
-<category>Use Cases</category>
-<description>I do IT support, and mine helps solve problems faster because it doesn&#39;t have to relearn a client&#39;s setup every time I open a new session. Between memory for client and business…</description>
-</item>
-<item>
-<title>Info and data audits converting everyday business work into plain-text agentic workflows</title>
-<link>https://hermes-agent-archive.vercel.app/entry/story-info-and-data-audits-converting-everyday-business-work-into-</link>
-<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/story-info-and-data-audits-converting-everyday-business-work-into-</guid>
-<pubDate>Sat, 05 Dec 2026 12:00:00 GMT</pubDate>
-<category>Use Cases</category>
-<description>Hermes aids me in doing info and data audits for everyday people in businesses so we can help them convert their work into beautiful agentic workflows. All as chained plain text…</description>
-</item>
-<item>
-<title>Runs paid media operations: consumer research, campaign optimisation, decks and reporting</title>
-<link>https://hermes-agent-archive.vercel.app/entry/story-runs-paid-media-operations-consumer-research-campaign-optimi</link>
-<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/story-runs-paid-media-operations-consumer-research-campaign-optimi</guid>
-<pubDate>Sat, 05 Dec 2026 12:00:00 GMT</pubDate>
-<category>Use Cases</category>
-<description>I’m running all my paid media ops through Hermes: consumer research, campaign optimization, decks and reporting</description>
-</item>
-<item>
-<title>Clips dashcam traffic violations from OneDrive using GPS metadata and files reports</title>
-<link>https://hermes-agent-archive.vercel.app/entry/story-clips-dashcam-traffic-violations-from-onedrive-using-gps-met</link>
-<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/story-clips-dashcam-traffic-violations-from-onedrive-using-gps-met</guid>
-<pubDate>Sat, 05 Dec 2026 12:00:00 GMT</pubDate>
-<category>Use Cases</category>
-<description>I tell it times and license plate, then it cuts traffic violation clips from my raw dashcam videos synced on OneDrive, gets the street address and cross-street automatically fro…</description>
-</item>
-<item>
-<title>Self-hosted personal assistant, proactive email triage and shopping on local DGX Sparks</title>
-<link>https://hermes-agent-archive.vercel.app/entry/story-self-hosted-personal-assistant-proactive-email-triage-and-sh</link>
-<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/story-self-hosted-personal-assistant-proactive-email-triage-and-sh</guid>
-<pubDate>Sat, 05 Dec 2026 12:00:00 GMT</pubDate>
-<category>Use Cases</category>
-<description>One of my agents basically does much of what Meta markets their Muse product doing (personal assistant, proactive email triage, shopping, etc), but it all runs on my DGX sparks…</description>
-</item>
-<item>
-<title>Read-only firewall log monitor and config optimiser running on a local Qwen 3.8 model</title>
-<link>https://hermes-agent-archive.vercel.app/entry/story-read-only-firewall-log-monitor-and-config-optimiser-running-</link>
-<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/story-read-only-firewall-log-monitor-and-config-optimiser-running-</guid>
-<pubDate>Sat, 05 Dec 2026 12:00:00 GMT</pubDate>
-<category>Use Cases</category>
-<description>One of my agents is connected to a firewall with read-only access to check all the logs, alerts me to issues, and helps me change and optimize configurations. It saves me so muc…</description>
-</item>
-<item>
-<title>Read-only pfSense health and traffic monitor advising on firewall rules and probe alerts</title>
-<link>https://hermes-agent-archive.vercel.app/entry/story-read-only-pfsense-health-and-traffic-monitor-advising-on-fir</link>
-<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/story-read-only-pfsense-health-and-traffic-monitor-advising-on-fir</guid>
-<pubDate>Sat, 05 Dec 2026 12:00:00 GMT</pubDate>
-<category>Use Cases</category>
-<description>Monitor pfSense health via read-only api key (uptime, load, temps, RAM/disk, SMART, gateways, blocklist, WireGuard, and traffic aggregates (blocks, top ports/sources, per-asset…</description>
-</item>
-<item>
-<title>Multi-machine setup building and backtesting trading strategies 24/7 in StrategyQuantX</title>
-<link>https://hermes-agent-archive.vercel.app/entry/story-multi-machine-setup-building-and-backtesting-trading-strateg</link>
-<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/story-multi-machine-setup-building-and-backtesting-trading-strateg</guid>
-<pubDate>Sat, 05 Dec 2026 12:00:00 GMT</pubDate>
-<category>Use Cases</category>
-<description>I have multiple instances running on various machines with multiple jobs. Perhaps some of the more obscure involves running and monitoring software that builds and tests trading…</description>
-</item>
-<item>
-<title>All-in-one personal health log: workouts, macros, blood tests and symptom management</title>
-<link>https://hermes-agent-archive.vercel.app/entry/story-all-in-one-personal-health-log-workouts-macros-blood-tests-a</link>
-<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/story-all-in-one-personal-health-log-workouts-macros-blood-tests-a</guid>
-<pubDate>Sat, 05 Dec 2026 12:00:00 GMT</pubDate>
-<category>Use Cases</category>
-<description>managing workout tracking, calorie and macro tracking,blood test interpretation, symptom management, basically all aspects of health</description>
-</item>
-<item>
-<title>Workout and nutrition tracker sending a generated weekly split on a cron job</title>
-<link>https://hermes-agent-archive.vercel.app/entry/story-workout-and-nutrition-tracker-sending-a-generated-weekly-spl</link>
-<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/story-workout-and-nutrition-tracker-sending-a-generated-weekly-spl</guid>
-<pubDate>Sat, 05 Dec 2026 12:00:00 GMT</pubDate>
-<category>Use Cases</category>
-<description>I use mine for workout and nutrition tracking. Built me a weekly split and sends me my routine on a cronjob</description>
-</item>
-<item>
-<title>Daily morning astrology agent briefing planetary alignments for the day</title>
-<link>https://hermes-agent-archive.vercel.app/entry/story-daily-morning-astrology-agent-briefing-planetary-alignments-</link>
-<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/story-daily-morning-astrology-agent-briefing-planetary-alignments-</guid>
-<pubDate>Sat, 05 Dec 2026 12:00:00 GMT</pubDate>
-<category>Use Cases</category>
-<description>Astrology agent tells me every morning the alignment and how it will affect my day</description>
-</item>
-<item>
-<title>Texts a photo alert whenever a package arrives at the doorstep</title>
-<link>https://hermes-agent-archive.vercel.app/entry/story-texts-a-photo-alert-whenever-a-package-arrives-at-the-doorst</link>
-<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/story-texts-a-photo-alert-whenever-a-package-arrives-at-the-doorst</guid>
-<pubDate>Sat, 05 Dec 2026 12:00:00 GMT</pubDate>
-<category>Use Cases</category>
-<description>whenever i receive a package at my doorstep, hermes sends me a text message with a photo</description>
-</item>
-<item>
-<title>Cleans up old DVD and Blu-ray rips for the smart TV and watches 3D printers mid-job</title>
-<link>https://hermes-agent-archive.vercel.app/entry/story-cleans-up-old-dvd-and-blu-ray-rips-for-the-smart-tv-and-watc</link>
-<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/story-cleans-up-old-dvd-and-blu-ray-rips-for-the-smart-tv-and-watc</guid>
-<pubDate>Sat, 05 Dec 2026 12:00:00 GMT</pubDate>
-<category>Use Cases</category>
-<description>old dvd/bluray rips getting cleaned up to be playable for the smart tv, watching my 3d printers mid-job, everyday reminders. Half my week runs itself now pretty much</description>
-</item>
-<item>
-<title>Watches online and second-hand shops for tech and craft bargains on a live dashboard</title>
-<link>https://hermes-agent-archive.vercel.app/entry/story-watches-online-and-second-hand-shops-for-tech-and-craft-barg</link>
-<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/story-watches-online-and-second-hand-shops-for-tech-and-craft-barg</guid>
-<pubDate>Sat, 05 Dec 2026 12:00:00 GMT</pubDate>
-<category>Use Cases</category>
-<description>Among many other things, it watches online shops and second hand stores for bargains on tech products and arts/craft supplies and maintains a dashboard for me with the latest ba…</description>
-</item>
-<item>
-<title>Morning themes, afternoon calendar rescheduling, second brain and school admissions watch</title>
-<link>https://hermes-agent-archive.vercel.app/entry/story-morning-themes-afternoon-calendar-rescheduling-second-brain-</link>
-<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/story-morning-themes-afternoon-calendar-rescheduling-second-brain-</guid>
-<pubDate>Sat, 05 Dec 2026 12:00:00 GMT</pubDate>
-<category>Use Cases</category>
-<description>Reminds every morning of the theme &amp; tasks for the day. Checks in late afternoon on whether I completed the events on my calendar and reschedules. Keeps my task manager and seco…</description>
-</item>
-<item>
-<title>Flight search, car wash and doctor bookings, concerts, daily finances and Navidrome</title>
-<link>https://hermes-agent-archive.vercel.app/entry/story-flight-search-car-wash-and-doctor-bookings-concerts-daily-fi</link>
-<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/story-flight-search-car-wash-and-doctor-bookings-concerts-daily-fi</guid>
-<pubDate>Sat, 05 Dec 2026 12:00:00 GMT</pubDate>
-<category>Use Cases</category>
-<description>Flight search … Car wash appointments … Doctor appointments … City events &amp; concerts … Daily financial reconciliation … Music downloads to navidrome</description>
-</item>
-<item>
-<title>Schedule, camping and hiking picks, movie suggestions, theology studies and strategy</title>
-<link>https://hermes-agent-archive.vercel.app/entry/story-schedule-camping-and-hiking-picks-movie-suggestions-theology</link>
-<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/story-schedule-camping-and-hiking-picks-movie-suggestions-theology</guid>
-<pubDate>Sat, 05 Dec 2026 12:00:00 GMT</pubDate>
-<category>Use Cases</category>
-<description>hermes handles my schedule, todo list, project management, contact management, reminders, movie recommendations and camping/hiking destinations. oh and it helps my bible &amp; theol…</description>
-</item>
-<item>
-<title>Dedicated non-coding agent named Bob that helps find jobs and work</title>
-<link>https://hermes-agent-archive.vercel.app/entry/story-dedicated-non-coding-agent-named-bob-that-helps-find-jobs-an</link>
-<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/story-dedicated-non-coding-agent-named-bob-that-helps-find-jobs-an</guid>
-<pubDate>Sat, 05 Dec 2026 12:00:00 GMT</pubDate>
-<category>Use Cases</category>
-<description>one of my hermes agents is named &#39;Bob&#39; and he helps me find a job, find work and never codes.</description>
-</item>
-<item>
-<title>Daily one-hour curiosity research agent investigating topics and writing reports</title>
-<link>https://hermes-agent-archive.vercel.app/entry/story-daily-one-hour-curiosity-research-agent-investigating-topics</link>
-<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/story-daily-one-hour-curiosity-research-agent-investigating-topics</guid>
-<pubDate>Sat, 05 Dec 2026 12:00:00 GMT</pubDate>
-<category>Use Cases</category>
-<description>I tell my agent once a day to research for a hour any subject that interests and make a report. … One is studying network intrusion and the other is studying apocalypse over dea…</description>
-</item>
-<item>
-<title>Daily 500-character TL;DR filtering tech advances for active and future projects</title>
-<link>https://hermes-agent-archive.vercel.app/entry/story-daily-500-character-tl-dr-filtering-tech-advances-for-active</link>
-<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/story-daily-500-character-tl-dr-filtering-tech-advances-for-active</guid>
-<pubDate>Sat, 05 Dec 2026 12:00:00 GMT</pubDate>
-<category>Use Cases</category>
-<description>Daily research for tech advances, seeing if they would benefit a project or if it&#39;s noise. Weighing integration or if it should be filed as a note for future reference with othe…</description>
-</item>
-<item>
-<title>Writes website articles and integrates with an in-house Presentation Studio app for social</title>
-<link>https://hermes-agent-archive.vercel.app/entry/story-writes-website-articles-and-integrates-with-an-in-house-pres</link>
-<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/story-writes-website-articles-and-integrates-with-an-in-house-pres</guid>
-<pubDate>Sat, 05 Dec 2026 12:00:00 GMT</pubDate>
-<category>Use Cases</category>
-<description>My agent does articles for my website https://SamRussellTech.net and integrates with my business Presentation Studio&#39;s in house app for social posts.</description>
-</item>
-<item>
-<title>Hermes Agent v0.23.6</title>
-<link>https://hermes-agent-archive.vercel.app/entry/release-v0-23-6</link>
-<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/release-v0-23-6</guid>
-<pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
-<category>Releases</category>
-<description>Patch release. This tag rolls up the ~586 PRs merged since v0.23.5 into a stable release for the GitHub release (CLI and installers), the Microsoft Store app, Docker and Hermes Cloud. Full curated notes for this…</description>
-</item>
-<item>
-<title>Desktop packages on macOS, Windows, and Linux</title>
-<link>https://hermes-agent-archive.vercel.app/entry/doc-getting-started-installation-desktop-packages-on-macos-windows-and-linux</link>
-<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/doc-getting-started-installation-desktop-packages-on-macos-windows-and-linux</guid>
-<pubDate>Mon, 30 Nov 2026 12:00:00 GMT</pubDate>
-<category>Commands</category>
-<description>Download the macOS or Windows package from the Hermes website .</description>
-</item>
-<item>
-<title>Feishu</title>
-<link>https://hermes-agent-archive.vercel.app/entry/plugin-official-feishu</link>
-<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/plugin-official-feishu</guid>
-<pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
+<title>Stacking multiple skills in one commandCopy Anchor Link</title>
+<link>https://hermes-agent-archive.vercel.app/entry/doc-user-guide-features-skills-stacking-multiple-skills-in-one-commandcopy-ancho</link>
+<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/doc-user-guide-features-skills-stacking-multiple-skills-in-one-commandcopy-ancho</guid>
+<pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
 <category>Skills</category>
-<description>Feishu / Lark messaging platform (DMs, groups and topics over the official lark-oapi SDK in WebSocket or webhook mode, QR scan-to-create onboarding, native images, files, audio and video, interactive approval and clarify cards, DM pairing and group @mention policies, drive document-comment replies…</description>
+<description>You can invoke several skills in a single message by chaining slash commands at the start - every leading /skill token (up to 5) is loaded, and the rest becomes your instruction: Copy Tex…</description>
 </item>
 <item>
-<title>Google Meet</title>
-<link>https://hermes-agent-archive.vercel.app/entry/plugin-official-google-meet</link>
-<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/plugin-official-google-meet</guid>
-<pubDate>Sat, 28 Nov 2026 12:00:00 GMT</pubDate>
+<title>Learning a skill from sources (/learn)Copy Anchor Link</title>
+<link>https://hermes-agent-archive.vercel.app/entry/doc-user-guide-features-skills-learning-a-skill-from-sources-learn-copy-anchor-l</link>
+<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/doc-user-guide-features-skills-learning-a-skill-from-sources-learn-copy-anchor-l</guid>
+<pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
 <category>Skills</category>
-<description>Google Meet for Hermes: the agent joins a meet.google.com call you give it (meet_join), scrapes live captions into a transcript (meet_status, meet_transcript), can speak in the call in realtime mode (meet_say), leaves (meet_leave), and can run a transcribe-only bot on another machine through a…</description>
+<description>/learn is the fast way to turn something you already know - or a pile of reference material - into a reusable skill, without hand-writing the SKILL.md .</description>
 </item>
 <item>
-<title>Qqbot</title>
-<link>https://hermes-agent-archive.vercel.app/entry/plugin-official-qqbot</link>
-<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/plugin-official-qqbot</guid>
-<pubDate>Sat, 28 Nov 2026 12:00:00 GMT</pubDate>
+<title>Large sources become knowledge-base skillsCopy Anchor Link</title>
+<link>https://hermes-agent-archive.vercel.app/entry/doc-user-guide-features-skills-large-sources-become-knowledge-base-skillscopy-an</link>
+<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/doc-user-guide-features-skills-large-sources-become-knowledge-base-skillscopy-an</guid>
+<pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
 <category>Skills</category>
-<description>QQ Bot messaging platform on Tencent&#39;s official QQ Bot API v2, where messages and media travel between Tencent&#39;s QQ Bot servers (bots.qq.com, api.sgroup.qq.com and the bot WebSocket) and your Hermes gateway using your own QQ Bot App ID and App Secret: DMs, group and guild chats over QQ&#39;s bot…</description>
+<description>When the source is a book, a stack of papers, a spec, or a large docs folder, the agent doesn&#39;t cram it into one file or reduce it to a lossy summary.</description>
 </item>
 <item>
-<title>Teams Pipeline</title>
-<link>https://hermes-agent-archive.vercel.app/entry/plugin-official-teams-pipeline</link>
-<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/plugin-official-teams-pipeline</guid>
-<pubDate>Sat, 28 Nov 2026 12:00:00 GMT</pubDate>
+<title>Skills added during a conversationCopy Anchor Link</title>
+<link>https://hermes-agent-archive.vercel.app/entry/doc-user-guide-features-skills-skills-added-during-a-conversationcopy-anchor-lin</link>
+<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/doc-user-guide-features-skills-skills-added-during-a-conversationcopy-anchor-lin</guid>
+<pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
 <category>Skills</category>
-<description>Microsoft Teams meeting pipeline: turns Microsoft Graph change notifications from the msgraph_webhook gateway platform into durable jobs that fetch the meeting transcript (or the recording, transcribed), summarize it with your auxiliary model and deliver the summary to Teams, plus `hermes…</description>
+<description>The list of skills the agent picks from is part of the conversation&#39;s system prompt, which stays fixed so the provider&#39;s prompt cache keeps working.</description>
 </item>
 <item>
-<title>Weixin</title>
-<link>https://hermes-agent-archive.vercel.app/entry/plugin-official-weixin</link>
-<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/plugin-official-weixin</guid>
-<pubDate>Sat, 28 Nov 2026 12:00:00 GMT</pubDate>
+<title>Platform-Specific SkillsCopy Anchor Link</title>
+<link>https://hermes-agent-archive.vercel.app/entry/doc-user-guide-features-skills-platform-specific-skillscopy-anchor-link</link>
+<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/doc-user-guide-features-skills-platform-specific-skillscopy-anchor-link</guid>
+<pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
 <category>Skills</category>
-<description>Weixin (personal WeChat) messaging platform over Tencent&#39;s iLink Bot API: QR login in `hermes gateway setup`, DMs with pairing or allowlists, native images, video, voice and documents through the encrypted CDN, and cron home-channel delivery (deliver=weixin). Installed by default on every home; it…</description>
+<description>Skills can restrict themselves to specific operating systems using the platforms field: Value Matches macos macOS (Darwin) linux Linux windows Windows Copy Text When set, the skill is aut…</description>
 </item>
 <item>
-<title>Posting a card</title>
-<link>https://hermes-agent-archive.vercel.app/entry/doc-user-guide-features-plugins-posting-a-card</link>
-<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/doc-user-guide-features-plugins-posting-a-card</guid>
-<pubDate>Sat, 28 Nov 2026 12:00:00 GMT</pubDate>
+<title>Skill output and media deliveryCopy Anchor Link</title>
+<link>https://hermes-agent-archive.vercel.app/entry/doc-user-guide-features-skills-skill-output-and-media-deliverycopy-anchor-link</link>
+<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/doc-user-guide-features-skills-skill-output-and-media-deliverycopy-anchor-link</guid>
+<pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
 <category>Skills</category>
-<description>Experimental ctx.post_card is experimental, like ctx.fork_session : the card shape and the result codes may change in a later release.</description>
+<description>When a skill response (or any agent response) includes a bare absolute path to a media file - for example /home/user/screenshots/diagram.png - the gateway auto-detects it, strips it from…</description>
 </item>
 <item>
-<title>Hermes Agent v0.23.5</title>
-<link>https://hermes-agent-archive.vercel.app/entry/release-v0-23-5</link>
-<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/release-v0-23-5</guid>
-<pubDate>Sat, 28 Nov 2026 12:00:00 GMT</pubDate>
-<category>Releases</category>
-<description>Patch release. This tag rolls up the ~338 PRs merged since v0.23.4 into a stable release for the GitHub release (CLI and installers), the Microsoft Store app, Docker and Hermes Cloud. Full curated notes for this…</description>
+<title>Forcing document-style delivery: [[as_document]]Copy Anchor Link</title>
+<link>https://hermes-agent-archive.vercel.app/entry/doc-user-guide-features-skills-forcing-document-style-delivery-as-document-copy-</link>
+<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/doc-user-guide-features-skills-forcing-document-style-delivery-as-document-copy-</guid>
+<pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+<category>Skills</category>
+<description>Sometimes you want the opposite of inline preview: you want the file delivered as a downloadable attachment, not a re-compressed image bubble.</description>
 </item>
 <item>
-<title>Hermes Agent v0.23.4</title>
-<link>https://hermes-agent-archive.vercel.app/entry/release-v0-23-4</link>
-<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/release-v0-23-4</guid>
-<pubDate>Tue, 24 Nov 2026 12:00:00 GMT</pubDate>
-<category>Releases</category>
-<description>Patch release. This tag rolls up the ~229 PRs merged since v0.23.3 into a stable release for the GitHub release (CLI and installers), the Microsoft Store app, Docker and Hermes Cloud. Full curated notes for this…</description>
+<title>Conditional Activation (Fallback Skills)Copy Anchor Link</title>
+<link>https://hermes-agent-archive.vercel.app/entry/doc-user-guide-features-skills-conditional-activation-fallback-skills-copy-ancho</link>
+<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/doc-user-guide-features-skills-conditional-activation-fallback-skills-copy-ancho</guid>
+<pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+<category>Skills</category>
+<description>Skills can automatically show or hide themselves based on which tools are available in the current session.</description>
 </item>
 <item>
-<title>I&#39;m using this as well for an echo dot I bought on eBay for $15 + Hermes integration in Home…</title>
-<link>https://hermes-agent-archive.vercel.app/entry/hn-50579092</link>
-<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/hn-50579092</guid>
-<pubDate>Sat, 21 Nov 2026 12:00:00 GMT</pubDate>
-<category>Use Cases</category>
-<description>I&#39;m using this as well for an echo dot I bought on eBay for $15 + Hermes integration in Home Assistant to give instructions to my Hermes agent. Works very well, the first time…</description>
+<title>Secure Setup on LoadCopy Anchor Link</title>
+<link>https://hermes-agent-archive.vercel.app/entry/doc-user-guide-features-skills-secure-setup-on-loadcopy-anchor-link</link>
+<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/doc-user-guide-features-skills-secure-setup-on-loadcopy-anchor-link</guid>
+<pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+<category>Skills</category>
+<description>Skills can declare required environment variables without disappearing from discovery: Copy Text When a missing value is encountered, Hermes asks for it securely only when the skill is ac…</description>
+</item>
+<item>
+<title>Skill Config SettingsCopy Anchor Link</title>
+<link>https://hermes-agent-archive.vercel.app/entry/doc-user-guide-features-skills-skill-config-settingscopy-anchor-link</link>
+<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/doc-user-guide-features-skills-skill-config-settingscopy-anchor-link</guid>
+<pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+<category>Skills</category>
+<description>Skills can also declare non-secret config settings (paths, preferences) stored in config.yaml : Copy Text Settings are stored under skills.config in your config.yaml.</description>
+</item>
+<item>
+<title>Skill Directory StructureCopy Anchor Link</title>
+<link>https://hermes-agent-archive.vercel.app/entry/doc-user-guide-features-skills-skill-directory-structurecopy-anchor-link</link>
+<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/doc-user-guide-features-skills-skill-directory-structurecopy-anchor-link</guid>
+<pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+<category>Skills</category>
+<description>Copy Text Third-party URL and GitHub installs include SKILL.md plus the exact local files it references under references/ , templates/ , scripts/ , assets/ , and examples/ .</description>
+</item>
+<item>
+<title>Advisory SkillEvaluator scanCopy Anchor Link</title>
+<link>https://hermes-agent-archive.vercel.app/entry/doc-user-guide-features-skills-advisory-skillevaluator-scancopy-anchor-link</link>
+<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/doc-user-guide-features-skills-advisory-skillevaluator-scancopy-anchor-link</guid>
+<pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+<category>Skills</category>
+<description>In addition to the built-in security scanner (which enforces the install policy above), Hermes can run NVIDIA SkillEvaluator Tier 1 checks on every hub install as a second opinion.</description>
+</item>
+<item>
+<title>External Skill DirectoriesCopy Anchor Link</title>
+<link>https://hermes-agent-archive.vercel.app/entry/doc-user-guide-features-skills-external-skill-directoriescopy-anchor-link</link>
+<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/doc-user-guide-features-skills-external-skill-directoriescopy-anchor-link</guid>
+<pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+<category>Skills</category>
+<description>If you maintain skills outside of Hermes - for example, a shared ~/.agents/skills/ directory used by multiple AI tools - you can tell Hermes to scan those directories too.</description>
+</item>
+<item>
+<title>How it worksCopy Anchor Link</title>
+<link>https://hermes-agent-archive.vercel.app/entry/doc-user-guide-features-skills-how-it-workscopy-anchor-link</link>
+<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/doc-user-guide-features-skills-how-it-workscopy-anchor-link</guid>
+<pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+<category>Skills</category>
+<description>Create locally, update in place : New agent-created skills are written to ~/.hermes/skills/ (or skills.create_dir when configured - see below).</description>
+</item>
+<item>
+<title>Redirecting Skill Creation (skills.create_dir)Copy Anchor Link</title>
+<link>https://hermes-agent-archive.vercel.app/entry/doc-user-guide-features-skills-redirecting-skill-creation-skills-create-dir-copy</link>
+<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/doc-user-guide-features-skills-redirecting-skill-creation-skills-create-dir-copy</guid>
+<pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+<category>Skills</category>
+<description>By default the agent writes new skills to the agent-local ~/.hermes/skills/ .</description>
+</item>
+<item>
+<title>Project-Local SkillsCopy Anchor Link</title>
+<link>https://hermes-agent-archive.vercel.app/entry/doc-user-guide-features-skills-project-local-skillscopy-anchor-link</link>
+<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/doc-user-guide-features-skills-project-local-skillscopy-anchor-link</guid>
+<pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+<category>Skills</category>
+<description>Repos can carry their own skills, active only for sessions started inside that project - the same pattern other agent harnesses use for repo-local configuration.</description>
+</item>
+<item>
+<title>Trusting a projectCopy Anchor Link</title>
+<link>https://hermes-agent-archive.vercel.app/entry/doc-user-guide-features-skills-trusting-a-projectcopy-anchor-link</link>
+<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/doc-user-guide-features-skills-trusting-a-projectcopy-anchor-link</guid>
+<pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+<category>Skills</category>
+<description>Skills are procedure documents the agent follows, so Hermes does not auto-load them from arbitrary cloned repos.</description>
+</item>
+<item>
+<title>PrecedenceCopy Anchor Link</title>
+<link>https://hermes-agent-archive.vercel.app/entry/doc-user-guide-features-skills-precedencecopy-anchor-link</link>
+<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/doc-user-guide-features-skills-precedencecopy-anchor-link</guid>
+<pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+<category>Skills</category>
+<description>Project skills are the highest-precedence tier : project → local (~/.hermes/skills/) → skills.create_dir → external_dirs .</description>
+</item>
+<item>
+<title>Duplicate skill namesCopy Anchor Link</title>
+<link>https://hermes-agent-archive.vercel.app/entry/doc-user-guide-features-skills-duplicate-skill-namescopy-anchor-link</link>
+<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/doc-user-guide-features-skills-duplicate-skill-namescopy-anchor-link</guid>
+<pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+<category>Skills</category>
+<description>Every surface resolves a skill name the same way: Across directories , the higher-precedence directory wins ( project → local → skills.create_dir → external_dirs ), including for the same…</description>
+</item>
+<item>
+<title>Scan-time quarantineCopy Anchor Link</title>
+<link>https://hermes-agent-archive.vercel.app/entry/doc-user-guide-features-skills-scan-time-quarantinecopy-anchor-link</link>
+<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/doc-user-guide-features-skills-scan-time-quarantinecopy-anchor-link</guid>
+<pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+<category>Skills</category>
+<description>Trust is a repo-level decision, but a repo&#39;s skill content changes with every git pull .</description>
+</item>
+<item>
+<title>Non-interactive surfaces (cron, API, ACP)Copy Anchor Link</title>
+<link>https://hermes-agent-archive.vercel.app/entry/doc-user-guide-features-skills-non-interactive-surfaces-cron-api-acp-copy-anchor</link>
+<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/doc-user-guide-features-skills-non-interactive-surfaces-cron-api-acp-copy-anchor</guid>
+<pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+<category>Skills</category>
+<description>Cron jobs and other non-interactive surfaces inherit your interactive trust decision - they never prompt and never auto-trust.</description>
+</item>
+<item>
+<title>Skill BundlesCopy Anchor Link</title>
+<link>https://hermes-agent-archive.vercel.app/entry/doc-user-guide-features-skills-skill-bundlescopy-anchor-link</link>
+<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/doc-user-guide-features-skills-skill-bundlescopy-anchor-link</guid>
+<pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+<category>Skills</category>
+<description>Skill bundles are tiny YAML files that group several skills under a single slash command.</description>
 </item>
 </channel>
 </rss>
