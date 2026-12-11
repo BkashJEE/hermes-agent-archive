@@ -1,6 +1,6 @@
 {
   "note": "Imported from https://hermes-agent.nousresearch.com/docs/user-stories by scripts/import-hermes-stories.mjs. Every entry is a real post quoted and attributed on that page; the headline, quote, author and link are as published. Entries are merged, never replaced — nothing already archived is removed by a re-import.",
-  "importedAt": "2026-12-05T16:32:49.799Z",
+  "importedAt": "2026-12-11T00:35:50.522Z",
   "items": [
     {
       "id": "story-solo-building-a-job-site-app-where-the-agent-files-its-own-t",
@@ -8726,6 +8726,20 @@
       "source": "docs",
       "url": "https://hermes-agent.nousresearch.com/docs/developer-guide/architecture#file-dependency-chain",
       "date": "2026-12-09"
+    },
+    {
+      "id": "hn-50836056",
+      "title": "I do have my agent use Hugo btw, because that structure works for me and looks good in Git",
+      "summary": "Put Hermes agent on VM, point DNS to VM IP, Give agent access to your vault (or part of the Vault), let it set up Caddy. Voila, now you can make it look whatever you want by…",
+      "detail": "Put Hermes agent on VM, point DNS to VM IP, Give agent access to your vault (or part of the Vault), let it set up Caddy. Voila, now you can make it look whatever you want by adding some front matter. Or don't and just publish the MD. You don't even have to push the button anymore.\n\nYes, I sound like that anti Dropbox guy, but the agent can also do 100 other things.\n\nI hope this person will not regret this, but am a bit fearful. I feel like the person has a bit of a pre-AI stance? Even though they ask for tokens...\n\nI do have my agent use Hugo btw, because that structure works for me and looks good in Git.\n\n— teekert, 2026-12-10, in the Hacker News thread “I'm funding my open source CMS with $300K”.",
+      "tags": [
+        "user-story",
+        "hn-comment"
+      ],
+      "source": "hn",
+      "url": "https://news.ycombinator.com/item?id=50836056",
+      "author": "teekert",
+      "date": "2026-12-10"
     }
   ]
 }
