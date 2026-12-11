@@ -7205,6 +7205,23 @@
       "source": "docs",
       "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/plugins#security-default-off-per-server-allowlist",
       "date": "2026-12-09"
+    },
+    {
+      "id": "plugin-official-proof-finder",
+      "title": "Proof Finder",
+      "summary": "Autonomous Lean 4 theorem proving, counterexample disproof, and multi-kernel verification in Hermes Agent. Runs multi-round research and formalization campaigns with a warm Lean LSP and a live radial proof graph in Hermes Desktop.",
+      "detail": "Autonomous Lean 4 theorem proving, counterexample disproof, and multi-kernel verification in Hermes Agent. Runs multi-round research and formalization campaigns with a warm Lean LSP and a live radial proof graph in Hermes Desktop.\n\nRequires Hermes >=1.0.0. Platforms: linux, macos, windows. Tools: proof_propose_challenge, proof_create_project, proof_status, lean_check, lean_goal, lean_search, math_python, proof_write_manuscript, proof_review_manuscript, proof_compile_blueprint, proof_record_attempt, proof_decompose, proof_submit_lemma, proof_submit_disproof, proof_verify. Version 0.1.0 at import.",
+      "snippet": "hermes plugins install proof-finder",
+      "tags": [
+        "skills",
+        "plugin",
+        "official-plugin",
+        "tools"
+      ],
+      "source": "docs",
+      "author": "Nous Research",
+      "url": "https://hermes-agent.nousresearch.com/docs/plugins/proof-finder",
+      "verifiedAt": "2026-12-11"
     }
   ]
 }

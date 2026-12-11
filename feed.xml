@@ -7,6 +7,22 @@
 <description>Sourced Hermes Agent workflows, prompts, skills and projects, as they are added. Dates are arrival dates.</description>
 <language>en</language>
 <item>
+<title>I do have my agent use Hugo btw, because that structure works for me and looks good in Git</title>
+<link>https://hermes-agent-archive.vercel.app/entry/hn-50836056</link>
+<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/hn-50836056</guid>
+<pubDate>Fri, 11 Dec 2026 12:00:00 GMT</pubDate>
+<category>Use Cases</category>
+<description>Put Hermes agent on VM, point DNS to VM IP, Give agent access to your vault (or part of the Vault), let it set up Caddy. Voila, now you can make it look whatever you want by…</description>
+</item>
+<item>
+<title>Proof Finder</title>
+<link>https://hermes-agent-archive.vercel.app/entry/plugin-official-proof-finder</link>
+<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/plugin-official-proof-finder</guid>
+<pubDate>Fri, 11 Dec 2026 12:00:00 GMT</pubDate>
+<category>Skills</category>
+<description>Autonomous Lean 4 theorem proving, counterexample disproof, and multi-kernel verification in Hermes Agent. Runs multi-round research and formalization campaigns with a warm Lean LSP and a live radial proof graph in Hermes Desktop.</description>
+</item>
+<item>
 <title>How to Use This PageCopy Anchor Link</title>
 <link>https://hermes-agent-archive.vercel.app/entry/doc-getting-started-learning-path-how-to-use-this-pagecopy-anchor-link</link>
 <guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/doc-getting-started-learning-path-how-to-use-this-pagecopy-anchor-link</guid>
@@ -469,22 +485,6 @@
 <pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
 <category>Skills</category>
 <description>Trust is a repo-level decision, but a repo&#39;s skill content changes with every git pull .</description>
-</item>
-<item>
-<title>Non-interactive surfaces (cron, API, ACP)Copy Anchor Link</title>
-<link>https://hermes-agent-archive.vercel.app/entry/doc-user-guide-features-skills-non-interactive-surfaces-cron-api-acp-copy-anchor</link>
-<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/doc-user-guide-features-skills-non-interactive-surfaces-cron-api-acp-copy-anchor</guid>
-<pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
-<category>Skills</category>
-<description>Cron jobs and other non-interactive surfaces inherit your interactive trust decision - they never prompt and never auto-trust.</description>
-</item>
-<item>
-<title>Skill BundlesCopy Anchor Link</title>
-<link>https://hermes-agent-archive.vercel.app/entry/doc-user-guide-features-skills-skill-bundlescopy-anchor-link</link>
-<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/doc-user-guide-features-skills-skill-bundlescopy-anchor-link</guid>
-<pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
-<category>Skills</category>
-<description>Skill bundles are tiny YAML files that group several skills under a single slash command.</description>
 </item>
 </channel>
 </rss>
