@@ -2,6 +2,32 @@
   "note": "Imported from the NousResearch/hermes-agent GitHub releases by scripts/import-hermes-releases.mjs. One card per published release; the summary and detail are the opening of the official notes, linked in full. Entries are merged, never replaced.",
   "items": [
     {
+      "id": "release-v1-0-1",
+      "title": "Hermes Agent v1.0.1",
+      "summary": "Patch release. This tag rolls up the ~311 PRs merged since v1.0.0 into a stable release for the GitHub release (CLI and installers), the Microsoft Store app, Docker and Hermes Cloud. Full curated notes for this window…",
+      "detail": "Patch release. This tag rolls up the ~311 PRs merged since v1.0.0 into a stable release for the GitHub release (CLI and installers), the Microsoft Store app, Docker and Hermes Cloud. Full curated notes for this window ship with v1.1.0.\n\nAbout this release\n\nMeasured at commit `1432f26bd6`, the window since v1.0.0 contains 1,481 non-merge commits across 3,044 changed files (+143,078 / −41,776), 311 merged PRs and 179 closed issues.\n\nAlso in the window, undocumented here on purpose: plain MCP installs with unified status, disable and remove across Desktop, the TUI and the classic CLI; a Stable / Canary / Main update-channel picker for the Webapp and remote hosts; in-place migration of Desktop source installs to Stable bundles; capability consent review in the plugin installer; a unified Settings › Models page with an agent picker; ChatGPT on the Connections page; slim and rows looks for the redesigned chat sidebar plus a Sidebar view picker in Appearance; a truthful wait-status indicator in Desktop chats; claiming a pre-booted hosted instance without a restart; `gateway.api_port` to pin the private listener's port; faster session listing and resume reads in the TUI gateway; llama.cpp engines installed on demand instead of shipped in desktop bundles; a docs site rebuilt on Fumadocs and Next.js; and a dompurify security bump in the docs app (GHSA-hrxw-jjj6-2g2j).\n\nFull curated release notes for this window ship with v1.1.0, which will document everything from v1.0.0 onward — highlights, feature areas, and complete contributor credits. Nothing in this window is skipped.\n\nUpdating\n\n…\n\nFull release notes: https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.1",
+      "tags": [
+        "release"
+      ],
+      "source": "github",
+      "author": "Nous Research",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.1",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "release-v1-0-2",
+      "title": "Hermes Agent v1.0.2",
+      "summary": "Patch release. v1.0.2 ships the desktop builds v1.0.1 left out: the macOS app (.dmg / .zip), the Windows installers (x64, arm64 and the universal bundle), the Linux AppImages (x64 and arm64), plus the Microsoft Store…",
+      "detail": "Patch release. v1.0.2 ships the desktop builds v1.0.1 left out: the macOS app (.dmg / .zip), the Windows installers (x64, arm64 and the universal bundle), the Linux AppImages (x64 and arm64), plus the Microsoft Store app, Docker and the CLI. It carries everything in v1.0.1 and the fixes merged since. Full curated notes for this window ship with v1.1.0.\n\nWhat's new since v1.0.1\n\n• Desktop builds for every platform. The macOS, Windows standalone and Linux desktop apps now ship at the same version as the CLI, Store and Docker. Desktop apps installed from the .dmg or .exe update themselves to v1.0.2.\n• Desktop: switching chats no longer flickers, unmounts the composer or jumps the scroll ([#166336](https://github.com/NousResearch/hermes-agent/pull/166336)); live dictation shows its transcript above the waveform ([#166355](https://github.com/NousResearch/hermes-agent/pull/166355)); the Portal Simple controls are reachable again ([#165125](https://github.com/NousResearch/hermes-agent/pull/165125)); a signed-out Webapp tab no longer shows the message box under its sign-in screen ([#167826](https://github.com/NousResearch/hermes-agent/pull/167826)).\n• Backup and import: `hermes import` restores files a memory provider keeps outside the profile only under the paths that provider declares, says when and why an import must run twice, and keeps an exact undo point for every file `--keep-host` replaces ([#167678](https://github.com/NousResearch/hermes-agent/pull/167678)).\n• Nix: the NixOS module routes the home through a root-owned copy of the container-mode file, so a launch's `HERMES_\n\n…\n\nFull release notes: https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.2",
+      "tags": [
+        "release"
+      ],
+      "source": "github",
+      "author": "Nous Research",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.2",
+      "date": "2026-12-11"
+    },
+    {
       "id": "release-v1-0-0",
       "title": "Hermes Agent v1.0.0 — The Olympus Release",
       "summary": "[!NOTE] Published with waived test: `Full CI pipeline / Python tests / e2e` (test-harness reds, product path verified: core Gemini e2e expected the provider that moved to the google plugin (removed in #166103);…",

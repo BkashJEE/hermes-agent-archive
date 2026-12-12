@@ -7,6 +7,22 @@
 <description>Sourced Hermes Agent workflows, prompts, skills and projects, as they are added. Dates are arrival dates.</description>
 <language>en</language>
 <item>
+<title>Hermes Agent v1.0.1</title>
+<link>https://hermes-agent-archive.vercel.app/entry/release-v1-0-1</link>
+<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/release-v1-0-1</guid>
+<pubDate>Sat, 12 Dec 2026 12:00:00 GMT</pubDate>
+<category>Releases</category>
+<description>Patch release. This tag rolls up the ~311 PRs merged since v1.0.0 into a stable release for the GitHub release (CLI and installers), the Microsoft Store app, Docker and Hermes Cloud. Full curated notes for this window…</description>
+</item>
+<item>
+<title>Hermes Agent v1.0.2</title>
+<link>https://hermes-agent-archive.vercel.app/entry/release-v1-0-2</link>
+<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/release-v1-0-2</guid>
+<pubDate>Sat, 12 Dec 2026 12:00:00 GMT</pubDate>
+<category>Releases</category>
+<description>Patch release. v1.0.2 ships the desktop builds v1.0.1 left out: the macOS app (.dmg / .zip), the Windows installers (x64, arm64 and the universal bundle), the Linux AppImages (x64 and arm64), plus the Microsoft Store…</description>
+</item>
+<item>
 <title>I do have my agent use Hugo btw, because that structure works for me and looks good in Git</title>
 <link>https://hermes-agent-archive.vercel.app/entry/hn-50836056</link>
 <guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/hn-50836056</guid>
@@ -469,22 +485,6 @@
 <pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
 <category>Skills</category>
 <description>Project skills are the highest-precedence tier : project → local (~/.hermes/skills/) → skills.create_dir → external_dirs .</description>
-</item>
-<item>
-<title>Duplicate skill namesCopy Anchor Link</title>
-<link>https://hermes-agent-archive.vercel.app/entry/doc-user-guide-features-skills-duplicate-skill-namescopy-anchor-link</link>
-<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/doc-user-guide-features-skills-duplicate-skill-namescopy-anchor-link</guid>
-<pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
-<category>Skills</category>
-<description>Every surface resolves a skill name the same way: Across directories , the higher-precedence directory wins ( project → local → skills.create_dir → external_dirs ), including for the same…</description>
-</item>
-<item>
-<title>Scan-time quarantineCopy Anchor Link</title>
-<link>https://hermes-agent-archive.vercel.app/entry/doc-user-guide-features-skills-scan-time-quarantinecopy-anchor-link</link>
-<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/doc-user-guide-features-skills-scan-time-quarantinecopy-anchor-link</guid>
-<pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
-<category>Skills</category>
-<description>Trust is a repo-level decision, but a repo&#39;s skill content changes with every git pull .</description>
 </item>
 </channel>
 </rss>
