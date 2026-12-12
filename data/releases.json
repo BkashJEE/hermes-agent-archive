@@ -2,6 +2,19 @@
   "note": "Imported from the NousResearch/hermes-agent GitHub releases by scripts/import-hermes-releases.mjs. One card per published release; the summary and detail are the opening of the official notes, linked in full. Entries are merged, never replaced.",
   "items": [
     {
+      "id": "release-v1-0-3",
+      "title": "Hermes Agent v1.0.3",
+      "summary": "Patch release. This tag rolls up the ~372 PRs merged since v1.0.2 into a stable release for every channel: the desktop apps (macOS .dmg/.zip, Windows installers, Linux AppImages), the Microsoft Store app, the CLI,…",
+      "detail": "Patch release. This tag rolls up the ~372 PRs merged since v1.0.2 into a stable release for every channel: the desktop apps (macOS .dmg/.zip, Windows installers, Linux AppImages), the Microsoft Store app, the CLI, Docker and Hermes Cloud. Full curated notes for this window ship with v1.1.0.\n\nWindows app on v1.0.0–v1.0.2: updating to this release\n\nWindows Store-style app (App Installer / Store) on v1.0.0–v1.0.2: updating to this release. The in-app update fails while the background gateway is running (error 0x80073D02; #167580). To update: click Update now; when it fails, leave the \"Update Hermes Agent?\" window open, end the Hermes gateway (`python.exe`) in Task Manager, then click Update. From this release on, in-app updates drain the gateway themselves (#168133).\n\nAbout this release\n\nMeasured at commit `0d1146454c`, the window since v1.0.2 contains 1,660 non-merge commits across 2,366 changed files (+133,324 / −28,734), 372 merged PRs and 145 closed issues.\n\n…\n\nFull release notes: https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.3",
+      "tags": [
+        "release"
+      ],
+      "source": "github",
+      "author": "Nous Research",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.3",
+      "date": "2026-12-12"
+    },
+    {
       "id": "release-v1-0-1",
       "title": "Hermes Agent v1.0.1",
       "summary": "Patch release. This tag rolls up the ~311 PRs merged since v1.0.0 into a stable release for the GitHub release (CLI and installers), the Microsoft Store app, Docker and Hermes Cloud. Full curated notes for this window…",
