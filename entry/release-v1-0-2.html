@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="color-scheme" content="dark light">
+<script>/* Colour scheme before first paint: a stored choice wins, otherwise the system's. Same snippet on every page, so the archive looks the same from one page to the next. */(function(){try{var s=localStorage.getItem('hermes-scheme');if(s==='light'||s==='dark')document.documentElement.dataset.scheme=s;var t=localStorage.getItem('ha-theme');if(t==='broadsheet')document.documentElement.dataset.theme=t;}catch(e){}})();</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hermes Agent v1.0.2 · Hermes Agent Archive</title>
+<meta name="description" content="Patch release. v1.0.2 ships the desktop builds v1.0.1 left out: the macOS app (.dmg / .zip), the Windows installers (x64, arm64 and the universal bundle)…">
+<link rel="canonical" href="https://hermes-agent-archive.vercel.app/entry/release-v1-0-2">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Hermes Agent v1.0.2">
+<meta property="og:description" content="Patch release. v1.0.2 ships the desktop builds v1.0.1 left out: the macOS app (.dmg / .zip), the Windows installers (x64, arm64 and the universal bundle)…">
+<meta property="og:url" content="https://hermes-agent-archive.vercel.app/entry/release-v1-0-2">
+<meta property="og:image" content="https://hermes-agent-archive.vercel.app/assets/social/releases.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Hermes Agent v1.0.2">
+<meta name="twitter:description" content="Patch release. v1.0.2 ships the desktop builds v1.0.1 left out: the macOS app (.dmg / .zip), the Windows installers (x64, arm64 and the universal bundle)…">
+<meta name="twitter:image" content="https://hermes-agent-archive.vercel.app/assets/social/releases.png">
+<link rel="icon" type="image/svg+xml" href="/assets/mark.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/style.css">
+<link rel="stylesheet" href="/assets/css/doc.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Hermes Agent v1.0.2","description":"Patch release. v1.0.2 ships the desktop builds v1.0.1 left out: the macOS app (.dmg / .zip), the Windows installers (x64, arm64 and the universal bundle)…","url":"https://hermes-agent-archive.vercel.app/entry/release-v1-0-2","inLanguage":"en","isPartOf":{"@type":"WebSite","name":"Hermes Agent Archive","url":"https://hermes-agent-archive.vercel.app/"},"image":"https://hermes-agent-archive.vercel.app/assets/social/releases.png","datePublished":"2026-12-11","author":{"@type":"Person","name":"Nous Research"},"citation":"https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.2","keywords":"release"}</script>
+</head>
+<body>
+<div class="doc">
+<header><a href="/">Hermes Agent Archive</a> / <a href="/shelf/releases">Releases</a></header>
+
+<article>
+<h1>Hermes Agent v1.0.2</h1>
+
+<p class="meta">By Nous Research · GitHub · December 11, 2026</p>
+<p>Patch release. v1.0.2 ships the desktop builds v1.0.1 left out: the macOS app (.dmg / .zip), the Windows installers (x64, arm64 and the universal bundle), the Linux AppImages (x64 and arm64), plus the Microsoft Store app, Docker and the CLI. It carries everything in v1.0.1 and the fixes merged since. Full curated notes for this window ship with v1.1.0.</p>
+<p>What&#39;s new since v1.0.1</p>
+<p>• Desktop builds for every platform. The macOS, Windows standalone and Linux desktop apps now ship at the same version as the CLI, Store and Docker. Desktop apps installed from the .dmg or .exe update themselves to v1.0.2.<br>• Desktop: switching chats no longer flickers, unmounts the composer or jumps the scroll ([#166336](https://github.com/NousResearch/hermes-agent/pull/166336)); live dictation shows its transcript above the waveform ([#166355](https://github.com/NousResearch/hermes-agent/pull/166355)); the Portal Simple controls are reachable again ([#165125](https://github.com/NousResearch/hermes-agent/pull/165125)); a signed-out Webapp tab no longer shows the message box under its sign-in screen ([#167826](https://github.com/NousResearch/hermes-agent/pull/167826)).<br>• Backup and import: `hermes import` restores files a memory provider keeps outside the profile only under the paths that provider declares, says when and why an import must run twice, and keeps an exact undo point for every file `--keep-host` replaces ([#167678](https://github.com/NousResearch/hermes-agent/pull/167678)).<br>• Nix: the NixOS module routes the home through a root-owned copy of the container-mode file, so a launch&#39;s `HERMES_</p>
+<p>…</p>
+<p>Full release notes: https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.2</p>
+
+
+<ul class="tags"><li>#release</li></ul>
+
+<div class="actions">
+<a href="https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.2" rel="noopener">Read the original</a>
+<a href="/#releases?item=release-v1-0-2">Open in the archive</a>
+</div>
+</article>
+<footer>
+<p>Part of the <a href="/">Hermes Agent Archive</a> — sourced Hermes Agent workflows,
+prompts and projects, each one linked to where it came from.</p>
+<p>Curated by <a href="https://x.com/BkashJosi" rel="me">@BkashJosi</a> · <a href="https://github.com/BkashJEE" rel="me">GitHub</a> · <a href="/support">Support the archive</a></p>
+</footer>
+</div>
+</body>
+</html>
