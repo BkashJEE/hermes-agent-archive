@@ -1,7 +1,7 @@
 {
   "version": 1,
   "model": "jev-latest",
-  "classifiedAt": "2026-12-12T22:25:54.665Z",
+  "classifiedAt": "2026-12-12T23:20:04.015Z",
   "policy": "usefulness band, then public popularity, then usefulness score; alphabetical ties; never date",
   "results": {
     "story-solo-building-a-job-site-app-where-the-agent-files-its-own-t": {
@@ -10467,6 +10467,12 @@
       "usefulness": 1.18,
       "popularity": "unknown",
       "confidence": 0.42
+    },
+    "release-v1-0-3": {
+      "input": "32f8b3f4e158206203f104838666c9bd1fe06ff732a3cae01fe1c6d50afd123d",
+      "usefulness": 1.38,
+      "popularity": "unknown",
+      "confidence": 0.23
     }
   }
 }
