@@ -1,6 +1,6 @@
 {
   "note": "Imported from https://hermes-agent.nousresearch.com/docs/user-stories by scripts/import-hermes-stories.mjs. Every entry is a real post quoted and attributed on that page; the headline, quote, author and link are as published. Entries are merged, never replaced — nothing already archived is removed by a re-import.",
-  "importedAt": "2026-12-11T00:35:50.522Z",
+  "importedAt": "2026-12-15T03:59:40.284Z",
   "items": [
     {
       "id": "story-solo-building-a-job-site-app-where-the-agent-files-its-own-t",
@@ -8740,6 +8740,34 @@
       "url": "https://news.ycombinator.com/item?id=50836056",
       "author": "teekert",
       "date": "2026-12-10"
+    },
+    {
+      "id": "hn-50898242",
+      "title": "I used glm 5.3 flash to contact my 3 Congress creatures via Hermes agent",
+      "summary": "I used glm 5.3 flash to contact my 3 Congress creatures via Hermes agent. Had it pause on captcha for me to solve and then I proofread, adjusted, and sent. Thanks open models…",
+      "detail": "I used glm 5.3 flash to contact my 3 Congress creatures via Hermes agent. Had it pause on captcha for me to solve and then I proofread, adjusted, and sent. Thanks open models and china! And I could do it all on ZDR providers\n\n— k0morebi, 2026-12-14, in the Hacker News thread “Tell Congress: No ID Checks for Open Models”.",
+      "tags": [
+        "user-story",
+        "hn-comment"
+      ],
+      "source": "hn",
+      "url": "https://news.ycombinator.com/item?id=50898242",
+      "author": "k0morebi",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "hn-50895973",
+      "title": "I have a 5 minute standup session with my hermes agent every morning to schedule things on my…",
+      "summary": "Who works like this ? am an AI engineer and 90% of my time I am at the office looking at the ceiling\n\nI have a 5 minute standup session with my hermes agent every morning to…",
+      "detail": "Who works like this ? am an AI engineer and 90% of my time I am at the office looking at the ceiling\n\nI have a 5 minute standup session with my hermes agent every morning to schedule things on my calendar, read emails, do some basic tasks for the day using an apple watch widget;\n\nThat is it. I might be a late adopter to such user interfaces but having to tell someone (human or ai) to do ALL of my interactions with a computer seems unnecessary and if i may, fuckin annoying.\n\n— sksum, 2026-12-14, in the Hacker News thread “Skydive”.",
+      "tags": [
+        "user-story",
+        "hn-comment"
+      ],
+      "source": "hn",
+      "url": "https://news.ycombinator.com/item?id=50895973",
+      "author": "sksum",
+      "date": "2026-12-14"
     }
   ]
 }

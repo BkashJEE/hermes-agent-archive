@@ -7,6 +7,30 @@
 <description>Sourced Hermes Agent workflows, prompts, skills and projects, as they are added. Dates are arrival dates.</description>
 <language>en</language>
 <item>
+<title>I used glm 5.3 flash to contact my 3 Congress creatures via Hermes agent</title>
+<link>https://hermes-agent-archive.vercel.app/entry/hn-50898242</link>
+<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/hn-50898242</guid>
+<pubDate>Tue, 15 Dec 2026 12:00:00 GMT</pubDate>
+<category>Use Cases</category>
+<description>I used glm 5.3 flash to contact my 3 Congress creatures via Hermes agent. Had it pause on captcha for me to solve and then I proofread, adjusted, and sent. Thanks open models…</description>
+</item>
+<item>
+<title>I have a 5 minute standup session with my hermes agent every morning to schedule things on my…</title>
+<link>https://hermes-agent-archive.vercel.app/entry/hn-50895973</link>
+<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/hn-50895973</guid>
+<pubDate>Tue, 15 Dec 2026 12:00:00 GMT</pubDate>
+<category>Use Cases</category>
+<description>Who works like this ? am an AI engineer and 90% of my time I am at the office looking at the ceiling I have a 5 minute standup session with my hermes agent every morning to…</description>
+</item>
+<item>
+<title>Hermes Agent v1.0.4</title>
+<link>https://hermes-agent-archive.vercel.app/entry/release-v1-0-4</link>
+<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/release-v1-0-4</guid>
+<pubDate>Tue, 15 Dec 2026 12:00:00 GMT</pubDate>
+<category>Releases</category>
+<description>Patch release. This tag rolls up the ~146 PRs merged since v1.0.3 into a stable release for every channel: the desktop apps (macOS .dmg/.zip, Windows installers, Linux AppImages), the Microsoft Store app, the CLI,…</description>
+</item>
+<item>
 <title>Hermes Agent v1.0.3</title>
 <link>https://hermes-agent-archive.vercel.app/entry/release-v1-0-3</link>
 <guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/release-v1-0-3</guid>
@@ -461,30 +485,6 @@
 <pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
 <category>Skills</category>
 <description>Create locally, update in place : New agent-created skills are written to ~/.hermes/skills/ (or skills.create_dir when configured - see below).</description>
-</item>
-<item>
-<title>Redirecting Skill Creation (skills.create_dir)Copy Anchor Link</title>
-<link>https://hermes-agent-archive.vercel.app/entry/doc-user-guide-features-skills-redirecting-skill-creation-skills-create-dir-copy</link>
-<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/doc-user-guide-features-skills-redirecting-skill-creation-skills-create-dir-copy</guid>
-<pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
-<category>Skills</category>
-<description>By default the agent writes new skills to the agent-local ~/.hermes/skills/ .</description>
-</item>
-<item>
-<title>Project-Local SkillsCopy Anchor Link</title>
-<link>https://hermes-agent-archive.vercel.app/entry/doc-user-guide-features-skills-project-local-skillscopy-anchor-link</link>
-<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/doc-user-guide-features-skills-project-local-skillscopy-anchor-link</guid>
-<pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
-<category>Skills</category>
-<description>Repos can carry their own skills, active only for sessions started inside that project - the same pattern other agent harnesses use for repo-local configuration.</description>
-</item>
-<item>
-<title>Trusting a projectCopy Anchor Link</title>
-<link>https://hermes-agent-archive.vercel.app/entry/doc-user-guide-features-skills-trusting-a-projectcopy-anchor-link</link>
-<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/doc-user-guide-features-skills-trusting-a-projectcopy-anchor-link</guid>
-<pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
-<category>Skills</category>
-<description>Skills are procedure documents the agent follows, so Hermes does not auto-load them from arbitrary cloned repos.</description>
 </item>
 </channel>
 </rss>
