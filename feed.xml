@@ -15,6 +15,30 @@
 <description>This is exactly the gap Goofy Tiger for Hermes Agent targets: run the open-source Hermes Agent directly on your Android phone—no cloud server, no VPS, no command line, and no…</description>
 </item>
 <item>
+<title>Option B — NVIDIA BuildCopy Anchor Link</title>
+<link>https://hermes-agent-archive.vercel.app/entry/doc-guides-run-nemotron-3-ultra-free-option-b-nvidia-buildcopy-anchor-link</link>
+<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/doc-guides-run-nemotron-3-ultra-free-option-b-nvidia-buildcopy-anchor-link</guid>
+<pubDate>Wed, 16 Dec 2026 12:00:00 GMT</pubDate>
+<category>Use Cases</category>
+<description>Create an API key at build.nvidia.com/settings/api-keys and add it to ~/.hermes/.env : Copy Text Then run: Copy Text To make it your default, run hermes model , choose NVIDIA NIM , and se…</description>
+</item>
+<item>
+<title>Repairing official optional skillsCopy Anchor Link</title>
+<link>https://hermes-agent-archive.vercel.app/entry/doc-user-guide-features-skills-repairing-official-optional-skillscopy-anchor-lin</link>
+<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/doc-user-guide-features-skills-repairing-official-optional-skillscopy-anchor-lin</guid>
+<pubDate>Wed, 16 Dec 2026 12:00:00 GMT</pubDate>
+<category>Skills</category>
+<description>Official optional skills (the ones installed with hermes skills install official/...</description>
+</item>
+<item>
+<title>Hermes Agent v1.0.5</title>
+<link>https://hermes-agent-archive.vercel.app/entry/release-v1-0-5</link>
+<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/release-v1-0-5</guid>
+<pubDate>Wed, 16 Dec 2026 12:00:00 GMT</pubDate>
+<category>Releases</category>
+<description>This patch rolls up 358 PRs merged since v1.0.4 for the CLI, desktop apps, Microsoft Store, Docker and Hermes Cloud. Full curated notes follow in v1.1.0.</description>
+</item>
+<item>
 <title>I used glm 5.3 flash to contact my 3 Congress creatures via Hermes agent</title>
 <link>https://hermes-agent-archive.vercel.app/entry/hn-50898242</link>
 <guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/hn-50898242</guid>
@@ -461,30 +485,6 @@
 <pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
 <category>Skills</category>
 <description>Skills can also declare non-secret config settings (paths, preferences) stored in config.yaml : Copy Text Settings are stored under skills.config in your config.yaml.</description>
-</item>
-<item>
-<title>Skill Directory StructureCopy Anchor Link</title>
-<link>https://hermes-agent-archive.vercel.app/entry/doc-user-guide-features-skills-skill-directory-structurecopy-anchor-link</link>
-<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/doc-user-guide-features-skills-skill-directory-structurecopy-anchor-link</guid>
-<pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
-<category>Skills</category>
-<description>Copy Text Third-party URL and GitHub installs include SKILL.md plus the exact local files it references under references/ , templates/ , scripts/ , assets/ , and examples/ .</description>
-</item>
-<item>
-<title>Advisory SkillEvaluator scanCopy Anchor Link</title>
-<link>https://hermes-agent-archive.vercel.app/entry/doc-user-guide-features-skills-advisory-skillevaluator-scancopy-anchor-link</link>
-<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/doc-user-guide-features-skills-advisory-skillevaluator-scancopy-anchor-link</guid>
-<pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
-<category>Skills</category>
-<description>In addition to the built-in security scanner (which enforces the install policy above), Hermes can run NVIDIA SkillEvaluator Tier 1 checks on every hub install as a second opinion.</description>
-</item>
-<item>
-<title>External Skill DirectoriesCopy Anchor Link</title>
-<link>https://hermes-agent-archive.vercel.app/entry/doc-user-guide-features-skills-external-skill-directoriescopy-anchor-link</link>
-<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/doc-user-guide-features-skills-external-skill-directoriescopy-anchor-link</guid>
-<pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
-<category>Skills</category>
-<description>If you maintain skills outside of Hermes - for example, a shared ~/.agents/skills/ directory used by multiple AI tools - you can tell Hermes to scan those directories too.</description>
 </item>
 </channel>
 </rss>
