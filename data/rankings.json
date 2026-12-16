@@ -1,7 +1,7 @@
 {
   "version": 1,
   "model": "jev-latest",
-  "classifiedAt": "2026-12-16T03:07:48.402Z",
+  "classifiedAt": "2026-12-16T17:23:25.888Z",
   "policy": "usefulness band, then public popularity, then usefulness score; alphabetical ties; never date",
   "results": {
     "story-solo-building-a-job-site-app-where-the-agent-files-its-own-t": {
@@ -1985,10 +1985,10 @@
       "confidence": 0.55
     },
     "gh-hermes-agent": {
-      "input": "f9c2fa43c7e85189a9cbd72791b16685932c4811ea2d8a31e27d0caebd7a4512",
-      "usefulness": 0.03,
+      "input": "5140e43c0dc8fa6c0109844c95bcb4234ca92a213a39c4c78a06e657d75d5709",
+      "usefulness": 0.04,
       "popularity": "widespread",
-      "confidence": 0.9
+      "confidence": 0.85
     },
     "jev-hermes-newsroom-with-jev-omarchy": {
       "input": "f33df236fb350388c648db1635e94c18475cdccd8e67074b11857c9d7ed37604",
@@ -4193,16 +4193,16 @@
       "confidence": 0.95
     },
     "kit-cc-switch": {
-      "input": "d13cf85a4a3a95ab3df27ece3546b9c993d53b58a2adcffa39b5872b50405da2",
-      "usefulness": 2,
+      "input": "87ca2af90c035d4702b626bfc702092e8b42c9da4b52b351806a03ba2a0d2a8b",
+      "usefulness": 2.05,
       "popularity": "widespread",
       "confidence": 0.52
     },
     "kit-codegraph": {
-      "input": "73a88c9310ba898cf0873cf3aa4f741725ddf2f08b4764f574f373354b1f999c",
-      "usefulness": 2.67,
+      "input": "17ea301a6f169b2d0434c360317971c0baeeb2db66757d9b0a4ee111aadf9256",
+      "usefulness": 2.66,
       "popularity": "widespread",
-      "confidence": 0.57
+      "confidence": 0.56
     },
     "kit-gbrain": {
       "input": "0b0eb6d783a7a4f50b6bc6224a85facf138bcd015874e712a84b2a4cb0c1a9d5",
@@ -4421,44 +4421,44 @@
       "confidence": 0.63
     },
     "skill-superpowers": {
-      "input": "74a46153e14e43753aab4c984204d1e7c5241dbba4eb8a81bd5039efbb23c8f6",
-      "usefulness": 1.69,
+      "input": "fa9c0a2705139512b4fb88006da17c12928b6897d166e0f1c26aa4e2c6104d6e",
+      "usefulness": 1.65,
       "popularity": "widespread",
-      "confidence": 0.36
+      "confidence": 0.41
     },
     "skill-ponytail": {
-      "input": "5d383f838ed3cf5e6c7bfaa5ff2952a20ecffe0d033b3b8ca8ca4e701def8b58",
-      "usefulness": 1.84,
+      "input": "5cfa9b5dd581b0b8e8559d7898994f3ab3b6ce863cb9cc81178ea5c6d4e6d95d",
+      "usefulness": 1.77,
       "popularity": "widespread",
       "confidence": 0.54
     },
     "skill-impeccable": {
-      "input": "a922d8bfcf90206bb2ca4a8ba223e94b695f9363ada68ca7bc53236e5c10105d",
-      "usefulness": 2.11,
+      "input": "4e29bb3bb884993c00e5a7f62f3fd3ed8a139d8244239723a12c386d9de45b97",
+      "usefulness": 2.08,
       "popularity": "widespread",
-      "confidence": 0.54
+      "confidence": 0.55
     },
     "skill-cli-anything": {
-      "input": "b9f367e0b4b5e869d3847a76acf1b73c3230628b78bc73a976465cd02da378ce",
-      "usefulness": 1.74,
+      "input": "66c6d0b222449d4a18bd5380724a7e41c7c10c4dbf80247f7b1400912b66b464",
+      "usefulness": 1.64,
       "popularity": "widespread",
-      "confidence": 0.36
+      "confidence": 0.43
     },
     "kit-caveman": {
-      "input": "27d57f30335216d8f498ad2311f23da4404be0dc1ef684074f7e2e04d8453ad6",
-      "usefulness": 2.04,
+      "input": "448a7d9a2f647ab98bc34146514ad94fe271ff98b871585d23c7fec970db04dc",
+      "usefulness": 2.07,
       "popularity": "widespread",
-      "confidence": 0.56
+      "confidence": 0.55
     },
     "kit-open-design": {
-      "input": "85c6be48e7149805798981001ced6022a5661dec551b9ef3349e2c2d63753fc3",
-      "usefulness": 1.73,
-      "popularity": "strong",
+      "input": "0467195b444962f11f28efb7a9084e7d274bd383663c8c5b2cdee7cf405bd00c",
+      "usefulness": 1.68,
+      "popularity": "widespread",
       "confidence": 0.37
     },
     "kit-unsloth": {
-      "input": "d4e2553f36167a429e796ef260b22ef0026887d067ab98b30c85b91e3fc36900",
-      "usefulness": 1.15,
+      "input": "bc5406db86bfc7330ea06c9d58543e65406fcf451894785f6ba7b4ee8d9ea9e2",
+      "usefulness": 1.18,
       "popularity": "widespread",
       "confidence": 0.68
     },
@@ -6113,8 +6113,8 @@
       "confidence": 0.56
     },
     "integration-rtk-ai-rtk": {
-      "input": "3a572ec95647279a7336cf61007135dd0a17c41576f8a1aa07a39c47fd0a34d2",
-      "usefulness": 1.49,
+      "input": "097aba369ae4e46e55d4d10e3c2934b338c183bb1cde64644a0bbc3e7761e0dd",
+      "usefulness": 1.48,
       "popularity": "widespread",
       "confidence": 0.56
     },
@@ -6125,46 +6125,46 @@
       "confidence": 0.64
     },
     "integration-browser-use-browser-use": {
-      "input": "1fd8f4a101ac9a8aaa7e74897a3f2dd8fa0a8ec74261299f641ac4c037eb291d",
-      "usefulness": 1.44,
+      "input": "a764bf9ca4653ffea8717dc1fb5d63f60628a36c05233a9d0ff0250499352f40",
+      "usefulness": 1.46,
       "popularity": "widespread",
-      "confidence": 0.58
+      "confidence": 0.57
     },
     "integration-affaan-m-ecc": {
-      "input": "d781dec740b81db52b51086893acd1709154386f30750176df2cb24bb2c1f93b",
-      "usefulness": 1.21,
+      "input": "603146fc53d8ff254c844aea592458f6885b351269a1324c6f6f1f60b419a6c8",
+      "usefulness": 1.26,
       "popularity": "widespread",
-      "confidence": 0.75
+      "confidence": 0.7
     },
     "integration-msitarzewski-agency-agents": {
-      "input": "6fef64a849d1aa041c23c4dc6273f64e28ce4bac58256388fea5a61de48a5824",
-      "usefulness": 1.62,
+      "input": "3c6ad48e911b1fe059e9b321d075ed099cf86eb40472150e023ac50f67b947e3",
+      "usefulness": 1.6,
       "popularity": "widespread",
-      "confidence": 0.45
+      "confidence": 0.47
     },
     "integration-graphify-labs-graphify": {
-      "input": "2c9ce652b066ce12721cafb9e88afdb52ab204caba38155f2364984d242f78a1",
-      "usefulness": 1.53,
+      "input": "0e559d9bb90a2278477840c23d32b3b0f3a643aebdd6f7857502a9ad297b0a94",
+      "usefulness": 1.49,
       "popularity": "widespread",
-      "confidence": 0.51
+      "confidence": 0.56
     },
     "integration-alishahryar1-free-claude-code": {
-      "input": "002fcd16bca681609b5ba23c31623fae054023f65943f209854bdf0b60c241f7",
-      "usefulness": 1.16,
+      "input": "ff5430c393b8bcf8328380a8df460837fdf185202ffc7c070fa0559bacdcdff2",
+      "usefulness": 1.13,
       "popularity": "widespread",
-      "confidence": 0.71
+      "confidence": 0.72
     },
     "integration-garrytan-gstack": {
-      "input": "395ebf642acc597f1c4cf5625018ef51c2541772cbd81d02c9b49d96907ac019",
-      "usefulness": 0.63,
+      "input": "6b4aacfa31d4f1d9fbd6a194b119e6a7ace3a7fde99958ccafa33fe15d96cb93",
+      "usefulness": 0.71,
       "popularity": "widespread",
-      "confidence": 0.62
+      "confidence": 0.63
     },
     "integration-multica-ai-multica": {
-      "input": "bb3954ab990fcab093062207b27eea828f35eb6c8165a0ca9bbf780832863526",
-      "usefulness": 1.39,
+      "input": "0ec0d870981328af3685c623ad9684cee49851a094b953c3e5a7d097d1247b77",
+      "usefulness": 1.34,
       "popularity": "widespread",
-      "confidence": 0.62
+      "confidence": 0.65
     },
     "community-report-pbqsovk": {
       "input": "ae6707374c9162b40d93094d77ed6452f8e3e990cb8cb4227521b7c88edce31b",
@@ -6287,10 +6287,10 @@
       "confidence": 0.6
     },
     "review-integration-archify": {
-      "input": "24a62d8f784f98a5bd5662956978147e66a77198c0a2a27d40256e75fb774d6a",
-      "usefulness": 2.43,
+      "input": "c0584daaccf68d57a9a31dbc7bbbaaec44e500de89144df197b7584fd9cd2dbc",
+      "usefulness": 2.45,
       "popularity": "widespread",
-      "confidence": 0.49
+      "confidence": 0.52
     },
     "jev-hermes-skill-loading-halved-with-two-jev-calls-34350927": {
       "input": "32a52bbc4da597bc3b13d6bf02ed4892c0912e19958284b1d60e521c7db06c17",
@@ -7913,100 +7913,100 @@
       "confidence": 0.17
     },
     "skill-pack-anthropic-academy-guide": {
-      "input": "e06414f165ebede6507f3709c9d5f5bce4dcbce7d289ff70d5fa2ba83fe03b18",
-      "usefulness": 1.42,
+      "input": "51f5ff0ffa25a76ae4c393c435df39fcbd3258b8254cda3d55366cb5dbae45fb",
+      "usefulness": 1.41,
       "popularity": "widespread",
-      "confidence": 0.46
+      "confidence": 0.48
     },
     "skill-pack-anthropic-algorithmic-art": {
-      "input": "7f1020e856b6c23590fd09ac317b840fda86133b9861084ab668b4cce4f837b2",
-      "usefulness": 1.26,
+      "input": "d1cfb95f2740b7c3a8e93dc33ad3d6878d65bd67d33981456036edcaddad3842",
+      "usefulness": 1.25,
       "popularity": "widespread",
-      "confidence": 0.62
+      "confidence": 0.65
     },
     "skill-pack-anthropic-brand-guidelines": {
-      "input": "9ec3a35ccf24ee07ebde95cb656f7b2a80e98a7305d99db85afcecc7cf72f3fd",
-      "usefulness": 0.99,
+      "input": "0be2385eb29933a44a80fc31fe1ec8a477aa59c2786576d7a93d7de5f808a3d1",
+      "usefulness": 1.02,
       "popularity": "widespread",
       "confidence": 0.68
     },
     "skill-pack-anthropic-canvas-design": {
-      "input": "ae0d7b0a7f228ddde1ffbbd6843efe754f4119e2239355e7f935ac6274fc0b79",
-      "usefulness": 0.65,
+      "input": "838d966d41bdb87625c112062db6ff834cea2c267071d0212f585838a94eed41",
+      "usefulness": 0.72,
       "popularity": "widespread",
-      "confidence": 0.59
+      "confidence": 0.63
     },
     "skill-pack-anthropic-claude-api": {
-      "input": "0bb94392210fe6c9c478089543f6b5e667ee696ef776d1603235899f3342e808",
-      "usefulness": 0.7,
+      "input": "75a97d677ccf0deaea6c02d8e0659f5aedb6d104983fe434f4762801ca57cce2",
+      "usefulness": 0.73,
       "popularity": "widespread",
-      "confidence": 0.42
+      "confidence": 0.4
     },
     "skill-pack-anthropic-discernment-nudge": {
-      "input": "e8e9bd715879e8a4a6a812b5c115d2706b29ac685f313b8afb13d118ca0b499f",
-      "usefulness": 0.35,
+      "input": "be382b43faf63e324b93f1851dbf4b4dd6e69614d8ba9cba031c57ffa9249d1e",
+      "usefulness": 0.34,
       "popularity": "widespread",
-      "confidence": 0.71
+      "confidence": 0.73
     },
     "skill-pack-anthropic-doc-coauthoring": {
-      "input": "3198cdc5a8c7929fc39f56ae88ad146912c6bf2dc3623d61d181b83ccf522224",
-      "usefulness": 0.96,
-      "popularity": "widespread",
-      "confidence": 0.6
-    },
-    "skill-pack-anthropic-frontend-design": {
-      "input": "7b6db259acd5335ab5973349d1bf67ff4ceb90dad4e56467898ba4e4384cc6ae",
-      "usefulness": 0.6,
-      "popularity": "widespread",
-      "confidence": 0.49
-    },
-    "skill-pack-anthropic-internal-comms": {
-      "input": "3e606f5d5ca9353ca7da050163671db5483f5bcb117e073d1e38c85c88526da2",
-      "usefulness": 1.02,
+      "input": "5db902a012fe06c84faed60611da4bb53f7c82f55867fe04afcea0aef519b12c",
+      "usefulness": 1.06,
       "popularity": "widespread",
       "confidence": 0.62
     },
-    "skill-pack-anthropic-mcp-builder": {
-      "input": "e17c0d4c49dea010c82c612b554985594b66e414734dda7ae8ea75368811de68",
-      "usefulness": 1.2,
+    "skill-pack-anthropic-frontend-design": {
+      "input": "ca102080443b8cc8ff3539fb3a5f32a9c5ec315dc789e9ed6b0af5ed7ab5b13f",
+      "usefulness": 0.55,
       "popularity": "widespread",
-      "confidence": 0.53
+      "confidence": 0.54
+    },
+    "skill-pack-anthropic-internal-comms": {
+      "input": "f06a8ae04732769b79aa8ebb2d9710a011b93696afae826e3acd3aba972dcf92",
+      "usefulness": 1.06,
+      "popularity": "widespread",
+      "confidence": 0.61
+    },
+    "skill-pack-anthropic-mcp-builder": {
+      "input": "498dd5fc335d586c92d9d2fe075b43a87f1bd78407acbe66a6e36f88fd78bc72",
+      "usefulness": 1.18,
+      "popularity": "widespread",
+      "confidence": 0.57
     },
     "skill-pack-anthropic-pptx": {
-      "input": "7672a4c5e72410b482aaefd61d6ed180cfdf39b8f641891fde0492b3e1c38e29",
-      "usefulness": 0.81,
+      "input": "a83488e9c3f0467bb58caa571a45d282a5c6fdfea48064ecb305657ad49c1e90",
+      "usefulness": 0.86,
       "popularity": "widespread",
-      "confidence": 0.56
+      "confidence": 0.57
     },
     "skill-pack-anthropic-skill-creator": {
-      "input": "6bc31a63a91b0e000cd4328a924c4ac5b36c820c09da55a638d1260de2cce9fc",
-      "usefulness": 0.73,
+      "input": "7c7fcd4d0d2a076331a8b58bcce5a4279afa4e378e0f5c5804494da9a4f59cdb",
+      "usefulness": 0.76,
       "popularity": "widespread",
       "confidence": 0.55
     },
     "skill-pack-anthropic-slack-gif-creator": {
-      "input": "1d4d728ae2fad8abb5749757efa20d184938777373023f5f9e5617944ea9c215",
-      "usefulness": 1.18,
+      "input": "1582727080c8f376de2fd9bfc25e9eee9ea7f17dbe7de5bbbffbd5f66062fd52",
+      "usefulness": 1.14,
       "popularity": "widespread",
-      "confidence": 0.61
+      "confidence": 0.62
     },
     "skill-pack-anthropic-theme-factory": {
-      "input": "634e43c0a1e4ed76f70b88fc348bc40e73bbefe4f6d7e049422f780b4042d6c5",
-      "usefulness": 1.2,
+      "input": "64007e13173ed9dc9d83d82157a64ec26181f30edf0c2f0accabc125a9923e56",
+      "usefulness": 1.22,
       "popularity": "widespread",
-      "confidence": 0.63
+      "confidence": 0.64
     },
     "skill-pack-anthropic-web-artifacts-builder": {
-      "input": "dccf9d1b564476963a770c79303e7b8c2348ee90cefdb93211829ae32a5ed9e0",
-      "usefulness": 1.12,
+      "input": "825aad703eaf2afaccd0d37f9f91cbdc032ae2d196e2ac5ffedcade9acb5125c",
+      "usefulness": 1.14,
       "popularity": "widespread",
       "confidence": 0.62
     },
     "skill-pack-anthropic-webapp-testing": {
-      "input": "d30fa76ccc0da6712ec16714d128975beb14a4863e2395f145db23b8b535301f",
-      "usefulness": 1.31,
+      "input": "8c673f344ec735a4ee21ef71eac88cdcee624acf769721a955a66f0d77c95158",
+      "usefulness": 1.33,
       "popularity": "widespread",
-      "confidence": 0.62
+      "confidence": 0.59
     },
     "doc-user-guide-cli-slash-commands": {
       "input": "f8bfec0094ca2eef09d40725f52cd4bb279c4954aee59a40b61847d7bd026c17",
@@ -8081,10 +8081,10 @@
       "confidence": 0.47
     },
     "plugin-community-mem0": {
-      "input": "7f433feb81732f82f072b6c872a07732a490e4987075db7453bc5fa84129250c",
-      "usefulness": 1.63,
+      "input": "a290d69aea9de7eb285b6228ec5351b192eedab4f3a58d7b9eadd987bafd75aa",
+      "usefulness": 1.72,
       "popularity": "widespread",
-      "confidence": 0.45
+      "confidence": 0.48
     },
     "trick-block-tools-until-you-say-go": {
       "input": "edad045b81bfd63b959da74e89305bb59a325030953b0781f44b0fb25401bcad",
