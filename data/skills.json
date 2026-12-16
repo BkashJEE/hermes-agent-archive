@@ -7222,6 +7222,19 @@
       "author": "Nous Research",
       "url": "https://hermes-agent.nousresearch.com/docs/plugins/proof-finder",
       "verifiedAt": "2026-12-11"
+    },
+    {
+      "id": "doc-user-guide-features-skills-repairing-official-optional-skillscopy-anchor-lin",
+      "title": "Repairing official optional skillsCopy Anchor Link",
+      "summary": "Official optional skills (the ones installed with hermes skills install official/...",
+      "detail": "Official optional skills (the ones installed with hermes skills install official/... ) can lose their hub metadata, for example after a manual copy or an install from an older release, so Hermes no longer records them as installed from the official source. hermes skills repair-official fixes that: Copy Text Without --restore the command only repairs metadata. With --restore it replaces skill files, after backing up the copies it replaces.\n\nFrom the official Hermes Agent documentation.",
+      "tags": [
+        "skills",
+        "docs"
+      ],
+      "source": "docs",
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/skills#repairing-official-optional-skills",
+      "date": "2026-12-16"
     }
   ]
 }

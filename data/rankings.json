@@ -1,7 +1,7 @@
 {
   "version": 1,
   "model": "jev-latest",
-  "classifiedAt": "2026-12-16T17:23:25.888Z",
+  "classifiedAt": "2026-12-16T18:19:37.504Z",
   "policy": "usefulness band, then public popularity, then usefulness score; alphabetical ties; never date",
   "results": {
     "story-solo-building-a-job-site-app-where-the-agent-files-its-own-t": {
@@ -10497,6 +10497,24 @@
       "usefulness": 1.54,
       "popularity": "unknown",
       "confidence": 0.47
+    },
+    "doc-guides-run-nemotron-3-ultra-free-option-b-nvidia-buildcopy-anchor-link": {
+      "input": "13a6a412cf02c7a2bc990c2cc6ba92929deb2b8be115fc9cafb81f0c965f3bb2",
+      "usefulness": 1.51,
+      "popularity": "unknown",
+      "confidence": 0.43
+    },
+    "doc-user-guide-features-skills-repairing-official-optional-skillscopy-anchor-lin": {
+      "input": "1225f42d4a333657917fc03891740350ee5d3412eda08696f46b36e3350a7cd4",
+      "usefulness": 2.56,
+      "popularity": "unknown",
+      "confidence": 0.57
+    },
+    "release-v1-0-5": {
+      "input": "6fc2e5994513df1e215191ef22409cbc42bb9aeb57117456f2dabce5f5651846",
+      "usefulness": 0.54,
+      "popularity": "unknown",
+      "confidence": 0.56
     }
   }
 }

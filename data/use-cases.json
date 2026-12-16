@@ -8782,6 +8782,24 @@
       "url": "https://news.ycombinator.com/item?id=50901800",
       "author": "eaglecai",
       "date": "2026-12-15"
+    },
+    {
+      "id": "doc-guides-run-nemotron-3-ultra-free-option-b-nvidia-buildcopy-anchor-link",
+      "title": "Option B — NVIDIA BuildCopy Anchor Link",
+      "summary": "Create an API key at build.nvidia.com/settings/api-keys and add it to ~/.hermes/.env : Copy Text Then run: Copy Text To make it your default, run hermes model , choose NVIDIA NIM , and se…",
+      "detail": "Create an API key at build.nvidia.com/settings/api-keys and add it to ~/.hermes/.env : Copy Text Then run: Copy Text To make it your default, run hermes model , choose NVIDIA NIM , and select the model. See NVIDIA NIM for local and on-premises NIM endpoints.\n\nFrom the official Hermes Agent documentation.",
+      "tags": [
+        "nemotron",
+        "models",
+        "guide",
+        "docs"
+      ],
+      "source": "docs",
+      "url": "https://hermes-agent.nousresearch.com/docs/guides/run-nemotron-3-ultra-free#option-b--nvidia-build",
+      "date": "2026-12-16",
+      "uses": [
+        "cli-hermes-model"
+      ]
     }
   ]
 }
