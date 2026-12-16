@@ -7,6 +7,14 @@
 <description>Sourced Hermes Agent workflows, prompts, skills and projects, as they are added. Dates are arrival dates.</description>
 <language>en</language>
 <item>
+<title>This is exactly the gap Goofy Tiger for Hermes Agent targets: run the open-source Hermes Agent…</title>
+<link>https://hermes-agent-archive.vercel.app/entry/hn-50901800</link>
+<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/hn-50901800</guid>
+<pubDate>Wed, 16 Dec 2026 12:00:00 GMT</pubDate>
+<category>Use Cases</category>
+<description>This is exactly the gap Goofy Tiger for Hermes Agent targets: run the open-source Hermes Agent directly on your Android phone—no cloud server, no VPS, no command line, and no…</description>
+</item>
+<item>
 <title>I used glm 5.3 flash to contact my 3 Congress creatures via Hermes agent</title>
 <link>https://hermes-agent-archive.vercel.app/entry/hn-50898242</link>
 <guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/hn-50898242</guid>
@@ -477,14 +485,6 @@
 <pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
 <category>Skills</category>
 <description>If you maintain skills outside of Hermes - for example, a shared ~/.agents/skills/ directory used by multiple AI tools - you can tell Hermes to scan those directories too.</description>
-</item>
-<item>
-<title>How it worksCopy Anchor Link</title>
-<link>https://hermes-agent-archive.vercel.app/entry/doc-user-guide-features-skills-how-it-workscopy-anchor-link</link>
-<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/doc-user-guide-features-skills-how-it-workscopy-anchor-link</guid>
-<pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
-<category>Skills</category>
-<description>Create locally, update in place : New agent-created skills are written to ~/.hermes/skills/ (or skills.create_dir when configured - see below).</description>
 </item>
 </channel>
 </rss>

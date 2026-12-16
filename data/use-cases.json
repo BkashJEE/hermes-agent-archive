@@ -1,6 +1,6 @@
 {
   "note": "Imported from https://hermes-agent.nousresearch.com/docs/user-stories by scripts/import-hermes-stories.mjs. Every entry is a real post quoted and attributed on that page; the headline, quote, author and link are as published. Entries are merged, never replaced — nothing already archived is removed by a re-import.",
-  "importedAt": "2026-12-15T03:59:40.284Z",
+  "importedAt": "2026-12-16T03:07:43.718Z",
   "items": [
     {
       "id": "story-solo-building-a-job-site-app-where-the-agent-files-its-own-t",
@@ -8768,6 +8768,20 @@
       "url": "https://news.ycombinator.com/item?id=50895973",
       "author": "sksum",
       "date": "2026-12-14"
+    },
+    {
+      "id": "hn-50901800",
+      "title": "This is exactly the gap Goofy Tiger for Hermes Agent targets: run the open-source Hermes Agent…",
+      "summary": "This is exactly the gap Goofy Tiger for Hermes Agent targets: run the open-source Hermes Agent directly on your Android phone—no cloud server, no VPS, no command line, and no…",
+      "detail": "This is exactly the gap Goofy Tiger for Hermes Agent targets: run the open-source Hermes Agent directly on your Android phone—no cloud server, no VPS, no command line, and no API key required to get started. It runs a PRoot Ubuntu sandbox inside the app (no root), Android 8.0+ arm64. Built on the MIT-licensed Hermes Agent; independent product, not affiliated with or endorsed by Nous Research. https://play.google.com/store/apps/details?id=com.hermes.ins... — chmake.com — eagle cai\n\n— eaglecai, 2026-12-15, in the Hacker News thread “Ask HN: Why is there no open, agent-native phone OS yet?”.",
+      "tags": [
+        "user-story",
+        "hn-comment"
+      ],
+      "source": "hn",
+      "url": "https://news.ycombinator.com/item?id=50901800",
+      "author": "eaglecai",
+      "date": "2026-12-15"
     }
   ]
 }
