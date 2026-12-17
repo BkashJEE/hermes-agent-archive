@@ -7,6 +7,14 @@
 <description>Sourced Hermes Agent workflows, prompts, skills and projects, as they are added. Dates are arrival dates.</description>
 <language>en</language>
 <item>
+<title>Hermes Agent v1.0.6</title>
+<link>https://hermes-agent-archive.vercel.app/entry/release-v1-0-6</link>
+<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/release-v1-0-6</guid>
+<pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
+<category>Releases</category>
+<description>Mobile push notifications on Hermes Cloud</description>
+</item>
+<item>
 <title>This is exactly the gap Goofy Tiger for Hermes Agent targets: run the open-source Hermes Agent…</title>
 <link>https://hermes-agent-archive.vercel.app/entry/hn-50901800</link>
 <guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/hn-50901800</guid>
@@ -477,14 +485,6 @@
 <pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
 <category>Skills</category>
 <description>Skills can declare required environment variables without disappearing from discovery: Copy Text When a missing value is encountered, Hermes asks for it securely only when the skill is ac…</description>
-</item>
-<item>
-<title>Skill Config SettingsCopy Anchor Link</title>
-<link>https://hermes-agent-archive.vercel.app/entry/doc-user-guide-features-skills-skill-config-settingscopy-anchor-link</link>
-<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/doc-user-guide-features-skills-skill-config-settingscopy-anchor-link</guid>
-<pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
-<category>Skills</category>
-<description>Skills can also declare non-secret config settings (paths, preferences) stored in config.yaml : Copy Text Settings are stored under skills.config in your config.yaml.</description>
 </item>
 </channel>
 </rss>
