@@ -1,6 +1,6 @@
 {
   "note": "Imported from https://hermes-agent.nousresearch.com/docs/user-stories by scripts/import-hermes-stories.mjs. Every entry is a real post quoted and attributed on that page; the headline, quote, author and link are as published. Entries are merged, never replaced — nothing already archived is removed by a re-import.",
-  "importedAt": "2026-12-16T03:07:43.718Z",
+  "importedAt": "2026-12-18T14:20:00.591Z",
   "items": [
     {
       "id": "story-solo-building-a-job-site-app-where-the-agent-files-its-own-t",
@@ -8800,6 +8800,20 @@
       "uses": [
         "cli-hermes-model"
       ]
+    },
+    {
+      "id": "hn-50940274",
+      "title": "To be specific about what I use Hermes for, though, I actually just installed Gentoo over this…",
+      "summary": "I haven't really gotten into using Hermes through a chat gateway like Matrix or Discord or Telegram or anything. I have mostly just been using the desktop and now the mobile…",
+      "detail": "I haven't really gotten into using Hermes through a chat gateway like Matrix or Discord or Telegram or anything. I have mostly just been using the desktop and now the mobile app. Coming from Pi, I feel like the desktop and mobile applications present the paradigm of Hermes in a much better way than other channels. I feel like other channels are a way to piggyback on the functionality in ways that may make it easier to access, but I don't think that that's a good way to use Hermes as a primary interface, or at least as a way to learn Hermes.\n\nI find that Hermes complements Pi well in the sense that I just kind of treated Pi as an English REPL for my system, and Hermes is something that I treat as an autonomous agent that does its own things based on what I've told it to do in the past. I treat Pi more like a tool and Hermes more like an assistant.\n\nTo be specific about what I use Hermes for, though, I actually just installed Gentoo over this weekend entirely through Hermes, so now it knows everything about my system configuration. I use it for pretty much all of my system-level interactions and have it do all of my system management. I'm having it keep track of my system and how I use it and trying to optimize things for my use cases. I use it for general system debugging because it is able to know a whole lot about my system by default in any context. I don't have to explain what tools I'm using in context files that I give it. It just knows from everything that it's done already. My current Gentoo installation is actually one of the least jank Linux installs that I've ever done. Every time I bump into a rough edge that I don't really like about my system, I just tell it to my Hermes agent, and it's able to resolve it and make it nicer.\n\nI have it automate tasks that I find I have trouble doing myself. For example, doing things like keeping track of my time for time cards and giving me a specific breakdown at the end of every day for what I worked on that day. I've given it the resources to look at what I actually did throughout the day and give me a breakdown of the hours that I worked on things.\n\nI also have it set up on my server, and I have it watching my services and system health, and it's able to tell me about things that go wrong. Obviously, there's other tooling that I could use for this instead, but this gives me a simple interface that I don't have to worry about parsing data myself.\n\n— Zambyte, 2026-12-17, in the Hacker News thread “Goodbye Electron: Native desktop and web on Rune”.",
+      "tags": [
+        "user-story",
+        "hn-comment"
+      ],
+      "source": "hn",
+      "url": "https://news.ycombinator.com/item?id=50940274",
+      "author": "Zambyte",
+      "date": "2026-12-17"
     }
   ]
 }
