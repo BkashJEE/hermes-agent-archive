@@ -7,6 +7,22 @@
 <description>Sourced Hermes Agent workflows, prompts, skills and projects, as they are added. Dates are arrival dates.</description>
 <language>en</language>
 <item>
+<title>To be specific about what I use Hermes for, though, I actually just installed Gentoo over this…</title>
+<link>https://hermes-agent-archive.vercel.app/entry/hn-50940274</link>
+<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/hn-50940274</guid>
+<pubDate>Fri, 18 Dec 2026 12:00:00 GMT</pubDate>
+<category>Use Cases</category>
+<description>I haven&#39;t really gotten into using Hermes through a chat gateway like Matrix or Discord or Telegram or anything. I have mostly just been using the desktop and now the mobile…</description>
+</item>
+<item>
+<title>Hermes Agent v1.0.7</title>
+<link>https://hermes-agent-archive.vercel.app/entry/release-v1-0-7</link>
+<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/release-v1-0-7</guid>
+<pubDate>Fri, 18 Dec 2026 12:00:00 GMT</pubDate>
+<category>Releases</category>
+<description>Patch release. This tag rolls up the 148 PRs merged since v1.0.6 into a stable release for every channel: the desktop apps (macOS .dmg/.zip, Windows installers, Linux AppImages), the Microsoft Store app, the CLI,…</description>
+</item>
+<item>
 <title>Hermes Agent v1.0.6</title>
 <link>https://hermes-agent-archive.vercel.app/entry/release-v1-0-6</link>
 <guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/release-v1-0-6</guid>
@@ -469,22 +485,6 @@
 <pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
 <category>Skills</category>
 <description>Sometimes you want the opposite of inline preview: you want the file delivered as a downloadable attachment, not a re-compressed image bubble.</description>
-</item>
-<item>
-<title>Conditional Activation (Fallback Skills)Copy Anchor Link</title>
-<link>https://hermes-agent-archive.vercel.app/entry/doc-user-guide-features-skills-conditional-activation-fallback-skills-copy-ancho</link>
-<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/doc-user-guide-features-skills-conditional-activation-fallback-skills-copy-ancho</guid>
-<pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
-<category>Skills</category>
-<description>Skills can automatically show or hide themselves based on which tools are available in the current session.</description>
-</item>
-<item>
-<title>Secure Setup on LoadCopy Anchor Link</title>
-<link>https://hermes-agent-archive.vercel.app/entry/doc-user-guide-features-skills-secure-setup-on-loadcopy-anchor-link</link>
-<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/doc-user-guide-features-skills-secure-setup-on-loadcopy-anchor-link</guid>
-<pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
-<category>Skills</category>
-<description>Skills can declare required environment variables without disappearing from discovery: Copy Text When a missing value is encountered, Hermes asks for it securely only when the skill is ac…</description>
 </item>
 </channel>
 </rss>
