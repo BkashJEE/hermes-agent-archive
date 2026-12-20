@@ -7,6 +7,14 @@
 <description>Sourced Hermes Agent workflows, prompts, skills and projects, as they are added. Dates are arrival dates.</description>
 <language>en</language>
 <item>
+<title>Hermes Agent v1.0.8</title>
+<link>https://hermes-agent-archive.vercel.app/entry/release-v1-0-8</link>
+<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/release-v1-0-8</guid>
+<pubDate>Sun, 20 Dec 2026 12:00:00 GMT</pubDate>
+<category>Releases</category>
+<description>This patch rolls up 416 PRs merged since v1.0.7 for the CLI, desktop apps, Microsoft Store, Docker and Hermes Cloud. Full curated notes follow in v1.1.0.</description>
+</item>
+<item>
 <title>To be specific about what I use Hermes for, though, I actually just installed Gentoo over this…</title>
 <link>https://hermes-agent-archive.vercel.app/entry/hn-50940274</link>
 <guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/hn-50940274</guid>
@@ -477,14 +485,6 @@
 <pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
 <category>Skills</category>
 <description>When a skill response (or any agent response) includes a bare absolute path to a media file - for example /home/user/screenshots/diagram.png - the gateway auto-detects it, strips it from…</description>
-</item>
-<item>
-<title>Forcing document-style delivery: [[as_document]]Copy Anchor Link</title>
-<link>https://hermes-agent-archive.vercel.app/entry/doc-user-guide-features-skills-forcing-document-style-delivery-as-document-copy-</link>
-<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/doc-user-guide-features-skills-forcing-document-style-delivery-as-document-copy-</guid>
-<pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
-<category>Skills</category>
-<description>Sometimes you want the opposite of inline preview: you want the file delivered as a downloadable attachment, not a re-compressed image bubble.</description>
 </item>
 </channel>
 </rss>
