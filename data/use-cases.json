@@ -1,6 +1,6 @@
 {
   "note": "Imported from https://hermes-agent.nousresearch.com/docs/user-stories by scripts/import-hermes-stories.mjs. Every entry is a real post quoted and attributed on that page; the headline, quote, author and link are as published. Entries are merged, never replaced — nothing already archived is removed by a re-import.",
-  "importedAt": "2026-12-18T14:20:00.591Z",
+  "importedAt": "2026-12-22T15:16:19.925Z",
   "items": [
     {
       "id": "story-solo-building-a-job-site-app-where-the-agent-files-its-own-t",
@@ -8814,6 +8814,24 @@
       "url": "https://news.ycombinator.com/item?id=50940274",
       "author": "Zambyte",
       "date": "2026-12-17"
+    },
+    {
+      "id": "hn-51004697",
+      "title": "Show HN: Hermes Radar – what's new in the Hermes Agent ecosystem",
+      "summary": "I've found it hard to keep track of all the new things being created in the Hermes Agent [1] ecosystem, so I let a solution be created: hermesradar.io\n\nIt pulls from GitHub,…",
+      "detail": "I've found it hard to keep track of all the new things being created in the Hermes Agent [1] ecosystem, so I let a solution be created: hermesradar.io\n\nIt pulls from GitHub, r/hermesagent and HN, and ranks projects by stars and how fast they're growing. This isn't affiliated with Nous, just a side-project.\n\nNow the really cool part imo is that you can install this as a skill in Hermes and then ask your agent about what cool new things are available now without you having to be in-the-loop all the time.\n\nhermes skills install https://hermesradar.io/skill/SKILL.md\n\n(You can also prompt for some proactivity of course and have it suggest cool things based on what you might be interested in!)\n\nFeedback is appreciated! :)\n\n[1] https://hermesagent.com\n\n— dev213, 2026-12-22, posted to Hacker News.",
+      "tags": [
+        "user-story",
+        "hn-story"
+      ],
+      "source": "hn",
+      "url": "https://news.ycombinator.com/item?id=51004697",
+      "author": "dev213",
+      "date": "2026-12-22",
+      "uses": [
+        "cli-hermes-skills",
+        "review-commands-install-an-official-optional-skill-from-the-hub"
+      ]
     }
   ]
 }
