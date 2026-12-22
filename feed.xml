@@ -7,6 +7,14 @@
 <description>Sourced Hermes Agent workflows, prompts, skills and projects, as they are added. Dates are arrival dates.</description>
 <language>en</language>
 <item>
+<title>Show HN: Hermes Radar – what&#39;s new in the Hermes Agent ecosystem</title>
+<link>https://hermes-agent-archive.vercel.app/entry/hn-51004697</link>
+<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/hn-51004697</guid>
+<pubDate>Tue, 22 Dec 2026 12:00:00 GMT</pubDate>
+<category>Use Cases</category>
+<description>I&#39;ve found it hard to keep track of all the new things being created in the Hermes Agent [1] ecosystem, so I let a solution be created: hermesradar.io It pulls from GitHub,…</description>
+</item>
+<item>
 <title>Hermes Agent v1.0.8</title>
 <link>https://hermes-agent-archive.vercel.app/entry/release-v1-0-8</link>
 <guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/release-v1-0-8</guid>
@@ -477,14 +485,6 @@
 <pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
 <category>Skills</category>
 <description>Skills can restrict themselves to specific operating systems using the platforms field: Value Matches macos macOS (Darwin) linux Linux windows Windows Copy Text When set, the skill is aut…</description>
-</item>
-<item>
-<title>Skill output and media deliveryCopy Anchor Link</title>
-<link>https://hermes-agent-archive.vercel.app/entry/doc-user-guide-features-skills-skill-output-and-media-deliverycopy-anchor-link</link>
-<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/doc-user-guide-features-skills-skill-output-and-media-deliverycopy-anchor-link</guid>
-<pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
-<category>Skills</category>
-<description>When a skill response (or any agent response) includes a bare absolute path to a media file - for example /home/user/screenshots/diagram.png - the gateway auto-detects it, strips it from…</description>
 </item>
 </channel>
 </rss>
