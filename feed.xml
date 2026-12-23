@@ -7,6 +7,22 @@
 <description>Sourced Hermes Agent workflows, prompts, skills and projects, as they are added. Dates are arrival dates.</description>
 <language>en</language>
 <item>
+<title>Yesterday I asked it to start a new download through Prowlrr - this essentially means doing a…</title>
+<link>https://hermes-agent-archive.vercel.app/entry/hn-51021794</link>
+<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/hn-51021794</guid>
+<pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
+<category>Use Cases</category>
+<description>Strangely, I have a self-hosted Hermes agent, and I&#39;m usually using DeepSeek V4 Flash 1214. Yesterday I asked it to start a new download through Prowlrr - this essentially…</description>
+</item>
+<item>
+<title>I chat with Hermes via Slack, and review the PRs that it assembles via GitHub web UI</title>
+<link>https://hermes-agent-archive.vercel.app/entry/hn-51013846</link>
+<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/hn-51013846</guid>
+<pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
+<category>Use Cases</category>
+<description>Not a recent move, but I use a mix of: Codex(normal subscription Astra 6.3) Cursor(heavier subscription, Gemini 4 Neon or &quot;Auto&quot;, with an OpenRouter key for special cases or…</description>
+</item>
+<item>
 <title>Show HN: Hermes Radar – what&#39;s new in the Hermes Agent ecosystem</title>
 <link>https://hermes-agent-archive.vercel.app/entry/hn-51004697</link>
 <guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/hn-51004697</guid>
@@ -469,22 +485,6 @@
 <pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
 <category>Skills</category>
 <description>When the source is a book, a stack of papers, a spec, or a large docs folder, the agent doesn&#39;t cram it into one file or reduce it to a lossy summary.</description>
-</item>
-<item>
-<title>Skills added during a conversationCopy Anchor Link</title>
-<link>https://hermes-agent-archive.vercel.app/entry/doc-user-guide-features-skills-skills-added-during-a-conversationcopy-anchor-lin</link>
-<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/doc-user-guide-features-skills-skills-added-during-a-conversationcopy-anchor-lin</guid>
-<pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
-<category>Skills</category>
-<description>The list of skills the agent picks from is part of the conversation&#39;s system prompt, which stays fixed so the provider&#39;s prompt cache keeps working.</description>
-</item>
-<item>
-<title>Platform-Specific SkillsCopy Anchor Link</title>
-<link>https://hermes-agent-archive.vercel.app/entry/doc-user-guide-features-skills-platform-specific-skillscopy-anchor-link</link>
-<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/doc-user-guide-features-skills-platform-specific-skillscopy-anchor-link</guid>
-<pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
-<category>Skills</category>
-<description>Skills can restrict themselves to specific operating systems using the platforms field: Value Matches macos macOS (Darwin) linux Linux windows Windows Copy Text When set, the skill is aut…</description>
 </item>
 </channel>
 </rss>
