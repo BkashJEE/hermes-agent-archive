@@ -2,6 +2,19 @@
   "note": "Imported from the NousResearch/hermes-agent GitHub releases by scripts/import-hermes-releases.mjs. One card per published release; the summary and detail are the opening of the official notes, linked in full. Entries are merged, never replaced.",
   "items": [
     {
+      "id": "release-v1-1-0",
+      "title": "Hermes Agent v1.1.0 — The Marquee Release",
+      "summary": "The Marquee Release. v1.0 put Hermes on Olympus. v1.1 puts you and what you make on the marquee. The headline is video you can direct, starring the people and objects you choose. Beside it are the first beta of a real…",
+      "detail": "The Marquee Release. v1.0 put Hermes on Olympus. v1.1 puts you and what you make on the marquee. The headline is video you can direct, starring the people and objects you choose. Beside it are the first beta of a real Python SDK for plugins, and computer use that plans several steps at a time instead of stopping before every click. Voice Chat answers in a second or two, long chats stop pausing to compact, and a dropped connection no longer costs you the work in progress. This release rolls up and fully documents the v1.0.1–v1.0.8 patch tags.\n\nDesktop downloads\n\n| Platform | Installer |\n|---|---|\n| macOS · Apple Silicon | [Download](https://hermes-assets.nousresearch.com/releases/tag/rc.2-v1.1.0/HermesBundled-1.1.0-mac-arm64.dmg) |\n| Windows · Universal | [Download](https://hermes-assets.nousresearch.com/releases/tag/rc.2-v1.1.0/HermesBundled-2026.8563.939.0-win.msixbundle) |\n| Windows · x64 | [Download](https://hermes-assets.nousresearch.com/releases/tag/rc.2-v1.1.0/HermesBundled-1.1.0-win-x64.msixbundle) |\n| Windows · ARM64 | [Download](https://hermes-assets.nousresearch.com/releases/tag/rc.2-v1.1.0/HermesBundled-1.1.0-win-arm64.msixbundle) |\n| Linux · x64 | [Download](https://hermes-assets.nousresearch.com/releases/tag/rc.2-v1.1.0/HermesBundled-1.1.0-linux-x86_64.AppImage) |\n| Linux · ARM64 | [Download](https://hermes-assets.nousresearch.com/releases/tag/rc.2-v1.1.0/HermesBundled-1.1.0-linux-arm64.AppImage) |\n\n---\n\n✨ Highlights\n\n…\n\nFull release notes: https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.0",
+      "tags": [
+        "release"
+      ],
+      "source": "github",
+      "author": "Nous Research",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.0",
+      "date": "2026-12-23"
+    },
+    {
       "id": "release-v1-0-8",
       "title": "Hermes Agent v1.0.8",
       "summary": "This patch rolls up 416 PRs merged since v1.0.7 for the CLI, desktop apps, Microsoft Store, Docker and Hermes Cloud. Full curated notes follow in v1.1.0.",

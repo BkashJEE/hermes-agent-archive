@@ -1,6 +1,6 @@
 {
   "note": "Imported from https://hermes-agent.nousresearch.com/docs/user-stories by scripts/import-hermes-stories.mjs. Every entry is a real post quoted and attributed on that page; the headline, quote, author and link are as published. Entries are merged, never replaced — nothing already archived is removed by a re-import.",
-  "importedAt": "2026-12-22T15:16:19.925Z",
+  "importedAt": "2026-12-24T15:05:03.850Z",
   "items": [
     {
       "id": "story-solo-building-a-job-site-app-where-the-agent-files-its-own-t",
@@ -8831,6 +8831,38 @@
       "uses": [
         "cli-hermes-skills",
         "review-commands-install-an-official-optional-skill-from-the-hub"
+      ]
+    },
+    {
+      "id": "hn-51021794",
+      "title": "Yesterday I asked it to start a new download through Prowlrr - this essentially means doing a…",
+      "summary": "Strangely, I have a self-hosted Hermes agent, and I'm usually using DeepSeek V4 Flash 1214. Yesterday I asked it to start a new download through Prowlrr - this essentially…",
+      "detail": "Strangely, I have a self-hosted Hermes agent, and I'm usually using DeepSeek V4 Flash 1214. Yesterday I asked it to start a new download through Prowlrr - this essentially means doing a couple of HTTP calls to a self-hosted service (Prowlrr) that automatically searches for torrents and adds them to a self-hosted torrent client.\n\nIt refused. It told me that despite that all the infrastructure is already there, it can't help me downloading materials because it might be illegal.\n\nThis was DeepSeek. I was very surprised.\n\nKimi did it in the end.\n\n— sz4kerto, 2026-12-23, in the Hacker News thread “Tell HN: Claude is stopping my everything”.",
+      "tags": [
+        "user-story",
+        "hn-comment"
+      ],
+      "source": "hn",
+      "url": "https://news.ycombinator.com/item?id=51021794",
+      "author": "sz4kerto",
+      "date": "2026-12-23"
+    },
+    {
+      "id": "hn-51013846",
+      "title": "I chat with Hermes via Slack, and review the PRs that it assembles via GitHub web UI",
+      "summary": "Not a recent move, but I use a mix of:\n\nCodex(normal subscription Astra 6.3)\n\nCursor(heavier subscription, Gemini 4 Neon or \"Auto\", with an OpenRouter key for special cases or…",
+      "detail": "Not a recent move, but I use a mix of:\n\nCodex(normal subscription Astra 6.3)\n\nCursor(heavier subscription, Gemini 4 Neon or \"Auto\", with an OpenRouter key for special cases or trying new models).\n\nI mostly interact with the CLI for those IDEs through a Hermes agent which itself runs on a local LLM running on DGX Sparks. I chat with Hermes via Slack, and review the PRs that it assembles via GitHub web UI.\n\n— largbae, 2026-12-22, in the Hacker News thread “Ask HN: Where did you move to from Claude Code”.",
+      "tags": [
+        "user-story",
+        "hn-comment"
+      ],
+      "source": "hn",
+      "url": "https://news.ycombinator.com/item?id=51013846",
+      "author": "largbae",
+      "date": "2026-12-22",
+      "uses": [
+        "skill-bundled-autonomous-ai-agents-claude-code",
+        "skill-bundled-autonomous-ai-agents-codex"
       ]
     }
   ]

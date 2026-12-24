@@ -1,7 +1,7 @@
 {
   "version": 1,
   "model": "jev-latest",
-  "classifiedAt": "2026-12-24T14:03:03.307Z",
+  "classifiedAt": "2026-12-24T15:05:09.041Z",
   "policy": "usefulness band, then public popularity, then usefulness score; alphabetical ties; never date",
   "results": {
     "story-solo-building-a-job-site-app-where-the-agent-files-its-own-t": {
@@ -10545,6 +10545,36 @@
       "usefulness": 1.84,
       "popularity": "unknown",
       "confidence": 0.52
+    },
+    "hn-51021794": {
+      "input": "6360437f07b2b073cf94d3dc8959e8dd458ba851072f26f8e8e3fdd99d0d5aaa",
+      "usefulness": 0.5,
+      "popularity": "unknown",
+      "confidence": 0.58
+    },
+    "hn-51013846": {
+      "input": "180ec12348bea78c6638675b662739bdb9eac9dfecb79a0dffaba20ae5c94ded",
+      "usefulness": 1.49,
+      "popularity": "unknown",
+      "confidence": 0.54
+    },
+    "doc-user-guide-features-skills-common-commandscopy-anchor-link": {
+      "input": "baf6a86c8d19e5d4fb2967cc434dedbccacd548afc78930f9649dbf1f7a06dfc",
+      "usefulness": 2.06,
+      "popularity": "unknown",
+      "confidence": 0.51
+    },
+    "doc-user-guide-features-skills-revoked-skillscopy-anchor-link": {
+      "input": "523b798f2671c5a9365b4217db9845c838bccfc6c9205b17320956883881ee87",
+      "usefulness": 2.52,
+      "popularity": "unknown",
+      "confidence": 0.36
+    },
+    "release-v1-1-0": {
+      "input": "9d61be68e3065796a6e30e16a3fcabf8071368b81d091bf1bd9d8f799da8c8a5",
+      "usefulness": 0.31,
+      "popularity": "unknown",
+      "confidence": 0.74
     }
   }
 }
