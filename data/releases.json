@@ -2,6 +2,19 @@
   "note": "Imported from the NousResearch/hermes-agent GitHub releases by scripts/import-hermes-releases.mjs. One card per published release; the summary and detail are the opening of the official notes, linked in full. Entries are merged, never replaced.",
   "items": [
     {
+      "id": "release-v1-1-1",
+      "title": "Hermes Agent v1.1.1",
+      "summary": "Patch release. It fixes sign-in for the Hermes Mobile apps against a v1.1.0 gateway, and rolls up the 45 PRs merged since v1.1.0 for every channel: the desktop apps (macOS .dmg/.zip, Windows installers, Linux…",
+      "detail": "Patch release. It fixes sign-in for the Hermes Mobile apps against a v1.1.0 gateway, and rolls up the 45 PRs merged since v1.1.0 for every channel: the desktop apps (macOS .dmg/.zip, Windows installers, Linux AppImages), the Microsoft Store app, the CLI, Docker and Hermes Cloud. Full curated notes for this window ship with v1.2.0.\n\nDesktop downloads\n\n| Platform | Installer |\n|---|---|\n| macOS · Apple Silicon | [Download](https://hermes-assets.nousresearch.com/releases/tag/rc.1-v1.1.1/HermesBundled-1.1.1-mac-arm64.dmg) |\n| Windows · Universal | [Download](https://hermes-assets.nousresearch.com/releases/tag/rc.1-v1.1.1/HermesBundled-2026.8587.2368.0-win.msixbundle) |\n| Windows · x64 | [Download](https://hermes-assets.nousresearch.com/releases/tag/rc.1-v1.1.1/HermesBundled-1.1.1-win-x64.msixbundle) |\n| Windows · ARM64 | [Download](https://hermes-assets.nousresearch.com/releases/tag/rc.1-v1.1.1/HermesBundled-1.1.1-win-arm64.msixbundle) |\n| Linux · x64 | [Download](https://hermes-assets.nousresearch.com/releases/tag/rc.1-v1.1.1/HermesBundled-1.1.1-linux-x86_64.AppImage) |\n| Linux · ARM64 | [Download](https://hermes-assets.nousresearch.com/releases/tag/rc.1-v1.1.1/HermesBundled-1.1.1-linux-arm64.AppImage) |\n\nMobile sign-in fix\n\nWho was affected: anyone using the released Hermes Mobile apps with a gateway on v1.1.0. Android failed at sign-in, and iOS got stuck once its first access token expired.\n\nWhat to do: update the gateway to v1.1.1. Installed mobile apps then work again without an app update.\n\n…\n\nFull release notes: https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.1",
+      "tags": [
+        "release"
+      ],
+      "source": "github",
+      "author": "Nous Research",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.1",
+      "date": "2026-12-24"
+    },
+    {
       "id": "release-v1-1-0",
       "title": "Hermes Agent v1.1.0 — The Marquee Release",
       "summary": "The Marquee Release. v1.0 put Hermes on Olympus. v1.1 puts you and what you make on the marquee. The headline is video you can direct, starring the people and objects you choose. Beside it are the first beta of a real…",

@@ -7,6 +7,14 @@
 <description>Sourced Hermes Agent workflows, prompts, skills and projects, as they are added. Dates are arrival dates.</description>
 <language>en</language>
 <item>
+<title>Hermes Agent v1.1.1</title>
+<link>https://hermes-agent-archive.vercel.app/entry/release-v1-1-1</link>
+<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/release-v1-1-1</guid>
+<pubDate>Fri, 25 Dec 2026 12:00:00 GMT</pubDate>
+<category>Releases</category>
+<description>Patch release. It fixes sign-in for the Hermes Mobile apps against a v1.1.0 gateway, and rolls up the 45 PRs merged since v1.1.0 for every channel: the desktop apps (macOS .dmg/.zip, Windows installers, Linux…</description>
+</item>
+<item>
 <title>Yesterday I asked it to start a new download through Prowlrr - this essentially means doing a…</title>
 <link>https://hermes-agent-archive.vercel.app/entry/hn-51021794</link>
 <guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/hn-51021794</guid>
@@ -477,14 +485,6 @@
 <pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
 <category>Skills</category>
 <description>Skill cards on the Hermes Marketplace have an Install in Hermes button that opens one of these links.</description>
-</item>
-<item>
-<title>Starting with a blank slateCopy Anchor Link</title>
-<link>https://hermes-agent-archive.vercel.app/entry/doc-user-guide-features-skills-starting-with-a-blank-slatecopy-anchor-link</link>
-<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/doc-user-guide-features-skills-starting-with-a-blank-slatecopy-anchor-link</guid>
-<pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
-<category>Skills</category>
-<description>By default every agent is seeded with the bundled skill catalog, and each hermes update adds any newly bundled skills.</description>
 </item>
 </channel>
 </rss>
