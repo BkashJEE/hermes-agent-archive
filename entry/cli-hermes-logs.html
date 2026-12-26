@@ -5,19 +5,19 @@
 <meta name="color-scheme" content="dark light">
 <script>/* Colour scheme before first paint: a stored choice wins, otherwise the system's. Same snippet on every page, so the archive looks the same from one page to the next. */(function(){try{var s=localStorage.getItem('hermes-scheme');if(s==='light'||s==='dark')document.documentElement.dataset.scheme=s;var t=localStorage.getItem('ha-theme');if(t==='broadsheet')document.documentElement.dataset.theme=t;}catch(e){}})();</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>hermes logs · Hermes Agent Archive</title>
-<meta name="description" content="View, tail, and filter agent/gateway/error log files.">
+<title>Where are Hermes logs and how do I read them? · Hermes Agent Archive</title>
+<meta name="description" content="Logs live in ~/.hermes/logs/. Use hermes logs to view or follow them: agent, errors, gateway, mcp, or update, depending on the problem you hit.">
 <link rel="canonical" href="https://hermes-agent-archive.vercel.app/entry/cli-hermes-logs">
 <meta property="og:type" content="article">
-<meta property="og:title" content="hermes logs">
-<meta property="og:description" content="View, tail, and filter agent/gateway/error log files.">
+<meta property="og:title" content="Where are Hermes logs and how do I read them?">
+<meta property="og:description" content="Logs live in ~/.hermes/logs/. Use hermes logs to view or follow them: agent, errors, gateway, mcp, or update, depending on the problem you hit.">
 <meta property="og:url" content="https://hermes-agent-archive.vercel.app/entry/cli-hermes-logs">
 <meta property="og:image" content="https://hermes-agent-archive.vercel.app/assets/social/commands.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="hermes logs">
-<meta name="twitter:description" content="View, tail, and filter agent/gateway/error log files.">
+<meta name="twitter:title" content="Where are Hermes logs and how do I read them?">
+<meta name="twitter:description" content="Logs live in ~/.hermes/logs/. Use hermes logs to view or follow them: agent, errors, gateway, mcp, or update, depending on the problem you hit.">
 <meta name="twitter:image" content="https://hermes-agent-archive.vercel.app/assets/social/commands.png">
 <link rel="icon" type="image/svg+xml" href="/assets/mark.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -25,20 +25,25 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/css/style.css">
 <link rel="stylesheet" href="/assets/css/doc.css">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"hermes logs","description":"View, tail, and filter agent/gateway/error log files.","url":"https://hermes-agent-archive.vercel.app/entry/cli-hermes-logs","inLanguage":"en","isPartOf":{"@type":"WebSite","name":"Hermes Agent Archive","url":"https://hermes-agent-archive.vercel.app/"},"image":"https://hermes-agent-archive.vercel.app/assets/social/commands.png","datePublished":"2026-09-24","citation":"https://hermes-agent.nousresearch.com/docs/reference/cli-commands#hermes-logs","keywords":"cli, reference"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Where are Hermes logs and how do I read them?","description":"Logs live in ~/.hermes/logs/. Use hermes logs to view or follow them: agent, errors, gateway, mcp, or update, depending on the problem you hit.","url":"https://hermes-agent-archive.vercel.app/entry/cli-hermes-logs","inLanguage":"en","isPartOf":{"@type":"WebSite","name":"Hermes Agent Archive","url":"https://hermes-agent-archive.vercel.app/"},"image":"https://hermes-agent-archive.vercel.app/assets/social/commands.png","datePublished":"2026-09-24","citation":"https://hermes-agent.nousresearch.com/docs/reference/cli-commands#hermes-logs","keywords":"cli, reference"}</script>
 </head>
 <body>
 <div class="doc">
 <header><a href="/">Hermes Agent Archive</a> / <a href="/shelf/commands">Commands</a></header>
 
 <article>
-<h1>hermes logs</h1>
-
+<h1>Where are Hermes logs and how do I read them?</h1>
+<p class="lede answer">Hermes writes logs to <code>~/.hermes/logs/</code> (or <code>&lt;profile&gt;/logs/</code> for a non-default profile). Use <code>hermes logs</code> to view, filter, or follow them — <code>agent</code> / <code>errors</code> for model and tool failures, <code>gateway</code> for messaging, <code>mcp</code> for stdio server stderr, <code>update</code> for failed updates.</p>
+<pre><code>hermes logs
+hermes logs gateway -n 100
+hermes logs errors --since 30m -f</code></pre>
 <p class="meta">From Official Docs · September 24, 2026</p>
-<p>View, tail, and filter agent/gateway/error log files.</p>
-<p>View, tail, and filter Hermes log files. All logs are stored in ~/.hermes/logs/ (or &lt;profile&gt;/logs/ for non-default profiles).</p>
-<p>From the official Hermes Agent CLI reference.</p>
-<pre><code>hermes logs</code></pre>
+<p>Usage: <code>hermes logs [log_name] [options]</code>. Log names:</p>
+<ul><li><code>agent</code> (default) — agent.log: API calls, tool dispatch, session lifecycle</li><li><code>errors</code> — errors.log: warnings and errors only</li><li><code>gateway</code> — gateway.log: platform connections, message dispatch, webhook events</li><li><code>gui</code> — gui.log: dashboard, TUI-gateway, PTY-bridge and websocket events</li><li><code>desktop</code> — desktop.log: the Electron desktop app</li><li><code>mcp</code> — mcp-stderr.log: stderr of every stdio MCP server</li><li><code>update</code> — update.log: full output of <code>hermes update</code> runs</li><li><code>handoff</code> — desktop-update-handoff.log: desktop-driven update hand-off stages</li></ul>
+<p>Options:</p>
+<ul><li><code>-n</code>, <code>--lines &lt;N&gt;</code> — lines to show (default 50)</li><li><code>-f</code>, <code>--follow</code> — follow in real time, like <code>tail -f</code></li><li><code>--level &lt;LEVEL&gt;</code> — minimum level: DEBUG, INFO, WARNING, ERROR, CRITICAL</li><li><code>--session &lt;ID&gt;</code> — only lines containing a session ID substring</li><li><code>--since &lt;TIME&gt;</code> — relative time such as <code>30m</code>, <code>1h</code>, <code>2d</code></li><li><code>--component &lt;NAME&gt;</code> — gateway, agent, tools, cli or cron</li></ul>
+<p>Filters combine: a line must pass all of them. <code>hermes logs list</code> shows available files with sizes, including rotated ones.</p>
+<p>Source: <a href="https://hermes-agent.nousresearch.com/docs/reference/cli-commands#hermes-logs">official CLI reference, hermes logs</a>.</p>
 
 <ul class="tags"><li>#cli</li><li>#reference</li></ul>
 

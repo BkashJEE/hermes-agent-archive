@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile, readdir } from 'node:fs/promises';
-import { entryPage, shelfPage, visible } from './build-pages.mjs';
+import { entryPage, shelfPage, visible, loadOverlay } from './build-pages.mjs';
 
 const ROOT = new URL('../', import.meta.url);
 const read = p => readFile(new URL(p, ROOT), 'utf8');
@@ -165,4 +165,99 @@ test('every static page applies the stored colour scheme before first paint, lik
   assert.match(html, snippet);
   assert.equal(html.match(snippet)[0], app.match(snippet)[0], 'the app and the pages must agree');
   assert.ok(html.indexOf('hermes-scheme') < html.indexOf('<link rel="stylesheet"'), 'runs before the stylesheet, not after');
+});
+
+/* ---- answer-first overlay ---------------------------------------------------------- */
+
+const SITE_URL = 'https://hermes-agent-archive.vercel.app';
+const cmd = { id: 'cli-demo', title: 'demo', summary: 'Short summary.', detail: 'Stored detail paragraph.', snippet: 'hermes demo', tags: ['cli'], source: 'docs', url: 'https://example.com/docs' };
+const DESC = 'D'.repeat(140);
+
+test('an entry without an overlay keeps today\'s layout: title H1, snippet after detail, self-canonical', () => {
+  for (const html of [entryPage(cmd, section, 'Docs'), entryPage(cmd, section, 'Docs', new Map(), undefined), entryPage(cmd, section, 'Docs', new Map(), {})]) {
+    assert.match(html, /<h1>demo<\/h1>/);
+    assert.ok(html.indexOf('Stored detail paragraph.') < html.indexOf('<pre><code>hermes demo'), 'snippet follows detail');
+    assert.match(html, /<link rel="canonical" href="https:\/\/hermes-agent-archive\.vercel\.app\/entry\/cli-demo">/);
+    assert.match(html, /<meta name="description" content="Short summary\.">/);
+    assert.match(html, /<title>demo · Hermes Agent Archive<\/title>/);
+    assert.ok(!/class="lede answer"/.test(html));
+  }
+});
+
+test('an entry with an overlay opens with question, answer and command, then detail', () => {
+  const o = { question: 'How do I demo?', answer: 'Run `hermes demo`. It works.', snippet: 'hermes demo --now', description: DESC,
+    detail: 'Replacement detail. See [docs](https://example.com/a?x=1&y=2).' };
+  const html = entryPage(cmd, section, 'Docs', new Map(), o);
+  assert.match(html, /<h1>How do I demo\?<\/h1>/);
+  assert.match(html, /<title>How do I demo\? · Hermes Agent Archive<\/title>/);
+  assert.match(html, new RegExp(`<meta name="description" content="${DESC}">`));
+  assert.match(html, new RegExp(`<meta property="og:description" content="${DESC}">`));
+  const at = s => html.indexOf(s);
+  assert.ok(at('<h1>') < at('class="lede answer"') && at('class="lede answer"') < at('<pre><code>hermes demo --now')
+    && at('<pre><code>hermes demo --now') < at('class="meta"') && at('class="meta"') < at('Replacement detail.'), 'order: H1, answer, command, credit/date, detail');
+  assert.match(html, /Run <code>hermes demo<\/code>\./, 'inline code renders');
+  assert.match(html, /<a href="https:\/\/example\.com\/a\?x=1&amp;y=2">docs<\/a>/, 'links are escaped but live');
+  assert.ok(!html.includes('Stored detail paragraph.'), 'the stale stored detail is replaced');
+  assert.match(html, /<link rel="canonical" href="https:\/\/hermes-agent-archive\.vercel\.app\/entry\/cli-demo">/);
+});
+
+test('an answer is shown even when the summary echoes the detail', () => {
+  const echo = { ...cmd, summary: 'Stored detail paragraph that is long enough to be echoed by detail text', detail: 'Stored detail paragraph that is long enough to be echoed by detail text.' };
+  const html = entryPage(echo, section, 'Docs', new Map(), { question: 'Q?', answer: 'The answer.' });
+  assert.match(html, /<p class="lede answer">The answer\.<\/p>/);
+});
+
+test('canonicalId moves canonical, og:url and JSON-LD url, and nothing else', () => {
+  const html = entryPage(cmd, section, 'Docs', new Map(), { question: 'Alias', answer: 'See the guide.', canonicalId: 'cli-real' });
+  const real = `${SITE_URL}/entry/cli-real`;
+  assert.match(html, new RegExp(`<link rel="canonical" href="${real}">`));
+  assert.match(html, new RegExp(`<meta property="og:url" content="${real}">`));
+  const ld = JSON.parse(html.match(/<script type="application\/ld\+json">(.*?)<\/script>/)[1]);
+  assert.equal(ld.url, real);
+  assert.equal(ld.headline, 'Alias');
+  assert.ok(!html.includes(`${SITE_URL}/entry/cli-demo"`), 'no self-canonical left behind');
+});
+
+test('whenItFails and faq render only when authored, and faq adds FAQPage JSON-LD beside Article', () => {
+  const plain = entryPage(cmd, section, 'Docs', new Map(), { question: 'Q?', answer: 'A.' });
+  assert.ok(!/doesn't work|FAQPage|<h3>/.test(plain));
+  const html = entryPage(cmd, section, 'Docs', new Map(), { question: 'Q?', answer: 'A.', whenItFails: ['Check one.', 'Check `two`.'],
+    faq: [{ q: 'Is it `x`?', a: 'Yes, see [docs](https://example.com).' }] });
+  assert.match(html, /<h2>When this doesn't work<\/h2>\s*<ul><li>Check one\.<\/li><li>Check <code>two<\/code>\.<\/li><\/ul>/);
+  assert.match(html, /<h3>Is it <code>x<\/code>\?<\/h3>\s*<p>Yes, see <a href="https:\/\/example\.com">docs<\/a>\.<\/p>/);
+  const lds = [...html.matchAll(/<script type="application\/ld\+json">(.*?)<\/script>/g)].map(m => JSON.parse(m[1]));
+  assert.deepEqual(lds.map(l => l['@type']), ['Article', 'FAQPage']);
+  assert.equal(lds[1].mainEntity[0].acceptedAnswer.text, 'Yes, see docs.');
+  assert.equal(lds[1].mainEntity[0].name, 'Is it x?');
+  const mixed = entryPage(cmd, section, 'Docs', new Map(), { question: 'Q?', answer: 'A.', detail: 'Lead-in:\n- one\n- two\nTrailing.' });
+  assert.match(mixed, /<p>Lead-in:<\/p>\n<ul><li>one<\/li><li>two<\/li><\/ul>\n<p>Trailing\.<\/p>/);
+});
+
+test('overlay text cannot inject markup', () => {
+  const html = entryPage(cmd, section, 'Docs', new Map(), { question: '<b>Q</b>', answer: '<script>x</script> [bad](javascript:alert(1))' });
+  assert.ok(!html.includes('<script>x</script>') && !html.includes('<b>Q</b>'));
+  assert.ok(!/href="javascript:/.test(html));
+});
+
+test('the shipped overlay: six answer-first pages and the gateway alias, as built', async () => {
+  const overlay = await loadOverlay();
+  const six = ['cli-hermes-mcp', 'review-commands-start-hermes-as-an-mcp-server', 'cli-hermes-logs', 'cli-hermes-gateway', 'cli-hermes-doctor', 'cli-restart'];
+  for (const id of six) {
+    const o = overlay[id];
+    assert.ok(o, `${id} has an overlay`);
+    assert.ok(o.description.length >= 140 && o.description.length <= 155, `${id} description is ${o.description.length}`);
+    assert.ok(!/hermes agent archive/i.test(o.question));
+    const html = await read(`entry/${id}.html`);
+    assert.ok(html.includes(`<h1>${o.question.replace(/'/g, '&#39;')}</h1>`), `${id} H1 is the question`);
+    assert.ok(html.indexOf('class="lede answer"') < html.indexOf('<pre><code>') && html.indexOf('<pre><code>') < html.indexOf('class="meta"'), `${id}: answer, command, then detail`);
+    assert.match(html, new RegExp(`<link rel="canonical" href="${SITE_URL}/entry/${id}">`));
+    assert.match(html, new RegExp(`<meta name="description" content="${o.description.replace(/&/g, '&amp;')}">`));
+  }
+  assert.ok(!(await read('entry/cli-hermes-mcp.html')).includes('hermes mcp serve</code></pre>'), 'no stale copyable serve command');
+  assert.ok(!(await read('entry/review-commands-start-hermes-as-an-mcp-server.html')).includes('<pre><code>hermes mcp serve'));
+  const alias = await read('entry/cli-gateway.html');
+  assert.match(alias, new RegExp(`<link rel="canonical" href="${SITE_URL}/entry/cli-hermes-gateway">`));
+  assert.match(alias, new RegExp(`<meta property="og:url" content="${SITE_URL}/entry/cli-hermes-gateway">`));
+  assert.match(alias, /href="\/entry\/cli-hermes-gateway"/, 'visible link to the full guide');
+  assert.ok((await read('sitemap.xml')).includes(`${SITE_URL}/entry/cli-gateway</loc>`), 'alias stays in the sitemap');
 });

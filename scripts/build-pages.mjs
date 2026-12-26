@@ -97,7 +97,7 @@ const page = ({ title, description, canonical, body, breadcrumb, image = social(
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/css/style.css">
 <link rel="stylesheet" href="/assets/css/doc.css">
-${jsonld ? `<script type="application/ld+json">${ldJson(jsonld)}</script>` : ''}
+${[jsonld].flat().filter(Boolean).map(j => `<script type="application/ld+json">${ldJson(j)}</script>`).join('\n')}
 </head>
 <body>
 <div class="doc">
@@ -118,7 +118,53 @@ const paragraphs = text => String(text || '').split(/\n{2,}/)
   .map(p => p.trim()).filter(Boolean)
   .map(p => `<p>${esc(p).replace(/\n/g, '<br>')}</p>`).join('\n');
 
-export function entryPage(item, section, sourceLabel, lookup = new Map()) {
+
+/* ---- Answer-first overlay (data/answer-first.json) -------------------------------------
+   Editorial fields for entries whose importer overwrites title/summary/detail/snippet on
+   every run. Absent file or absent id means the entry renders exactly as it always did. */
+
+/** Overlay keys that are documentation, not entry ids. */
+const isOverlayKey = k => !k.startsWith('_');
+
+export async function loadOverlay(root = ROOT) {
+  try {
+    const raw = JSON.parse(await readFile(join(root, 'data', 'answer-first.json'), 'utf8'));
+    return Object.fromEntries(Object.entries(raw).filter(([k, v]) => isOverlayKey(k) && v && typeof v === 'object'));
+  } catch (e) {
+    if (e.code === 'ENOENT') return {};
+    throw e;
+  }
+}
+
+/* Overlay prose is authored, so it may use `code` and [text](https://…) or [text](/entry/id).
+   Everything is escaped first; only those two shapes are turned back into markup. */
+const inline = s => esc(s)
+  .replace(/`([^`]+)`/g, '<code>$1</code>')
+  .replace(/\[([^\]]+)\]\(((?:https?:\/\/|\/entry\/)[^\s)]+)\)/g, '<a href="$2">$1</a>');
+
+/** Blank lines separate blocks; within a block, consecutive "- " lines form a list and the rest a paragraph. */
+const richBlocks = text => String(text || '').split(/\n{2,}/).map(b => b.trim()).filter(Boolean).map(b => {
+  const out = [];
+  for (const line of b.split('\n')) {
+    const item = line.startsWith('- ');
+    const last = out[out.length - 1];
+    if (last && last.list === item) last.lines.push(item ? line.slice(2) : line);
+    else out.push({ list: item, lines: [item ? line.slice(2) : line] });
+  }
+  return out.map(g => g.list ? `<ul>${g.lines.map(l => `<li>${inline(l)}</li>`).join('')}</ul>` : `<p>${g.lines.map(inline).join('<br>')}</p>`).join('\n');
+}).join('\n');
+
+export function entryPage(item, section, sourceLabel, lookup = new Map(), overlay = null) {
+  const o = overlay && typeof overlay === 'object' ? overlay : {};
+  const answerFirst = typeof o.answer === 'string' && o.answer.trim() !== '';
+  const heading = o.question || item.title;
+  const detail = typeof o.detail === 'string' ? o.detail : item.detail;
+  const snippet = typeof o.snippet === 'string' ? o.snippet : item.snippet;
+  const canonicalUrl = `${SITE}/entry/${o.canonicalId || item.id}`;
+  const description = typeof o.description === 'string' ? o.description : trim(item.summary);
+  const fails = Array.isArray(o.whenItFails) ? o.whenItFails.filter(Boolean) : o.whenItFails ? [o.whenItFails] : [];
+  const faq = Array.isArray(o.faq) ? o.faq.filter(f => f && f.q && f.a) : [];
+
   /* Entries this story names, each a link to its own page. Only ones that resolve: a
      reference to an entry withheld under the floor would be a dead link. */
   const uses = (item.uses || []).map(id => lookup.get(id)).filter(Boolean);
@@ -134,13 +180,25 @@ export function entryPage(item, section, sourceLabel, lookup = new Map()) {
   const echoesDetail = item.detail && flat(item.detail).startsWith(flat(item.summary).slice(0, 60))
     && flat(item.summary).length > 40;
 
+  const metaLine = `<p class="meta">${[credit, sourceLabel && item.author ? esc(sourceLabel) : '', esc(dateLabel(item.date))].filter(Boolean).join(' · ')}</p>`;
+  const pre = snippet ? `<pre><code>${esc(snippet)}</code></pre>` : '';
+  /* Answer-first order: question, direct answer, copyable command, then credit and detail.
+     Without an overlay the original order stands (summary lede, credit, detail, snippet). */
+  const head = answerFirst
+    ? `<h1>${esc(heading)}</h1>
+<p class="lede answer">${inline(o.answer)}</p>
+${pre}
+${metaLine}
+${detail ? (typeof o.detail === 'string' ? richBlocks(detail) : paragraphs(detail)) : ''}`
+    : `<h1>${esc(heading)}</h1>
+${echoesDetail ? '' : `<p class="lede">${esc(item.summary)}</p>`}
+${metaLine}
+${detail ? (typeof o.detail === 'string' ? richBlocks(detail) : paragraphs(detail)) : ''}
+${pre}`;
+
   const body = `
 <article>
-<h1>${esc(item.title)}</h1>
-${echoesDetail ? '' : `<p class="lede">${esc(item.summary)}</p>`}
-<p class="meta">${[credit, sourceLabel && item.author ? esc(sourceLabel) : '', esc(dateLabel(item.date))].filter(Boolean).join(' · ')}</p>
-${item.detail ? paragraphs(item.detail) : ''}
-${item.snippet ? `<pre><code>${esc(item.snippet)}</code></pre>` : ''}
+${head}${fails.length ? `\n<h2>When this doesn't work</h2>\n${Array.isArray(o.whenItFails) ? richBlocks(fails.map(f => `- ${f}`).join('\n')) : richBlocks(fails[0])}` : ''}${faq.length ? `\n<h2>Questions</h2>\n${faq.map(f => `<h3>${inline(f.q)}</h3>\n<p>${inline(f.a)}</p>`).join('\n')}` : ''}
 ${uses.length ? `<p class="meta">Mentioned in this story</p><ul class="entries uses">${uses.map(u => `<li><a href="/entry/${esc(u.id)}">${esc(u.title)}</a><p>${esc(u.shelf)}</p></li>`).join('')}</ul>` : ''}
 ${item.tags?.length ? `<ul class="tags">${item.tags.map(t => `<li>#${esc(t)}</li>`).join('')}</ul>` : ''}
 ${TIPS_LIVE ? '<p class="meta coffee">Saved you time? <a href="/support">Buy the curator a coffee ☕</a></p>' : ''}
@@ -154,20 +212,25 @@ ${link ? `<a href="${esc(link)}" rel="noopener">Read the original</a>` : ''}
      one, an author only when one is credited, the original link as the citation. */
   const jsonld = {
     '@context': 'https://schema.org', '@type': 'Article',
-    headline: item.title, description: trim(item.summary), url: `${SITE}/entry/${item.id}`,
+    headline: heading, description, url: canonicalUrl,
     inLanguage: 'en', isPartOf: WEBSITE, image: social(section.id),
     ...(item.date ? { datePublished: String(item.date).slice(0, 10) } : {}),
     ...(item.author ? { author: { '@type': 'Person', name: item.author } } : {}),
     ...(link ? { citation: link } : {}),
     ...(item.tags?.length ? { keywords: item.tags.join(', ') } : {})
   };
+  /* Only authored question/answer pairs become FAQPage data; nothing is generated. */
+  const faqLd = faq.length ? {
+    '@context': 'https://schema.org', '@type': 'FAQPage',
+    mainEntity: faq.map(f => ({ '@type': 'Question', name: f.q.replace(/`/g, ''), acceptedAnswer: { '@type': 'Answer', text: f.a.replace(/`/g, '').replace(/\[([^\]]+)\]\([^)]*\)/g, '$1') } }))
+  } : null;
   return page({
-    title: item.title,
-    description: trim(item.summary),
-    canonical: `${SITE}/entry/${item.id}`,
+    title: heading,
+    description,
+    canonical: canonicalUrl,
     breadcrumb: ` / <a href="/shelf/${esc(section.id)}">${esc(section.label)}</a>`,
     image: social(section.id),
-    jsonld,
+    jsonld: faqLd ? [jsonld, faqLd] : jsonld,
     body
   });
 }
@@ -374,6 +437,7 @@ async function main() {
     }
   const days = [...dayMap.entries()].sort((a, b) => b[0].localeCompare(a[0]));
   /* Every paged entry by id, so a story's `uses` can link by title and shelf. */
+  const overlay = await loadOverlay();
   const lookup = new Map();
   for (const { section, items } of shelves) for (const i of items) lookup.set(i.id, { id: i.id, title: i.title, shelf: section.label });
   const urls = [`${SITE}/`];
@@ -394,7 +458,7 @@ async function main() {
     await writeFile(join(ROOT, 'shelf', `${section.id}.html`), shelfPage(section, items));
     urls.push(`${SITE}/shelf/${section.id}`);
     for (const item of items) {
-      await writeFile(join(ROOT, 'entry', `${item.id}.html`), entryPage(item, section, sourceLabels.get(item.source), lookup));
+      await writeFile(join(ROOT, 'entry', `${item.id}.html`), entryPage(item, section, sourceLabels.get(item.source), lookup, overlay[item.id]));
       urls.push(`${SITE}/entry/${item.id}`);
     }
   }

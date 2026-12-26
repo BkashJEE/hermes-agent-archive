@@ -5,19 +5,19 @@
 <meta name="color-scheme" content="dark light">
 <script>/* Colour scheme before first paint: a stored choice wins, otherwise the system's. Same snippet on every page, so the archive looks the same from one page to the next. */(function(){try{var s=localStorage.getItem('hermes-scheme');if(s==='light'||s==='dark')document.documentElement.dataset.scheme=s;var t=localStorage.getItem('ha-theme');if(t==='broadsheet')document.documentElement.dataset.theme=t;}catch(e){}})();</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>hermes doctor · Hermes Agent Archive</title>
-<meta name="description" content="Diagnose config and dependency issues.">
+<title>How do I diagnose a broken Hermes install? · Hermes Agent Archive</title>
+<meta name="description" content="Run hermes doctor to check config, dependencies, and API connectivity. It exits 0 when nothing is unresolved, and 1 when at least one problem remains.">
 <link rel="canonical" href="https://hermes-agent-archive.vercel.app/entry/cli-hermes-doctor">
 <meta property="og:type" content="article">
-<meta property="og:title" content="hermes doctor">
-<meta property="og:description" content="Diagnose config and dependency issues.">
+<meta property="og:title" content="How do I diagnose a broken Hermes install?">
+<meta property="og:description" content="Run hermes doctor to check config, dependencies, and API connectivity. It exits 0 when nothing is unresolved, and 1 when at least one problem remains.">
 <meta property="og:url" content="https://hermes-agent-archive.vercel.app/entry/cli-hermes-doctor">
 <meta property="og:image" content="https://hermes-agent-archive.vercel.app/assets/social/commands.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="hermes doctor">
-<meta name="twitter:description" content="Diagnose config and dependency issues.">
+<meta name="twitter:title" content="How do I diagnose a broken Hermes install?">
+<meta name="twitter:description" content="Run hermes doctor to check config, dependencies, and API connectivity. It exits 0 when nothing is unresolved, and 1 when at least one problem remains.">
 <meta name="twitter:image" content="https://hermes-agent-archive.vercel.app/assets/social/commands.png">
 <link rel="icon" type="image/svg+xml" href="/assets/mark.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -25,23 +25,22 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/css/style.css">
 <link rel="stylesheet" href="/assets/css/doc.css">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"hermes doctor","description":"Diagnose config and dependency issues.","url":"https://hermes-agent-archive.vercel.app/entry/cli-hermes-doctor","inLanguage":"en","isPartOf":{"@type":"WebSite","name":"Hermes Agent Archive","url":"https://hermes-agent-archive.vercel.app/"},"image":"https://hermes-agent-archive.vercel.app/assets/social/commands.png","datePublished":"2026-09-24","citation":"https://hermes-agent.nousresearch.com/docs/reference/cli-commands#hermes-doctor","keywords":"cli, reference"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"How do I diagnose a broken Hermes install?","description":"Run hermes doctor to check config, dependencies, and API connectivity. It exits 0 when nothing is unresolved, and 1 when at least one problem remains.","url":"https://hermes-agent-archive.vercel.app/entry/cli-hermes-doctor","inLanguage":"en","isPartOf":{"@type":"WebSite","name":"Hermes Agent Archive","url":"https://hermes-agent-archive.vercel.app/"},"image":"https://hermes-agent-archive.vercel.app/assets/social/commands.png","datePublished":"2026-09-24","citation":"https://hermes-agent.nousresearch.com/docs/reference/cli-commands#hermes-doctor","keywords":"cli, reference"}</script>
 </head>
 <body>
 <div class="doc">
 <header><a href="/">Hermes Agent Archive</a> / <a href="/shelf/commands">Commands</a></header>
 
 <article>
-<h1>hermes doctor</h1>
-<p class="lede">Diagnose config and dependency issues.</p>
+<h1>How do I diagnose a broken Hermes install?</h1>
+<p class="lede answer">Run <code>hermes doctor</code> from your terminal to check config, dependencies, and API connectivity. It exits 0 when the report lists no unresolved problems, and 1 when at least one remains — including problems <code>--fix</code> could not repair.</p>
+<pre><code>hermes doctor
+hermes doctor --fix</code></pre>
 <p class="meta">From Official Docs · September 24, 2026</p>
-<p>Diagnose config and dependency issues.</p>
-<p>Exit status: 0 when the report lists no unresolved problems, 1 when at least one remains (including problems --fix could not repair), so a health gate or CI step can trust hermes doctor as a check.</p>
-<p>The API Connectivity section includes an IPv6 route check: it opens one short (2 s) IPv6 TCP connection to a known dual-stack host. A route that is advertised but only times out (a blackholed IPv6 prefix) is reported as a warning naming the remedy, network.force_ipv4: true. Having no IPv6 route at all is healthy and reported as OK; the check is skipped when force_ipv4 is already set.</p>
-<p>Custom-endpoint config checks (both warn-only; --fix does not rewrite them):</p>
-<p>Config Structure also flags any list/mapping setting stored as one quoted string (plugins.enabled: &#39;[&quot;a&quot;,&quot;b&quot;]&#39;, model_catalog.excluded_providers: &#39;[&quot;openai-api&quot;]&#39; — the shape older config set versions wrote): every reader ignores such a string, so the plugins silently stay unmounted and the exclusion never applies. The finding names the key and the hermes config set &lt;key&gt; &#39;&lt;literal&gt;&#39; command that stores a real list; the same warning appears in the startup banner. --fix does not rewrite the file.</p>
-<p>From the official Hermes Agent CLI reference.</p>
-<pre><code>hermes doctor</code></pre>
+<p><code>--fix</code> attempts automatic repairs where possible. Because of the exit status, a health gate or CI step can trust <code>hermes doctor</code> as a check.</p>
+<p>The API Connectivity section includes an IPv6 route check: it opens one short (2 s) IPv6 TCP connection to a known dual-stack host. A route that is advertised but only times out is reported as a warning naming the remedy, <code>network.force_ipv4: true</code>. Having no IPv6 route at all is healthy and reported as OK; the check is skipped when <code>force_ipv4</code> is already set.</p>
+<p>Config Structure also flags any list or mapping setting stored as one quoted string (for example <code>plugins.enabled: &#39;[&quot;a&quot;,&quot;b&quot;]&#39;</code>): every reader ignores such a string. The finding names the key and the <code>hermes config set &lt;key&gt; &#39;&lt;literal&gt;&#39;</code> command that stores a real list. <code>--fix</code> does not rewrite the file.</p>
+<p>Source: <a href="https://hermes-agent.nousresearch.com/docs/reference/cli-commands#hermes-doctor">official CLI reference, hermes doctor</a>.</p>
 
 <ul class="tags"><li>#cli</li><li>#reference</li></ul>
 
