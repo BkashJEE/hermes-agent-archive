@@ -45,9 +45,13 @@ const res = await fetch(URL_SRC, { headers: { 'user-agent': 'hermes-agent-archiv
 if (!res.ok) throw new Error(`${URL_SRC} — ${res.status} ${res.statusText}`);
 const html = await res.text();
 
-/* One <a class="tile_…"> per story. Class hashes change between builds, so match the
-   stable prefix rather than the exact generated name. */
-const tiles = html.split(/<a class="tile_/).slice(1);
+/* One <a class="…tile…"> per story. The page uses CSS modules, so the generated class
+   name changes between builds and its hash can sit before the stable name ("tile_x7f2"
+   once, "_2t6skG_tile" now). Match the stable name wherever the hash is, and only as a
+   whole word so size variants such as "tileMd" are not mistaken for it. */
+const cls = name => `class="[^"]*(?<![A-Za-z0-9])${name}(?![A-Za-z0-9])[^"]*"`;
+const field = (tile, name, inner) => tile.match(new RegExp(`${cls(name)}>${inner}`))?.[1];
+const tiles = html.split(new RegExp(`<a (?=[^>]*${cls('tile')})`)).slice(1);
 if (tiles.length < 50) throw new Error(`Parsed only ${tiles.length} tiles — the page markup changed; fix the parser rather than importing a partial shelf.`);
 
 const seen = new Set();
@@ -56,11 +60,11 @@ let skipped = 0;
 
 for (const tile of tiles) {
   const href     = tile.match(/href="([^"]+)"/)?.[1];
-  const source   = tile.match(/class="sourceBadge_[^"]*">(?:<span[^>]*><\/span>)?([^<]+)</)?.[1]?.trim();
-  const category = tile.match(/class="catTag_[^"]*">([^<]+)</)?.[1]?.trim();
-  const headline = tile.match(/class="headline_[^"]*">([\s\S]*?)<\/h3>/)?.[1];
-  const quote    = tile.match(/class="quote_[^"]*">([\s\S]*?)<\/p>/)?.[1];
-  const byline   = tile.match(/class="author_[^"]*">([\s\S]*?)<\/span>/)?.[1];
+  const source   = field(tile, 'sourceBadge', '(?:<span[^>]*></span>)?([^<]+)<')?.trim();
+  const category = field(tile, 'catTag', '([^<]+)<')?.trim();
+  const headline = field(tile, 'headline', '([\\s\\S]*?)</h3>');
+  const quote    = field(tile, 'quote', '([\\s\\S]*?)</p>');
+  const byline   = field(tile, 'author', '([\\s\\S]*?)</span>');
 
   if (!href || !headline || !quote) { skipped++; continue; }
 
