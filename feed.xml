@@ -7,6 +7,14 @@
 <description>Sourced Hermes Agent workflows, prompts, skills and projects, as they are added. Dates are arrival dates.</description>
 <language>en</language>
 <item>
+<title>Hermes Agent v1.1.2</title>
+<link>https://hermes-agent-archive.vercel.app/entry/release-v1-1-2</link>
+<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/release-v1-1-2</guid>
+<pubDate>Mon, 28 Dec 2026 12:00:00 GMT</pubDate>
+<category>Releases</category>
+<description>Patch release. This tag rolls up the 343 PRs merged since v1.1.1 into a stable release for every channel: the desktop apps (macOS .dmg/.zip, Windows installers, Linux AppImages), the Microsoft Store app, the CLI,…</description>
+</item>
+<item>
 <title>Hermes Agent v1.1.1</title>
 <link>https://hermes-agent-archive.vercel.app/entry/release-v1-1-1</link>
 <guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/release-v1-1-1</guid>
@@ -477,14 +485,6 @@
 <pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
 <category>Use Cases</category>
 <description>Copy Text This chain means tool registration happens at import time, before any agent instance is created.</description>
-</item>
-<item>
-<title>Desktop install linksCopy Anchor Link</title>
-<link>https://hermes-agent-archive.vercel.app/entry/doc-user-guide-features-skills-desktop-install-linkscopy-anchor-link</link>
-<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/doc-user-guide-features-skills-desktop-install-linkscopy-anchor-link</guid>
-<pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
-<category>Skills</category>
-<description>Skill cards on the Hermes Marketplace have an Install in Hermes button that opens one of these links.</description>
 </item>
 </channel>
 </rss>
