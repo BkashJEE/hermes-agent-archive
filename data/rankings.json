@@ -1,7 +1,7 @@
 {
   "version": 1,
   "model": "jev-latest",
-  "classifiedAt": "2026-12-30T14:30:44.771Z",
+  "classifiedAt": "2026-12-30T15:31:57.490Z",
   "policy": "usefulness band, then public popularity, then usefulness score; alphabetical ties; never date",
   "results": {
     "story-solo-building-a-job-site-app-where-the-agent-files-its-own-t": {
@@ -9077,10 +9077,10 @@
       "confidence": 0.59
     },
     "release-v0-23-4": {
-      "input": "d9e31343a7d97c2fd7761629fc561daaa2de7bf116c8cfa0a5d407dd24a5cd07",
-      "usefulness": 0.55,
+      "input": "e2382ce8d4cc92b1d81d059437f1b4ad37365779b7e44a7f8e92c32cfaaf17bc",
+      "usefulness": 0.57,
       "popularity": "unknown",
-      "confidence": 0.54
+      "confidence": 0.52
     },
     "plugin-official-google-meet": {
       "input": "e5f7e3f48c1fa27291e612a8462174a5cbe05077f19b50b446cdd37108b6281b",
