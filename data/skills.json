@@ -7261,6 +7261,32 @@
       "source": "docs",
       "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/skills#revoked-skills",
       "date": "2026-12-24"
+    },
+    {
+      "id": "doc-user-guide-features-skills-when-the-background-review-runscopy-anchor-link",
+      "title": "When the background review runsCopy Anchor Link",
+      "summary": "After some turns Hermes looks back over the chat in the background and updates your skills.",
+      "detail": "After some turns Hermes looks back over the chat in the background and updates your skills. It looks for signs that something was learned, by what happened rather than by what was said: you had it redo a file it wrote in an earlier turn a tool failed more than once and then worked a tool failed after a skill was loaded How soon it looks depends on the length of the chat, because it rereads all of it. skills.creation_nudge_interval counts the agent's steps since the last skill review (default 10); 0 turns the review off. With a sign Without a sign Short chat (up to 80 messages) after that turn after half the interval once you have replied to its work, otherwise after the interval Long chat once per interval after four intervals In a short chat, your reply may also be no more than thanks or a question. When that is the only reason to look, Hermes first shows the review's model just your own messages and asks whether they hold anything worth keeping. If the answer is no, the review is skipped and counts as done. If the question fails, the review runs. It also runs without the question when your messages alone would not show everything you said (you answered a question from Hermes, sen…\n\nFrom the official Hermes Agent documentation.",
+      "tags": [
+        "skills",
+        "docs"
+      ],
+      "source": "docs",
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/skills#when-the-background-review-runs",
+      "date": "2026-12-31"
+    },
+    {
+      "id": "doc-user-guide-features-plugins-quick-overviewcopy-anchor-link",
+      "title": "Quick overviewCopy Anchor Link",
+      "summary": "Legacy native API The layout and example in this section use register(ctx) , which is deprecated for Python plugins.",
+      "detail": "Legacy native API The layout and example in this section use register(ctx) , which is deprecated for Python plugins. Use @plugin.tool and @plugin.on(...) ; start with Put one tool in a package . Starting January 31, 2027, plugin catalog CI rejects Python plugins that still use it. Migrate now . Drop a directory into ~/.hermes/plugins/ with a plugin.yaml and Python code: Copy Text Start Hermes - your tools appear alongside built-in tools. The model can call them immediately.\n\nFrom the official Hermes Agent documentation.",
+      "tags": [
+        "plugins",
+        "docs"
+      ],
+      "source": "docs",
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/plugins#quick-overview",
+      "date": "2026-12-31"
     }
   ]
 }
