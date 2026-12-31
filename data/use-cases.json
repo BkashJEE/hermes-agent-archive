@@ -1,6 +1,6 @@
 {
   "note": "Imported from https://hermes-agent.nousresearch.com/docs/user-stories by scripts/import-hermes-stories.mjs. Every entry is a real post quoted and attributed on that page; the headline, quote, author and link are as published. Entries are merged, never replaced — nothing already archived is removed by a re-import.",
-  "importedAt": "2026-12-24T15:05:03.850Z",
+  "importedAt": "2026-12-31T15:41:21.006Z",
   "items": [
     {
       "id": "story-solo-building-a-job-site-app-where-the-agent-files-its-own-t",
@@ -8864,6 +8864,20 @@
         "skill-bundled-autonomous-ai-agents-claude-code",
         "skill-bundled-autonomous-ai-agents-codex"
       ]
+    },
+    {
+      "id": "hn-51129090",
+      "title": "I've done all of my system management through a Hermes agent, and so it's able to know how I…",
+      "summary": "I have also recently switched to Gentoo and found it to be quite nice. I used it several years ago for about a year but eventually gave up due to the troubles that I ran into…",
+      "detail": "I have also recently switched to Gentoo and found it to be quite nice. I used it several years ago for about a year but eventually gave up due to the troubles that I ran into with package dependencies and conflicting build parameter issues. It eventually became too much of a hassle to maintain than it felt worth. But now, in the age of LLMs, I can basically just tell my agent what I want to do and have it do it. I had my locally running agent port my personal desktop from GNU Guix to Gentoo by just reading my configuration and coming up with a plan to install Gentoo, and then I ran another agent to apply that plan.\n\nIt's really nice having an agent on my system that just knows everything about it. I've done all of my system management through a Hermes agent, and so it's able to know how I like my system as far as what packages should be installed as system packages versus flatpak versus installing from source directly, etc. It feels like the more minimal distributions are actually the easier ones with agents managing them because they don't have to try to abide by the preferences of the distro maintainer and the system administrator. There's much less imposed on the system preferences by the distribution when using a minimal system like Arch or Gentoo. That seems like a very nice, clean slate to work with when using an agent to manage it.\n\n— Zambyte, 2026-12-31, in the Hacker News thread “Ask HN: Which Linux distros are your favs?”.",
+      "tags": [
+        "user-story",
+        "hn-comment"
+      ],
+      "source": "hn",
+      "url": "https://news.ycombinator.com/item?id=51129090",
+      "author": "Zambyte",
+      "date": "2026-12-31"
     }
   ]
 }

@@ -7,6 +7,30 @@
 <description>Sourced Hermes Agent workflows, prompts, skills and projects, as they are added. Dates are arrival dates.</description>
 <language>en</language>
 <item>
+<title>I&#39;ve done all of my system management through a Hermes agent, and so it&#39;s able to know how I…</title>
+<link>https://hermes-agent-archive.vercel.app/entry/hn-51129090</link>
+<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/hn-51129090</guid>
+<pubDate>Thu, 31 Dec 2026 12:00:00 GMT</pubDate>
+<category>Use Cases</category>
+<description>I have also recently switched to Gentoo and found it to be quite nice. I used it several years ago for about a year but eventually gave up due to the troubles that I ran into…</description>
+</item>
+<item>
+<title>When the background review runsCopy Anchor Link</title>
+<link>https://hermes-agent-archive.vercel.app/entry/doc-user-guide-features-skills-when-the-background-review-runscopy-anchor-link</link>
+<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/doc-user-guide-features-skills-when-the-background-review-runscopy-anchor-link</guid>
+<pubDate>Thu, 31 Dec 2026 12:00:00 GMT</pubDate>
+<category>Skills</category>
+<description>After some turns Hermes looks back over the chat in the background and updates your skills.</description>
+</item>
+<item>
+<title>Quick overviewCopy Anchor Link</title>
+<link>https://hermes-agent-archive.vercel.app/entry/doc-user-guide-features-plugins-quick-overviewcopy-anchor-link</link>
+<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/doc-user-guide-features-plugins-quick-overviewcopy-anchor-link</guid>
+<pubDate>Thu, 31 Dec 2026 12:00:00 GMT</pubDate>
+<category>Skills</category>
+<description>Legacy native API The layout and example in this section use register(ctx) , which is deprecated for Python plugins.</description>
+</item>
+<item>
 <title>Hermes Agent v1.1.2</title>
 <link>https://hermes-agent-archive.vercel.app/entry/release-v1-1-2</link>
 <guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/release-v1-1-2</guid>
@@ -461,30 +485,6 @@
 <pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
 <category>Use Cases</category>
 <description>Long-running process with 25+ platform adapters (built-in + bundled plugins), unified session routing, user authorization (allowlists + DM pairing), slash command dispatch, hook system, c…</description>
-</item>
-<item>
-<title>Plugin SystemCopy Anchor Link</title>
-<link>https://hermes-agent-archive.vercel.app/entry/doc-developer-guide-architecture-plugin-systemcopy-anchor-link</link>
-<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/doc-developer-guide-architecture-plugin-systemcopy-anchor-link</guid>
-<pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
-<category>Use Cases</category>
-<description>Three discovery sources: ~/.hermes/plugins/ (user), .hermes/plugins/ (project), and pip entry points.</description>
-</item>
-<item>
-<title>Design PrinciplesCopy Anchor Link</title>
-<link>https://hermes-agent-archive.vercel.app/entry/doc-developer-guide-architecture-design-principlescopy-anchor-link</link>
-<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/doc-developer-guide-architecture-design-principlescopy-anchor-link</guid>
-<pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
-<category>Use Cases</category>
-<description>Principle What it means in practice Prompt stability System prompt doesn&#39;t change mid-conversation.</description>
-</item>
-<item>
-<title>File Dependency ChainCopy Anchor Link</title>
-<link>https://hermes-agent-archive.vercel.app/entry/doc-developer-guide-architecture-file-dependency-chaincopy-anchor-link</link>
-<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/doc-developer-guide-architecture-file-dependency-chaincopy-anchor-link</guid>
-<pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
-<category>Use Cases</category>
-<description>Copy Text This chain means tool registration happens at import time, before any agent instance is created.</description>
 </item>
 </channel>
 </rss>
