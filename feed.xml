@@ -7,6 +7,14 @@
 <description>Sourced Hermes Agent workflows, prompts, skills and projects, as they are added. Dates are arrival dates.</description>
 <language>en</language>
 <item>
+<title>Hermes Agent v1.1.3</title>
+<link>https://hermes-agent-archive.vercel.app/entry/release-v1-1-3</link>
+<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/release-v1-1-3</guid>
+<pubDate>Sat, 02 Jan 2027 12:00:00 GMT</pubDate>
+<category>Releases</category>
+<description>Patch release. This tag rolls up the 1,691 PRs merged since v1.1.2 into a stable release for every channel: the desktop apps (macOS .dmg/.zip, Windows installers, Linux AppImages), the Microsoft Store app, the CLI,…</description>
+</item>
+<item>
 <title>I&#39;ve done all of my system management through a Hermes agent, and so it&#39;s able to know how I…</title>
 <link>https://hermes-agent-archive.vercel.app/entry/hn-51129090</link>
 <guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/hn-51129090</guid>
@@ -477,14 +485,6 @@
 <pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
 <category>Use Cases</category>
 <description>SQLite-based session storage with FTS5 full-text search.</description>
-</item>
-<item>
-<title>Messaging GatewayCopy Anchor Link</title>
-<link>https://hermes-agent-archive.vercel.app/entry/doc-developer-guide-architecture-messaging-gatewaycopy-anchor-link</link>
-<guid isPermaLink="true">https://hermes-agent-archive.vercel.app/entry/doc-developer-guide-architecture-messaging-gatewaycopy-anchor-link</guid>
-<pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
-<category>Use Cases</category>
-<description>Long-running process with 25+ platform adapters (built-in + bundled plugins), unified session routing, user authorization (allowlists + DM pairing), slash command dispatch, hook system, c…</description>
 </item>
 </channel>
 </rss>
